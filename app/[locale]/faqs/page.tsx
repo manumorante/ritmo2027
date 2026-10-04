@@ -1,9 +1,11 @@
 import Link from 'next/link'
+import { notFound } from 'next/navigation'
 import { getTranslations, setRequestLocale } from 'next-intl/server'
 import { contact } from '@/config/contact'
 import { links } from '@/config/links'
 import { getPricingMessageValues } from '@/config/pricing'
 import { getFestivalScheduleMessageValues } from '@/config/schedule'
+import { fullSiteEnabled } from '@/config/site'
 
 type FAQSection = {
   title: string
@@ -15,6 +17,8 @@ export default async function FaqsPage({ params }: { params: Promise<{ locale: s
 
   // Enable static rendering
   setRequestLocale(locale)
+
+  if (!fullSiteEnabled) notFound()
 
   const tFaqs = await getTranslations({ locale, namespace: 'faqs' })
 
@@ -31,8 +35,6 @@ export default async function FaqsPage({ params }: { params: Promise<{ locale: s
         {chunks}
       </a>
     ),
-    // busPageLink: (chunks: React.ReactNode) => <Link href={`/${locale}/bus`}>{chunks}</Link>,
-    busPageLink: () => '',
     airportsLink: (chunks: React.ReactNode) => <Link href={`/${locale}/airports`}>{chunks}</Link>,
     accommodationLink: (chunks: React.ReactNode) => (
       <Link href={`/${locale}/accommodation`}>{chunks}</Link>

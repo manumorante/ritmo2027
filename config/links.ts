@@ -4,7 +4,6 @@ export const links = {
 
   // Ticketing (single source of truth; shared across locales)
   tickets: 'https://entradastickbox.com/ritmo-2026/50743',
-  busTickets: 'https://entradastickbox.com/autobuses-ritmo-2026/56338',
 
   // Ticketing embed (legacy / alternate provider)
   ticketsEmbed: 'https://venta.enterticket.es/buy/?id=50743&color=ec4899',

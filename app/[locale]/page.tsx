@@ -1,5 +1,6 @@
 import { setRequestLocale } from 'next-intl/server'
-import { Hero, HomeImageLazy, Lineup, Location, PhotosLazy } from '@/components'
+import { Hero, HomeImageLazy, Location, PhotosLazy } from '@/components'
+import { fullSiteEnabled } from '@/config/site'
 
 export default async function Home({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params
@@ -10,11 +11,14 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
   return (
     <main>
       <Hero />
-      <div className="header-flat" />
-      <Lineup />
-      <HomeImageLazy />
-      <Location />
-      <PhotosLazy />
+      {fullSiteEnabled && (
+        <>
+          <div className="header-flat" />
+          <HomeImageLazy />
+          <Location />
+          <PhotosLazy />
+        </>
+      )}
     </main>
   )
 }

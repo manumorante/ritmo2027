@@ -1,4 +1,5 @@
 import Link from 'next/link'
+import { notFound } from 'next/navigation'
 import { getTranslations, setRequestLocale } from 'next-intl/server'
 import { Buy } from '@/components'
 import { getArtistById, getNextArtistById, getPreviousArtistById } from '@/lib/data'
@@ -12,6 +13,8 @@ export default async function Artists({
 
   // Enable static rendering
   setRequestLocale(locale)
+
+  if (!getArtistById(id)) notFound()
 
   const tArtist = await getTranslations({ locale, namespace: `artists.${id}` })
 

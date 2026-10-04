@@ -2,6 +2,7 @@
 
 import Link from 'next/link'
 import { useTranslations } from 'next-intl'
+import { fullSiteEnabled } from '@/config/site'
 import type { MenuItem } from '@/types'
 
 export default function MenuItems({
@@ -12,7 +13,9 @@ export default function MenuItems({
   onNavigate?: () => void
 }) {
   const t = useTranslations()
-  const menuItems = t.raw('menu') as MenuItem[]
+  const menuItems = (t.raw('menu') as MenuItem[]).filter(
+    (item) => fullSiteEnabled || item.href === 'tickets',
+  )
 
   const getDisabledText = (title: string) => {
     if (locale === 'es') {

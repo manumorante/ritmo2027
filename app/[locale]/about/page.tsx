@@ -1,13 +1,17 @@
 import Image from 'next/image'
+import { notFound } from 'next/navigation'
 import { getTranslations, setRequestLocale } from 'next-intl/server'
 import { Button, HeroImage } from '@/components'
 import { links } from '@/config/links'
+import { fullSiteEnabled } from '@/config/site'
 
 export default async function AboutPage({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params
 
   // Enable static rendering
   setRequestLocale(locale)
+
+  if (!fullSiteEnabled) notFound()
 
   const t = await getTranslations({ locale })
   const textCx = 'text-xl mx-10'

@@ -1,13 +1,17 @@
+import { notFound } from 'next/navigation'
 import { getTranslations, setRequestLocale } from 'next-intl/server'
 import { DoorTag, TimetablesMenu, TimetablesPage, Title } from '@/components'
 import { getFestivalScheduleMessageValues } from '@/config/schedule'
-import { timetables } from '@/lib/data'
+import { getPublishedArtists, timetables } from '@/lib/data'
 
 export default async function Timetables({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params
 
   // Enable static rendering
   setRequestLocale(locale)
+
+  // No lineup announced yet
+  if (!getPublishedArtists().length) notFound()
 
   const t = await getTranslations({ locale, namespace: 'timetables' })
   const schedule = getFestivalScheduleMessageValues(locale)

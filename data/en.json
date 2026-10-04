@@ -9,36 +9,35 @@
     "viewMore": "View more",
     "organizer": "Organizer",
     "partners": "Partners",
-    "ticketing": "Ticketing",
-    "lastPassesNotice": "Last passes at current price - New confirmations arrive on 3/02 and prices go up"
+    "ticketing": "Ticketing"
   },
   "menu": [
     { "title": "Tickets", "href": "tickets" },
     { "title": "What is RIT/MO?", "href": "about" },
     { "title": "Location", "href": "location" },
-    { "title": "Bus", "href": "bus" },
     { "title": "Accommodation", "href": "accommodation" },
     { "title": "Airports", "href": "airports" },
     { "title": "FAQs", "href": "faqs" }
   ],
   "tickets": {
     "earlyBird": "Early bird tickets are now on sale!",
+    "earlyBirdSoon": "First early bird tickets on sale Monday, October 5",
     "buy": "Buy tickets"
   },
   "date": {
-    "short": "MAY 29/30",
-    "large": "May 29 and 30, 2026"
+    "short": "MAY 28/29",
+    "large": "May 28 and 29, 2027"
   },
   "header": {
     "date": {
-      "xs": "29/30 May<br>Atarfe (Granada)",
-      "sm": "May 29/30 Atarfe (Granada)<br>Ermita de los Tres Juanes",
-      "lg": "May 29 and 30, 2026 Atarfe (Granada)<br>Paraje natural Ermita de los Tres Juanes"
+      "xs": "28/29 May<br>Atarfe (Granada)",
+      "sm": "May 28/29 Atarfe (Granada)<br>Ermita de los Tres Juanes",
+      "lg": "May 28 and 29, 2027 Atarfe (Granada)<br>Paraje natural Ermita de los Tres Juanes"
     }
   },
   "newsletter": {
     "title": "Newsletter",
-    "text": "¿RIT/MO? Early access to 2026 festival news, dates, ticket sales and more."
+    "text": "¿RIT/MO? Early access to festival news, dates, ticket sales and more."
   },
   "timetables": {
     "title": "Timetables",
@@ -47,11 +46,11 @@
       "opening": "Door opening: {fridayDoor}"
     },
     "friday": {
-      "day": "Friday 29th",
+      "day": "Friday 28th",
       "opening": "Door opening: {fridayDoor}"
     },
     "saturday": {
-      "day": "Saturday 30th",
+      "day": "Saturday 29th",
       "opening": "Door opening: {saturdayDoor}"
     }
   },
@@ -74,92 +73,7 @@
     "text4": "But what truly enchants is its location: the slopes of the majestic Sierra Elvira, in Atarfe, Granada. This natural environment turns every dance into a unique and unforgettable experience. At RIT/MO, you don't just listen to music, but you live and feel it in an unparalleled setting.",
     "text5": "Do you have RIT/MO?"
   },
-  "artists": {
-    "acidheaven": {
-      "intro": "DJ and producer born in the Canary Islands and based in Berlin, with a label-free club approach: from house and acid to tribal/progressive rhythms and techno percussion.",
-      "bio": "<p><strong>Acidheaven</strong> is a Spanish DJ and producer based in Berlin. With roots between the Canary Islands and Granada, she became known for a fluid and unpredictable selection, capable of connecting house and acid classics with faster and more percussive drifts that look towards hardtek/acidcore and free party energy.</p><p>She is co-founder of the <strong>MAREO</strong> collective, a project born in Granada that claims an open and diverse club culture, and that understands the dance floor as a space to mix scenes, tempos and references without hierarchies. In parallel, she is a resident at <strong>MARICAS/FLINTA*</strong> parties, where the focus is on building safe and inclusive environments and amplifying under-represented voices within electronic music.</p><p>Her journey has taken her through clubs and festivals in Spain and Europe, and in each session she maintains that same idea: surprise, narrative and risk, but always in service of the dance.</p>"
-    },
-    "binh": {
-      "intro": "German DJ and producer based in Berlin, with a deep and enveloping sound between house, techno and dub that prioritizes atmosphere and groove.",
-      "bio": "<p><strong>Binh</strong> is a German DJ and producer who has built his name from Berlin with a proposal based on depth, patience and a refined taste for groove. His sound moves between house, techno and dub, with a clear inclination towards the hypnotic and the enveloping: long sets where every transition counts and where the dance floor becomes a space for collective listening.</p><p>He is co-founder of <strong>Smallville Records</strong>, a reference point for deep house and the Hamburg sound that has helped define an entire aesthetic within European electronic music. He has also released music on labels such as <strong>Wax</strong> and <strong>Stripped</strong>, always with a discreet but recognizable identity.</p><p>As a DJ, his narrative is long and immersive; he has been a resident at clubs like <strong>Panorama Bar</strong> in Berlin, where his ability to sustain extended sessions and build progressive atmospheres has made him a regular. His approach avoids easy impact and commits to immersion.</p>"
-    },
-    "aurora-halal": {
-      "intro": "New York-based producer and DJ who transforms the dance floor into an emotional and transformative space, between dark psychedelia, metallic intensity and techno pulses.",
-      "bio": "<p><strong>Aurora Halal</strong> is a producer and DJ based in New York, known for a vision of the club that combines body and mind: dance music as a vehicle for catharsis, trance and transformation. Her sessions, whether in DJ format or live with hardware, move between dark and psychedelic textures, hazy sensuality and industrial energy impacts.</p><p>Besides her work as an artist, she is a key figure in Brooklyn's underground scene: she drives the <strong>Mutual Dreaming</strong> series (also as a release platform) and co-founded the <strong>Sustain-Release</strong> festival, a meeting point for advanced sounds and DIY community.</p><p>Over the past decade she has taken her proposal through clubs and festivals on a global scale, with residencies and regular appearances at reference venues: resident at <strong>Nowadays</strong> (NYC), regular at <strong>Berghain</strong> (Berlin) and formerly linked as resident to <strong>De School</strong> (Amsterdam).</p>"
-    },
-    "daniel-kelsan": {
-      "intro": "DJ and producer with a sound that connects house, techno and deep grooves.",
-      "bio": "<p><strong>Daniel Kelsan</strong> is a DJ and producer. His proposal moves between house, techno and deep grooves, with a careful narrative and a selection that prioritises atmosphere and dance.</p>"
-    },
-    "deceit": {
-      "intro": "British DJ and producer with a dark and mutant sound between electro, industrial techno and experimental textures.",
-      "bio": "<p><strong>Deceit</strong> is a British DJ and producer who has carved out a singular profile within the darker and more experimental side of electronic music. Her sets combine twisted electro, industrial techno, EBM and abstract textures, building dense and enveloping narratives that don't seek easy climaxes but rather progressive immersion.</p><p>Her production work reflects that same tension between the rhythmic and the atmospheric, with releases that explore borderline territories between club and sound installation. She has released on labels aligned with that advanced aesthetic and has been programmed at festivals and clubs that champion bold and unconventional proposals.</p><p>Behind the decks, <strong>Deceit</strong> deploys a precise and unpredictable selection, with a command of tempo and dynamics that turns each session into an intense listening experience. Her proposal connects with a club tradition that understands the dance floor as a space for exploration, not just consumption.</p>"
-    },
-    "dj-masda": {
-      "intro": "Japanese DJ and producer, reference in deep house and hypnotic booth sound.",
-      "bio": "<p><strong>DJ Masda</strong> is a Japanese DJ and producer, a key figure in the deep house and roots house scene. His sound is characterised by deep grooves, organic percussion and a patient booth narrative that prioritises the journey and immersion.</p>"
-    },
-    "fuentes-guerra": {
-      "intro": "DJ from the Granada scene with a sound rooted in house, disco and warm grooves that connect the local with the universal.",
-      "bio": "<p><strong>Fuentes-Guerra</strong> is one of the key figures of Granada's electronic scene, with a trajectory marked by complicity with his local community and a broad taste that moves between house, disco, tropical grooves and more cosmic drifts, always with the dance floor as compass.</p><p>He has actively contributed to the cultural fabric of the Granada scene, participating in collectives, events and projects that have helped consolidate a vibrant and diverse community around electronic music. His knowledge of the local terrain is complemented by an open outlook towards sounds from elsewhere, generating a constant dialogue between the familiar and the global.</p><p>At RIT/MO, he will perform in B2B format with <strong>Juanito Jones</strong>, a combination that promises selections that complement each other, fluid transitions and a natural ability to read the moment and adapt the energy.</p>"
-    },
-    "juanito-jones": {
-      "intro": "Granada-based DJ with a sure instinct for the dance floor and infectious energy that celebrates dance from closeness and authenticity.",
-      "bio": "<p><strong>Juanito Jones</strong> is a Granada-based DJ who has earned the respect of audiences and peers through energetic, well-crafted sessions with an innate sense of groove. His palette moves between house, edited disco and bolder textures, always with a keen reading of the moment and the space.</p><p>An active part of Granada's electronic scene, he has participated in collectives and nights that have shaped the city's club culture, bringing an energy and sure instinct for the dance floor that distinguish him as a selector.</p><p>At RIT/MO, he will share the decks with <strong>Fuentes-Guerra</strong> in B2B format: a combination that celebrates dance from closeness, authenticity and a direct connection with their own territory.</p>"
-    },
-    "john-talabot": {
-      "intro": "Barcelona-based producer and DJ, reference in emotional house and enveloping atmospheres.",
-      "bio": "<p><strong>John Talabot</strong> is a Barcelona-based producer and DJ, one of the most recognisable voices in contemporary house. His music and sets explore emotional atmospheres, warm grooves and a sensibility that connects the organic with the electronic.</p>"
-    },
-    "glossy-mario": {
-      "intro": "Madrid-based DJ and digger, founder of Glossy Mistakes label, with an obsession for discovery: re-readings, rarities and club grooves with exploratory vocation.",
-      "bio": "<p><strong>Glossy Mario</strong> is one of those figures who understand the booth as a listening laboratory. From Madrid, he has built a profile recognized for his excavation work and for sets that connect house, techno and dance floor psychedelias from an atmospheric and rhythmic thread, without fear of the strange or unexpected.</p><p>He is the founder of <strong>Glossy Mistakes</strong>, a label with international vocation that combines contemporary publications and reissues, always focused on rescuing singular material and placing it back in context. In parallel, his radio activity has been key to spreading that vision: with a monthly residency on <strong>Kiosk Radio</strong> and appearances on European platforms like <strong>NTS</strong>.</p><p>His trajectory has taken him to DJ at different points of the international circuit, maintaining a clear signature: curious selection, careful narrative and a reading of the dancefloor that prioritizes the journey over the label.</p>"
-    },
-    "kim-ann-foxman": {
-      "intro": "DJ, producer and vocalist born in Hawaii, key figure in New York's queer club culture, between raw house, acid and rave energy.",
-      "bio": "<p><strong>Kim Ann Foxman</strong> is a DJ, producer and vocalist, with roots in Hawaii and a career deeply linked to nightlife and queer communities in the United States. After passing through scenes like San Francisco, she settled in New York and from there has developed a direct and physical booth identity, with an evident love for house in its rawest version and for the tension of acid and techno.</p><p>Many knew her internationally for her role as vocalist in <strong>Hercules &amp; Love Affair</strong>, but her journey as a selector and producer goes far beyond that chapter: she has driven her own sonic universe through labels and projects, including <strong>Firehouse Recordings</strong> and her activity with the project/band <strong>Pleasure Planet</strong>.</p><p>In her sets, technique is at the service of emotion and place: building community, sustaining the groove and elevating the dance floor with a mix of classic references and contemporary sensibility.</p>"
-    },
-    "konduku": {
-      "intro": "Dutch-Turkish producer and DJ based in Berlin, specialist in hypnotic percussion, polyrhythms and atmospheres that breathe between the abstract and the club.",
-      "bio": "<p><strong>Konduku</strong> (Ruben Üvez) is a producer and DJ with Dutch-Turkish roots, known for a sonic language where rhythm rules: broken grooves, layers of texture and a very physical way of building tension without resorting to easy hits. His music moves naturally between ambient, broken beat and lucid techno, with a particular taste for rhythmic complexity and spatial depth.</p><p>His debut album, <strong>Kıran</strong>, released by <strong>Nous'klaer Audio</strong>, also functions as a connection with his heritage and with the idea of place, something reflected in his detailed approach to production. Additionally, he has released music on reference labels of the more advanced spectrum, such as <strong>Delsin</strong> (Mantis series) or <strong>Spazio Disponibile</strong>, among others.</p><p>As a DJ, his narrative is enveloping and patient; he has been linked to the Amsterdam scene with a residency at <strong>De School</strong> and today he transfers that same precision to European dance floors from his base in Berlin.</p>"
-    },
-    "lukas-wigflex": {
-      "intro": "DJ, promoter and founder of the Wigflex label and collective from Nottingham, with an eclectic sound crossing techno, electro, breaks and bass music.",
-      "bio": "<p><strong>Lukas Wigflex</strong> is a DJ, promoter and founder of <strong>Wigflex</strong>, a label and collective born in Nottingham that has become one of the most respected platforms in the British underground. From its beginnings, Wigflex has championed bold and eclectic programming, giving space to emerging and established artists who share an open, label-free vision of electronic music.</p><p>As a DJ, Lukas delivers broad and unpredictable sets: from techno to electro, from breaks to bass music, passing through more atmospheric and abstract moments. His style reflects the label's own philosophy: curiosity, risk and a genuine connection with the dance floor. He has played at clubs and festivals across Europe, bringing that singular Nottingham energy to international contexts.</p><p>Beyond his work behind the decks, his role as curator and promoter has been fundamental in building community and giving visibility to a scene that, from a not-so-obvious city, has managed to resonate on a global scale.</p>"
-    },
-    "lucient": {
-      "intro": "Restless and versatile Barcelona-based selector, member of Lapsus and resident at LAUT, with a broad narrative capable of sustaining 12-hour marathons.",
-      "bio": "<p><strong>Lucient</strong> (Mario G. Quelart) is one of the most stimulating DJs on Barcelona's electronic scene, recognized for constant curiosity and a way of DJing that prioritizes the journey. His palette is wide and his technique relies on long transitions and patient construction of atmosphere, with sessions that can stretch to marathon format.</p><p>He is part of the <strong>Lapsus</strong> collective and is resident at <strong>LAUT</strong>, as well as hosting the <strong>Synesthésiques</strong> program on <strong>Dublab.es</strong>, spaces from which he has helped weave community and open windows to avant-garde sounds. He is also half of the duo <strong>C.E.E. Shepherds</strong>, alongside Albert Salinas.</p><p>As a producer, he has been consolidating his work with releases in the Lapsus environment, including the album <strong>Sa Casa Des Carbó</strong>, where he transfers that narrative sensibility from the DJ to a language of his own between the atmospheric and the club.</p>"
-    },
-    "melina-serser": {
-      "intro": "DJ and producer with a sound that fuses house, techno and enveloping atmospheres.",
-      "bio": "<p><strong>Melina Serser</strong> is a DJ and producer. Her proposal connects house, techno and atmospheric textures with a careful dance floor narrative and a selection that prioritises groove and emotion.</p>"
-    },
-    "sleep-d": {
-      "intro": "Melbourne (Naarm) duo and heads of Butter Sessions, known for analog live sets and a sound between dub techno, mutant house, ambient and acid.",
-      "bio": "<p><strong>Sleep D</strong> is the duo formed by Maryos Syawish and Corey Kikos, two friends from Melbourne (Naarm) who have built a career marked by love for hardware, vintage synths and constant exploration of groove. Their music and live sets move between mutated house, dub techno, ambient and psychotropic drifts, with a very clear sensibility for the dance floor and the journey.</p><p>Besides their own releases, they are a key piece of the Australian underground as heads of the <strong>Butter Sessions</strong> label, a platform from which they have promoted like-minded artists and defined a scene sound with international reach.</p><p>Their discography highlights works like <strong>Rebel Force</strong> and <strong>Electronic Arts</strong>, and projects that expand their universe beyond the club, including collaborations and reinterpretations that show their interest in sound design and narrative.</p>"
-    },
-    "sugar-free": {
-      "intro": "Madrid-born DJ and producer based in Berlin, with chameleon-like taste and emotional approach: sets that change skin without losing the pulse of dance.",
-      "bio": "<p><strong>Sugar Free</strong> was born in Madrid and grew up in a very musical family environment, surrounded by records and instruments. Forged in the local scene, she made the international leap when <strong>DJ Hell</strong> programmed her for her first dates outside Spain, and since then she has been expanding her radius of action with a flexible and very personal proposal.</p><p>In 2016 she moved to Berlin, where she finished tuning an artistic identity that flees from orthodoxy: selections that can cross electro, house, italo or more acid edges, always with a narrative designed for the space and the audience. In the city she has also promoted her own initiatives and collaborations, connecting with different collectives.</p><p>As a producer, her music reflects that same openness. In 2025 she released <strong>Disociando</strong> on the <strong>Icelab</strong> label, a work that consolidates her approach: detail, surprise and emotional connection with the dance floor.</p>"
-    },
-    "unreal-vibes": {
-      "intro": "Collective or project with a sound that explores house, techno and dance floor vibrations.",
-      "bio": "<p><strong>Unreal Vibes</strong> is a project that connects house, techno and club atmospheres with a proposal centred on groove and the dance experience.</p>"
-    },
-    "vlada": {
-      "intro": "DJ born in Moscow with musical training and a hypnotic sound of long transitions; a constant bridge between Moscow and Berlin.",
-      "bio": "<p><strong>Vlada</strong> was born in Moscow and started with piano as a child, nourishing a broad listening also marked by her father's jazz and funk collection. That training shows in her way of building sessions: patience, musicality and fine control of tempo and dynamics.</p><p>Her name has been linked to the Moscow scene for years, with a long-running residency at <strong>Arma17</strong>, and a presence that extends equally to Berlin. Her sets stand out for long transitions and a hypnotic pulse that mixes depth and tension without hurry, sustaining the narrative for hours.</p><p>Besides the booth, she has developed curatorial projects and, in 2020, launched her own label, <strong>Fauna</strong>, as a natural extension of her sonic universe.</p>"
-    },
-    "willikens": {
-      "intro": "Cult selector from Düsseldorf, resident at Salon des Amateurs, with a sound between new wave, industrial, electro, EBM and the unclassifiable.",
-      "bio": "<p><strong>Lena Willikens</strong>, from Düsseldorf, has earned a reputation as one of the most original DJs of her generation. Resident for years at <strong>Salon des Amateurs</strong>, her sets cross new wave, industrial, electro, EBM and unclassifiable sounds with an internal logic that defies any convention.</p><p>Her radical approach to club music, where labels dissolve, has made her a reference point for those who understand the dance floor as a territory for exploration without predefined limits. She has released on labels like <strong>Cómeme</strong> and <strong>Dekmantel</strong>, and her collaborations show that same insatiable curiosity.</p><p>At RIT/MO, she will perform in B2B format with <strong>Ivkovic</strong>: two immense musical libraries that cross and dialogue, generating unique, unpredictable and deeply immersive sessions.</p>"
-    },
-    "ivkovic": {
-      "intro": "Long-running selector with roots between the Balkans and Germany, known for marathon sessions spanning ambient, kosmische musik, arcane techno and global rarities.",
-      "bio": "<p><strong>Vladimir Ivkovic</strong> is a long-running selector with roots between the Balkans and Germany, known for marathon sessions that can span from ambient and kosmische musik to arcane techno and global rarities. His ability to bridge genres, eras and geographies places him as an essential reference of the European underground.</p><p>Linked to the <strong>Offen Music</strong> label and a regular on <strong>NTS</strong> radio, Ivkovic is a tireless digger and scene connector whose trajectory spans decades of immersion in the most advanced music.</p><p>At RIT/MO, he will share the decks with <strong>Willikens</strong> in B2B format: an extraordinary combination that transcends the conventional DJ format and promises a unique, unrepeatable listening experience.</p>"
-    }
-  },
+  "artists": {},
   "previous": {
     "title": "Previous editions",
     "2023": "Previous edition (2023)",
@@ -170,7 +84,7 @@
     "intro": "Accommodation in Granada, Atarfe, and Nearby Villages",
     "granada": {
       "title": "Granada city",
-      "text": "It is located <strong>only 15 minutes by car</strong> from the festival site. Although you can go to the festival by car since private parking is offered, we recommend that you take the bus. If you are staying in Granada, you can take the <busFAQLink>round-trip buses</busFAQLink> that the organization will enable."
+      "text": "It is located <strong>only 15 minutes by car</strong> from the festival site."
     },
     "pueblos": {
       "title": "Nearest towns",
@@ -208,19 +122,6 @@
   "location": {
     "title": "Location",
     "large": "Natural area Ermita de los Tres Juanes, Atarfe, Granada"
-  },
-  "bus": {
-    "title": "Shuttle bus tickets for RIT/MO are now available!",
-    "intro": "Buses will run from Granada to the festival site (round trip), with no intermediate stops.",
-    "introRich": "Buses will run from <strong>Granada to the festival site</strong> (round trip), <strong>with no intermediate stops</strong>.",
-    "p1": "<strong>Granada pick-up point:</strong> Roundabout at Centro Comercial Neptuno, next to O2 Gym.",
-    "p2": "<strong>Price:</strong> {busTripPrice} per trip.",
-    "p3": "You can purchase a <strong>ONE-WAY</strong> ticket or a <strong>ROUND-TRIP</strong> ticket online.",
-    "p4": "To add the RETURN trip, start by selecting your ONE-WAY ticket. As you proceed through the purchase, you'll have the option to add the return leg.",
-    "p5": "<strong>It’s not possible to buy a RETURN-ONLY ticket online.</strong> Those who only need the return trip must purchase it <strong>directly on the bus</strong> at the time of departure.",
-    "p6": "<strong>Schedules</strong>:",
-    "p7": "<strong>Outbound (Granada → Festival):</strong> fixed departure times to choose from when booking.",
-    "p8": "<strong>Return (Festival → Granada):</strong> open schedule starting at the designated time, with buses departing as they fill up."
   },
   "faqs": {
     "title": "FAQs",
@@ -339,11 +240,11 @@
           },
           "autobus": {
             "q": "Is there a bus service?",
-            "a": "<strong>Yes</strong>, a shuttle bus service is available from Granada (Neptuno shopping center, O2 Gym). <busPageLink>Tickets bus.</busPageLink>"
+            "a": "Not confirmed yet. If there is a shuttle bus this year, we will announce it here."
           },
           "parking": {
             "q": "Is there parking at the venue?",
-            "a": "<strong>Yes</strong>, we have parking available with a daily rate of <strong>{parkingDailyPrice}</strong>. We also recommend using the provided shuttle bus service."
+            "a": "<strong>Yes</strong>, we have parking available with a daily rate of <strong>{parkingDailyPrice}</strong>."
           },
           "horfest": {
             "q": "What are the opening hours?",
