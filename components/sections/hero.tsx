@@ -26,7 +26,7 @@ export default function Hero() {
           {t(isOnSale ? 'earlyBird' : 'earlyBirdSoon')}
         </p>
 
-        {isOnSale && <Buy />}
+        <Buy />
       </div>
 
       <div className="absolute bottom-0 hidden w-full justify-center p-5 text-center z-10">

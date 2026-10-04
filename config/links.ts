@@ -3,10 +3,10 @@ export const links = {
   siteUrl: 'https://ritmofestival.com',
 
   // Ticketing (single source of truth; shared across locales)
-  tickets: 'https://entradastickbox.com/ritmo-2026/50743',
+  tickets: 'https://entradastickbox.com/ritmo-2027/60142',
 
   // Ticketing embed (legacy / alternate provider)
-  ticketsEmbed: 'https://venta.enterticket.es/buy/?id=50743&color=ec4899',
+  ticketsEmbed: 'https://venta.enterticket.es/buy/?id=60142&color=ec4899',
 
   // Social
   instagram: 'https://www.instagram.com/ritmo_festival/',
