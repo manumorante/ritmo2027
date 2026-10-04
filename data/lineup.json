@@ -1,0 +1,141 @@
+{
+  "lineup": [
+    {
+      "name": "Acidheaven",
+      "id": "acidheaven",
+      "image": "",
+      "session": "",
+      "session_id": ""
+    },
+    {
+      "name": "Aurora Halal",
+      "id": "aurora-halal",
+      "br": true
+    },
+    {
+      "name": "Binh",
+      "id": "binh"
+    },
+    {
+      "name": "Daniel Kelsan",
+      "id": "daniel-kelsan",
+      "br": true
+    },
+    {
+      "name": "Deceit",
+      "id": "deceit"
+    },
+    {
+      "name": "DJ Masda",
+      "id": "dj-masda",
+      "br": true
+    },
+    {
+      "name": "Fuentes-Guerra",
+      "id": "fuentes-guerra",
+      "b2b": true
+    },
+    {
+      "name": "Juanito Jones",
+      "id": "juanito-jones",
+      "br": true
+    },
+    {
+      "name": "Glossy Mario",
+      "id": "glossy-mario"
+    },
+    {
+      "name": "John Talabot",
+      "id": "john-talabot",
+      "br": true
+    },
+    {
+      "name": "Kim Ann Foxman",
+      "id": "kim-ann-foxman"
+    },
+    {
+      "name": "Konduku",
+      "id": "konduku",
+      "br": true
+    },
+    {
+      "name": "Lucient",
+      "id": "lucient"
+    },
+    {
+      "name": "Lukas Wigflex",
+      "id": "lukas-wigflex",
+      "br": true
+    },
+    {
+      "name": "Melina Serser",
+      "id": "melina-serser",
+      "br": true
+    },
+    {
+      "name": "Sleep D",
+      "id": "sleep-d"
+    },
+    {
+      "name": "Sugar Free",
+      "id": "sugar-free"
+    },
+    {
+      "name": "Unreal Vibes",
+      "id": "unreal-vibes",
+      "br": true
+    },
+    {
+      "name": "Vlada",
+      "id": "vlada",
+      "br": true
+    },
+    {
+      "name": "Willikens",
+      "id": "willikens",
+      "b2b": true
+    },
+    {
+      "name": "Ivkovic",
+      "id": "ivkovic",
+      "br": true
+    }
+  ],
+  "timetables": {
+    "friday": {
+      "start": 17,
+      "totalHours": 13,
+      "mordisco": [
+        { "start": 18, "end": 21, "name": "FUENTES-GUERRA & JUANITO JONES" },
+        { "start": 21, "end": 24, "name": "WILLIKENS & IVKOVIC" },
+        { "start": 24, "end": 26, "name": "KIM ANN FOXMAN" },
+        { "start": 26, "end": 29, "name": "JOHN TALABOT" }
+      ],
+      "latido": [
+        { "start": 17, "end": 18.5, "name": "UNREAL VIBES" },
+        { "start": 18.5, "end": 20, "name": "LUCIENT" },
+        { "start": 20, "end": 22, "name": "LUKAS WIGFLEX" },
+        { "start": 22, "end": 24, "name": "SLEEP D" },
+        { "start": 24, "end": 26, "name": "AURORA HALAL" }
+      ]
+    },
+    "saturday": {
+      "start": 17,
+      "totalHours": 13,
+      "mordisco": [
+        { "start": 18, "end": 20, "name": "GLOSSY MARIO" },
+        { "start": 20, "end": 22, "name": "ACIDHEAVEN" },
+        { "start": 22, "end": 24, "name": "DJ MASDA" },
+        { "start": 24, "end": 26, "name": "SUGAR FREE" },
+        { "start": 26, "end": 29, "name": "BINH" }
+      ],
+      "latido": [
+        { "start": 17, "end": 18.5, "name": "DECEIT" },
+        { "start": 18.5, "end": 20, "name": "DANIEL KELSAN" },
+        { "start": 20, "end": 22, "name": "MELINA SERSER" },
+        { "start": 22, "end": 24, "name": "VLADA" },
+        { "start": 24, "end": 26, "name": "KONDUKU" }
+      ]
+    }
+  }
+}

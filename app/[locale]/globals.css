@@ -1,0 +1,126 @@
+@import "tailwindcss";
+@import "../../styles/tokens.css";
+
+@theme {
+  --color-primary: #a4752a;
+  --color-main: oklch(26.9% 0 0);
+  --color-gray: oklch(44.2% 0.017 285.786);
+  --color-facebook: #1877f2;
+}
+
+@layer base {
+  html {
+    @apply scroll-pt-12 xl:scroll-pt-24;
+  }
+
+  body {
+    @apply text-xl md:text-lg font-light text-main bg-white;
+  }
+
+  main {
+    @apply min-h-[86vh];
+  }
+
+  strong {
+    @apply font-semibold;
+  }
+
+  a {
+    @apply underline decoration-1 decoration-inherit underline-offset-4;
+  }
+
+  p {
+    @apply mb-4;
+  }
+
+  html.lenis,
+  html.lenis body {
+    height: auto;
+  }
+
+  .lenis.lenis-smooth [data-lenis-prevent] {
+    overscroll-behavior: contain;
+  }
+
+  .lenis.lenis-stopped {
+    overflow: clip;
+  }
+
+  .lenis.lenis-smooth iframe {
+    pointer-events: none;
+  }
+}
+
+@layer components {
+  .is-modal-open {
+    /* when modal active */
+    touch-action: none;
+    -webkit-overflow-scrolling: none;
+    overflow: hidden;
+    /* Other browsers */
+    overscroll-behavior: none;
+  }
+
+  .html-content a {
+    @apply underline decoration-1 decoration-inherit underline-offset-4;
+  }
+
+  .html-content p {
+    @apply mb-4;
+  }
+  .html-content h1 {
+    @apply py-6 text-3xl text-primary;
+  }
+
+  .html-content h2 {
+    @apply font-semibold text-primary text-xl md:text-2xl no-underline block mt-4 mb-2;
+  }
+
+  .ml-form-embedWrapper.embedForm {
+    background-color: #ffffffc1 !important;
+  }
+
+  .section {
+    @apply py-12 md:py-24 lg:py-32;
+  }
+
+  .pageTitle {
+    @apply pt-3 pb-5 text-3xl text-primary font-extralight;
+  }
+
+  .sectionTitle {
+    @apply font-medium text-primary text-2xl no-underline block mb-2;
+  }
+
+  /* Slider */
+  .swiper {
+    width: 100%;
+    height: 100%;
+  }
+
+  .swiper-slide {
+    padding: 0;
+  }
+}
+
+:root {
+  --swiper-theme-color: #ffffff !important;
+}
+
+@utility container {
+  @apply max-w-7xl mx-auto px-5;
+}
+
+@utility subcontainer {
+  @apply max-w-4xl mx-auto px-5;
+}
+
+@layer utilities {
+  .Page {
+    @apply pb-[4.8rem];
+  }
+
+  .header-flat {
+    @apply h-[65px] bg-white w-full sticky top-0 z-20;
+  }
+}

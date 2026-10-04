@@ -1,0 +1,364 @@
+{
+  "generic": {
+    "home": "Inicio",
+    "tickets": "Tickets",
+    "buyTickets": "Comprar tickets",
+    "schedule": "Horarios",
+    "privacy": "Privacidad",
+    "legal": "Legal",
+    "viewMore": "Ver más",
+    "organizer": "Organiza",
+    "partners": "Colabora",
+    "ticketing": "Entradas",
+    "lastPassesNotice": "Últimos abonos al precio actual - El 3/02 llegan nuevas confirmaciones y el precio sube"
+  },
+  "menu": [
+    { "title": "Tickets", "href": "tickets" },
+    { "title": "¿Qué es RIT/MO?", "href": "about" },
+    { "title": "Ubicación", "href": "location" },
+    { "title": "Bus", "href": "bus" },
+    { "title": "Alojamiento", "href": "accommodation" },
+    { "title": "Aeropuertos", "href": "airports" },
+    { "title": "FAQs", "href": "faqs" }
+  ],
+  "tickets": {
+    "earlyBird": "Abonos a precio reducido ya a la venta!",
+    "buy": "Comprar tickets"
+  },
+  "date": {
+    "short": "29 y 30 de mayo",
+    "large": "29 y 30 de mayo de 2026"
+  },
+  "newsletter": {
+    "title": "Newsletter",
+    "text": "¿RIT/MO? Acceso anticipado a las noticias sobre RIT/MO, venta de entradas, fechas importantes y más."
+  },
+  "timetables": {
+    "title": "Horarios",
+    "all": {
+      "day": "Todos",
+      "opening": "Apertura de puertas: {fridayDoor}"
+    },
+    "friday": {
+      "day": "Viernes 29",
+      "opening": "Apertura de puertas: {fridayDoor}"
+    },
+    "saturday": {
+      "day": "Sábado 30",
+      "opening": "Apertura de puertas: {saturdayDoor}"
+    }
+  },
+  "lineup": {
+    "title": "Line-up",
+    "more": "more to be announced..."
+  },
+  "stages": {
+    "main": "Escenario MORDISCO",
+    "second": "Escenario LATIDO"
+  },
+  "accommodation": {
+    "title": "Recomendaciones para alojamiento",
+    "intro": "Alojamiento en Granada, Atarfe y pueblos cercanos",
+    "granada": {
+      "title": "Granada",
+      "text": "Está situada a <strong>sólo 15 minutos en coche</strong> del recinto del festival. Aunque puedes ir al festival en coche dado que se ofrece parking privado, te recomendamos que cojas el bus. Si te alojas en Granada, podrás coger los <busFAQLink>buses ida-vuelta</busFAQLink> que habilitará la organización."
+    },
+    "pueblos": {
+      "title": "Pueblos más cercanos",
+      "text1": "Una segunda opción es alojarse en algunos de los <strong>pueblos más cercanos</strong> al recinto del festival. Si se hace esto, recomendamos ir al festival en taxi en grupos de 3-4 personas. El pueblo más cercano es <strong>Atarfe, a 8 minutos en coche</strong>. Si se elige esta opción el precio del taxi de ida es alrededor de {taxiOneWayPrice} la ida. Recomendamos acordar la vuelta con un servicio de taxi de 24h (el precio del taxi a la vuelta se encarece a unos {taxiReturnMinPrice} o {taxiReturnMaxPrice} al tener que llamarlo para que acuda al recinto a recoger a los usuarios).",
+      "text": "Alojarse en pueblos cercanos al festival, como <strong>Atarfe</strong>, a <strong>8 minutos</strong> en coche. Se recomienda ir en <strong>taxi</strong> en grupos de <strong>3-4 personas</strong>. El precio del taxi de <strong>ida</strong> es aproximadamente <strong>{taxiOneWayPrice}</strong>, y la <strong>vuelta</strong>, al necesitar un servicio de taxi <strong>24h</strong>, cuesta entre <strong>{taxiReturnMinPrice}</strong> y <strong>{taxiReturnMaxPrice}</strong>.",
+      "note": "Al finalizar cada jornada del festival, habrá espera para el taxi debido a la alta demanda. No hay parada de taxi o Uber en el recinto, por lo que es necesario llamar a un servicio de taxis disponible."
+    },
+    "atarfe": {
+      "title": "Junto al pueblo de Atarfe",
+      "text1": "Junto al pueblo de Atarfe, para el alojamiento recomendamos <strong>Albolote</strong>, situado a <strong>10 minutos en coche</strong>. Aunque está unos minutos más lejos del recinto, este pueblo cuenta con servicio de Tranvía desde el pueblo hasta la ciudad de Granada. En el caso de querer visitar Granada, la opción del Tranvía en muy cómoda. Para el resto de pueblos cercanos al recinto, en el caso de querer ir a Granada, se deberán coger los buses públicos.",
+      "text": "Junto a <strong>Atarfe</strong>, recomendamos alojarse en <strong>Albolote</strong>, a <strong>10 minutos en coche</strong>. Aunque está algo más lejos del recinto, cuenta con <strong>Tranvía</strong> directo a <strong>Granada</strong>, opción muy cómoda para visitar la ciudad. En otros pueblos cercanos, será necesario usar <strong>buses públicos</strong> para ir a Granada."
+    },
+    "more": "Ver recomendaciones de alojamiento"
+  },
+  "airports": {
+    "title": "Guia de vuelos y aeropuertos",
+    "intro": "Aeropuertos más cercanos y cómo llegar a Granada fácilmente si viajas en avión",
+    "more": "Ir a guiá de vuelos",
+    "bus": "Bus",
+    "taxi": "Taxi",
+    "rent": "Coche de alquiler",
+    "granada": {
+      "title": "Aeropuerto Federico García Lorca Granada-Jaén",
+      "text": "Ubicado a 15 km al oeste de Granada, este es el aeropuerto más cercano a la ciudad. Es la opción más conveniente por su proximidad, aunque ofrece pocas conexiones internacionales directas.",
+      "how": "Cómo llegar desde el aeropuerto a Granada:",
+      "taxi": "Hay taxis disponibles fuera de la terminal del aeropuerto. El viaje a Granada lleva alrededor de 20 minutos, dependiendo del tráfico con un coste aproximado de {airportTaxiPrice}.",
+      "bus": "La forma más económica de llegar del aeropuerto de Granada al centro es en autobús de ALSA por {airportBusPrice}. La parada está fuera de la terminal y el billete se compra al conductor. Los horarios se ajustan a los vuelos."
+    },
+    "malaga": {
+      "title": "Aeropuerto de Málaga",
+      "text": "Aunque un poco más distante, a unos 135 km al sur de Granada, el Aeropuerto de Málaga es un importante centro internacional con una amplia variedad de vuelos. Es una excelente alternativa para quienes buscan más opciones de vuelo.",
+      "how": "Como llegar desde el aeropuerto de Málaga:",
+      "rent": "Para quienes buscan flexibilidad, alquilar un coche es ideal. Los servicios de alquiler están disponibles en ambos aeropuertos, permitiéndote explorar los alrededores de Granada a tu propio ritmo.",
+      "bus": "Hay servicios directos de autobús desde el Aeropuerto de Málaga a Granada, con un tiempo de viaje de aproximadamente 2 horas."
+    }
+  },
+  "location": {
+    "title": "Ubicación",
+    "large": "Paraje natural Ermita de los Tres Juanes<br></br>18230 Atarfe, Granada, España"
+  },
+  "bus": {
+    "title": "¡Ya puedes conseguir tu ticket para el bus lanzadera de RIT/MO!",
+    "intro": "Los autobuses irán desde Granada al recinto del festival (ida y vuelta), sin paradas intermedias.",
+    "introRich": "Los autobuses irán desde <strong>Granada al recinto del festival</strong> (ida y vuelta), <strong>sin paradas intermedias</strong>.",
+    "p1": "<strong>Parada en Granada:</strong> Rotonda del Centro Comercial Neptuno, junto al Gimnasio O2.",
+    "p2": "<strong>Precio:</strong> {busTripPrice} por trayecto.",
+    "p3": "Puedes adquirir tu billete de <strong>IDA</strong> o de <strong>IDA + VUELTA</strong> de forma online",
+    "p4": "Si deseas incluir la VUELTA, primero selecciona el billete de IDA y, al avanzar en el proceso de compra, encontrarás la opción de añadir la vuelta.",
+    "p5": "<strong>No es posible comprar solo el billete de VUELTA online.</strong> Quienes deseen únicamente la vuelta deberán comprarlo <strong>directamente en el bus</strong> en el momento de regresar.",
+    "p6": "<strong>Horarios</strong>",
+    "p7": "<strong>IDA:</strong> con horarios específicos que deberás seleccionar al comprar",
+    "p8": "<strong>VUELTA:</strong> servicio continuo a partir de la hora establecida; los buses saldrán según se vayan llenando"
+  },
+  "about": {
+    "title": "¿Qué es RIT/MO?",
+    "slogan": "Música, Naturaleza y Otras Expresiones Culturales",
+    "intro": "RIT/MO es un festival de música electrónica único, que combina un ambiente íntimo en plena naturaleza con un impresionante lineup de artistas nacionales e internacionales. Un lujo para los amantes de la música electrónica.",
+    "more": "Saber más de nuestro festival",
+    "text": "Música electrónica en plena naturaleza con un ambiente íntimo",
+    "text2": "RIT/MO se distingue como una joya única en el vasto universo de los festivales de música electrónica, tanto a nivel nacional como internacional. Su singularidad radica en una serie de características distintivas, entre las que sobresalen su propósito de ser un festival íntimo con un aforo limitado y su impresionante ubicación en plena naturaleza.",
+    "text3": "Aunque RIT/MO se presenta en un formato de festival tradicional, con dos días de programación musical y dos escenarios, se desmarca completamente de la masividad de los macrofestivales. Aquí, los asistentes pueden disfrutar de la música con suficiente espacio para bailar, sin las molestas colas para acceder al recinto, ordenar en la barra o usar los baños.",
+    "text4": "Pero lo que verdaderamente encanta es su ubicación: las faldas de la majestuosa Sierra Elvira, en Atarfe, Granada. Este entorno natural convierte cada baile en una experiencia única e inolvidable. En RIT/MO, no solo se escucha la música, sino que se vive y se siente en un marco incomparable.",
+    "text5": "¿Tienes RIT/MO?"
+  },
+  "artists": {
+    "acidheaven": {
+      "intro": "DJ y productora nacida en Canarias y asentada en Berlín, con un enfoque de club sin etiquetas: del house y el acid a ritmos tribales/progresivos y percusión techno.",
+      "bio": "<p><strong>Acidheaven</strong> es una DJ y productora española afincada en Berlín. Con raíces entre Canarias y Granada, se dio a conocer por una selección fluida y poco predecible, capaz de conectar clásicos de house y acid con derivas más rápidas y percutivas que miran al hardtek/acidcore y a la energía free party.</p><p>Es cofundadora del colectivo <strong>MAREO</strong>, un proyecto nacido en Granada que reivindica una cultura de club abierta y diversa, y que entiende la pista como un espacio para mezclar escenas, tempos y referencias sin jerarquías. En paralelo, es residente en las fiestas <strong>MARICAS/FLINTA*</strong>, donde el foco está en construir entornos seguros e inclusivos y en amplificar voces infra-representadas dentro de la electrónica.</p><p>Su recorrido la ha llevado por clubs y festivales de España y Europa, y en cada sesión mantiene esa misma idea: sorpresa, narrativa y riesgo, pero siempre al servicio del baile.</p>"
+    },
+    "binh": {
+      "intro": "DJ y productor alemán afincado en Berlín, con un sonido profundo y envolvente entre house, techno y dub que prioriza la atmósfera y el groove.",
+      "bio": "<p><strong>Binh</strong> es un DJ y productor alemán que ha ido construyendo su nombre desde Berlín con una propuesta basada en la profundidad, la paciencia y un gusto refinado por el groove. Su sonido se mueve entre house, techno y dub, con una clara inclinación hacia lo hipnótico y lo envolvente: sets largos donde cada transición cuenta y donde la pista se convierte en un espacio de escucha colectiva.</p><p>Es cofundador del sello <strong>Smallville Records</strong>, una referencia del deep house y del sonido de Hamburgo que ha contribuido a definir toda una estética dentro de la electrónica europea. Además, ha publicado música en sellos como <strong>Wax</strong> y <strong>Stripped</strong>, siempre con una identidad discreta pero reconocible.</p><p>Como DJ, su narrativa es larga y envolvente; ha sido residente en clubes como <strong>Panorama Bar</strong> en Berlín, donde su capacidad para sostener sesiones extensas y construir atmósferas progresivas lo ha convertido en un habitual. Su enfoque huye del impacto fácil y apuesta por la inmersión.</p>"
+    },
+    "aurora-halal": {
+      "intro": "Productora y DJ neoyorquina que convierte la pista en un espacio emocional y transformador, entre psicodelia oscura, intensidad metálica y pulsos de techno.",
+      "bio": "<p><strong>Aurora Halal</strong> es una productora y DJ radicada en Nueva York, conocida por una visión del club que combina cuerpo y mente: música de baile como vehículo de catarsis, trance y transformación. Sus sesiones, ya sea en formato DJ o en directo con hardware, se mueven entre texturas oscuras y psicodélicas, sensualidad brumosa e impactos de energía industrial.</p><p>Además de su trabajo como artista, es una figura clave de la escena underground de Brooklyn: impulsa la serie <strong>Mutual Dreaming</strong> (también como plataforma de lanzamientos) y cofundó el festival <strong>Sustain-Release</strong>, un punto de encuentro para sonidos avanzados y comunidad DIY.</p><p>En la última década ha llevado su propuesta por clubs y festivales afines a escala global, con residencias y apariciones regulares en lugares de referencia: residente en <strong>Nowadays</strong> (NYC), habitual en <strong>Berghain</strong> (Berlín) y anteriormente vinculada como residente a <strong>De School</strong> (Ámsterdam).</p>"
+    },
+    "daniel-kelsan": {
+      "intro": "DJ y productor con un sonido que conecta house, techno y grooves profundos.",
+      "bio": "<p><strong>Daniel Kelsan</strong> es DJ y productor. Su propuesta se mueve entre house, techno y grooves profundos, con una narrativa cuidada y una selección que prioriza la atmósfera y el baile.</p>"
+    },
+    "deceit": {
+      "intro": "DJ y productora británica con un sonido oscuro y mutante entre electro, techno industrial y texturas experimentales.",
+      "bio": "<p><strong>Deceit</strong> es una DJ y productora británica que se ha labrado un perfil singular dentro de la electrónica más oscura y experimental. Sus sets combinan electro retorcido, techno industrial, EBM y texturas abstractas, construyendo narrativas densas y envolventes que no buscan el clímax fácil sino la inmersión progresiva.</p><p>Su trabajo como productora refleja esa misma tensión entre lo rítmico y lo atmosférico, con lanzamientos que exploran territorios limítrofes entre el club y la instalación sonora. Ha publicado en sellos afines a esa estética avanzada y ha sido programada en festivales y clubs que apuestan por propuestas arriesgadas y fuera de lo convencional.</p><p>En la cabina, <strong>Deceit</strong> despliega una selección precisa y poco predecible, con un dominio del tempo y de la dinámica que convierte cada sesión en una experiencia de escucha intensa. Su propuesta conecta con una tradición de club que entiende la pista como un espacio de exploración y no solo de consumo.</p>"
+    },
+    "dj-masda": {
+      "intro": "DJ y productor japonés, referente del deep house y el sonido de cabina hipnótico.",
+      "bio": "<p><strong>DJ Masda</strong> es un DJ y productor japonés, figura clave de la escena de deep house y house de raíz. Su sonido se caracteriza por grooves profundos, percusión orgánica y una narrativa de cabina paciente que prioriza el viaje y la inmersión.</p>"
+    },
+    "fuentes-guerra": {
+      "intro": "DJ de la escena granadina con un sonido enraizado en el house, el disco y los grooves cálidos que conectan lo local con lo universal.",
+      "bio": "<p><strong>Fuentes-Guerra</strong> es una de las figuras clave de la escena electrónica de Granada, con una trayectoria marcada por la complicidad con su comunidad local y un gusto amplio que se mueve entre house, disco, grooves tropicales y derivas más cósmicas, siempre con la pista de baile como brújula.</p><p>Ha contribuido activamente al tejido cultural de la escena granadina, participando en colectivos, eventos y proyectos que han ayudado a consolidar una comunidad vibrante y diversa en torno a la música electrónica. Su conocimiento del terreno local se complementa con una mirada abierta hacia sonidos de fuera, generando un diálogo constante entre lo cercano y lo global.</p><p>En RIT/MO, actuará en formato B2B con <strong>Juanito Jones</strong>, una combinación que promete selecciones que se complementan, transiciones fluidas y una capacidad natural para leer el momento y adaptar la energía.</p>"
+    },
+    "juanito-jones": {
+      "intro": "DJ granadino con un instinto certero para la pista y una energía contagiosa que celebra el baile desde la cercanía y la autenticidad.",
+      "bio": "<p><strong>Juanito Jones</strong> es un DJ granadino que ha ido ganándose el respeto del público y de sus compañeros de profesión a base de sesiones enérgicas, bien trazadas y con un sentido innato del groove. Su paleta se mueve entre house, disco editado y texturas más arriesgadas, siempre con una lectura atenta del momento y del espacio.</p><p>Parte activa de la escena electrónica de Granada, ha participado en colectivos y noches que han dado forma a la cultura de club de la ciudad, aportando una energía y un instinto certero para la pista que lo distinguen como selector.</p><p>En RIT/MO, compartirá cabina con <strong>Fuentes-Guerra</strong> en formato B2B: una combinación que celebra el baile desde la cercanía, la autenticidad y la conexión directa con su propio territorio.</p>"
+    },
+    "john-talabot": {
+      "intro": "Productor y DJ barcelonés, referente del house emocional y las atmósferas envolventes.",
+      "bio": "<p><strong>John Talabot</strong> es productor y DJ barcelonés, una de las voces más reconocibles del house contemporáneo. Su música y sus sets exploran atmósferas emocionales, grooves cálidos y una sensibilidad que conecta lo orgánico con lo electrónico.</p>"
+    },
+    "glossy-mario": {
+      "intro": "DJ y digger madrileño, fundador del sello Glossy Mistakes, con una obsesión por el hallazgo: relecturas, rarezas y grooves de club con vocación exploratoria.",
+      "bio": "<p><strong>Glossy Mario</strong> es una de esas figuras que entienden la cabina como un laboratorio de escucha. Desde Madrid, ha construido un perfil reconocido por su trabajo de excavación y por sets que conectan house, techno y psicodelias de pista desde un hilo atmosférico y rítmico, sin miedo a lo extraño ni a lo inesperado.</p><p>Es el fundador de <strong>Glossy Mistakes</strong>, un sello con vocación internacional que combina publicaciones contemporáneas y reediciones, siempre con el foco puesto en rescatar material singular y situarlo de nuevo en contexto. En paralelo, su actividad en radio ha sido clave para difundir esa mirada: con residencia mensual en <strong>Kiosk Radio</strong> y apariciones en plataformas europeas como <strong>NTS</strong>.</p><p>Su trayectoria lo ha llevado a pinchar en distintos puntos del circuito internacional, manteniendo una firma clara: selección curiosa, narrativa cuidada y una lectura del dancefloor que prioriza el viaje por encima de la etiqueta.</p>"
+    },
+    "kim-ann-foxman": {
+      "intro": "DJ, productora y vocalista nacida en Hawái, figura clave de la cultura club queer de Nueva York, entre house crudo, acidez y energía rave.",
+      "bio": "<p><strong>Kim Ann Foxman</strong> es DJ, productora y vocalista, con raíces en Hawái y una trayectoria profundamente ligada a la vida nocturna y a las comunidades queer de Estados Unidos. Tras pasar por escenas como San Francisco, se asentó en Nueva York y desde ahí ha desarrollado una identidad de cabina directa y física, con un amor evidente por el house en su versión más cruda y por la tensión del acid y el techno.</p><p>Muchos la conocieron internacionalmente por su papel como vocalista en <strong>Hercules &amp; Love Affair</strong>, pero su recorrido como selectora y productora va mucho más allá de ese capítulo: ha impulsado su propio universo sonoro a través de sellos y proyectos, incluyendo <strong>Firehouse Recordings</strong> y su actividad con el proyecto/banda <strong>Pleasure Planet</strong>.</p><p>En sus sets, la técnica está al servicio de la emoción y del lugar: construir comunidad, sostener el groove y elevar la pista con una mezcla de referencias clásicas y sensibilidad contemporánea.</p>"
+    },
+    "konduku": {
+      "intro": "Productor y DJ neerlandés-turco afincado en Berlín, especialista en percusión hipnótica, polirritmos y atmósferas que respiran entre lo abstracto y lo club.",
+      "bio": "<p><strong>Konduku</strong> (Ruben Üvez) es un productor y DJ de raíces neerlandés-turcas, conocido por un lenguaje sonoro donde el ritmo manda: grooves quebrados, capas de textura y una manera muy física de construir tensión sin recurrir al golpe fácil. Su música se mueve con naturalidad entre ambient, broken beat y techno lúcido, con un gusto particular por la complejidad rítmica y la profundidad espacial.</p><p>Su debut en largo, <strong>Kıran</strong>, publicado por <strong>Nous'klaer Audio</strong>, funciona también como una conexión con su herencia y con la idea de lugar, algo que se refleja en su aproximación detallista a la producción. Además, ha editado música en sellos de referencia del espectro más avanzado, como <strong>Delsin</strong> (serie Mantis) o <strong>Spazio Disponibile</strong>, entre otros.</p><p>Como DJ, su narrativa es envolvente y paciente; ha estado vinculado a la escena de Ámsterdam con residencia en <strong>De School</strong> y hoy traslada esa misma precisión a pistas europeas desde su base en Berlín.</p>"
+    },
+    "lukas-wigflex": {
+      "intro": "DJ, promotor y fundador del sello y colectivo Wigflex desde Nottingham, con un sonido ecléctico que cruza techno, electro, breaks y bass music.",
+      "bio": "<p><strong>Lukas Wigflex</strong> es DJ, promotor y fundador de <strong>Wigflex</strong>, un sello y colectivo nacido en Nottingham que se ha convertido en una de las plataformas más respetadas del underground británico. Desde sus inicios, Wigflex ha apostado por una programación arriesgada y ecléctica, dando espacio a artistas emergentes y consolidados que comparten una visión abierta y sin etiquetas de la música electrónica.</p><p>Como DJ, Lukas despliega sets amplios y poco predecibles: del techno al electro, de los breaks a la bass music, pasando por momentos más atmosféricos y abstractos. Su estilo refleja la filosofía del propio sello: curiosidad, riesgo y una conexión genuina con la pista. Ha pinchado en clubs y festivales por toda Europa, llevando esa energía singular de Nottingham a contextos internacionales.</p><p>Además de su labor en la cabina, su papel como curador y promotor ha sido fundamental para construir comunidad y dar visibilidad a una escena que, desde una ciudad no tan obvia, ha logrado resonar a escala global.</p>"
+    },
+    "lucient": {
+      "intro": "Selector barcelonés inquieto y versátil, miembro de Lapsus y residente en LAUT, con una narrativa amplia capaz de sostener maratones de 12 horas.",
+      "bio": "<p><strong>Lucient</strong> (Mario G. Quelart) es uno de los DJs más estimulantes de la escena electrónica de Barcelona, reconocido por una curiosidad constante y por una forma de pinchar que prioriza el recorrido. Su paleta es amplia y su técnica se apoya en transiciones largas y una construcción paciente del clima, con sesiones que pueden estirarse hasta el formato maratón.</p><p>Forma parte del colectivo <strong>Lapsus</strong> y es residente en <strong>LAUT</strong>, además de conducir el programa <strong>Synesthésiques</strong> en <strong>Dublab.es</strong>, espacios desde los que ha ayudado a tejer comunidad y a abrir ventanas a sonidos de vanguardia. También es la mitad del dúo <strong>C.E.E. Shepherds</strong>, junto a Albert Salinas.</p><p>Como productor, ha ido consolidando su obra con trabajos publicados en el entorno de Lapsus, incluyendo el álbum <strong>Sa Casa Des Carbó</strong>, donde traslada esa sensibilidad narrativa del DJ a un lenguaje propio entre lo atmosférico y lo club.</p>"
+    },
+    "melina-serser": {
+      "intro": "DJ y productora con un sonido que fusiona house, techno y atmósferas envolventes.",
+      "bio": "<p><strong>Melina Serser</strong> es DJ y productora. Su propuesta conecta house, techno y texturas atmosféricas con una narrativa de pista cuidada y una selección que prioriza el groove y la emoción.</p>"
+    },
+    "sleep-d": {
+      "intro": "Dúo de Melbourne (Naarm) y responsables de Butter Sessions, conocidos por directos analógicos y un sonido entre dub techno, house mutante, ambient y acid.",
+      "bio": "<p><strong>Sleep D</strong> es el dúo formado por Maryos Syawish y Corey Kikos, dos amigos de Melbourne (Naarm) que han construido una trayectoria marcada por el amor al hardware, a los sintes vintage y a la exploración constante del groove. Su música y sus directos se mueven entre house mutado, dub techno, ambient y derivas psicotrópicas, con una sensibilidad muy clara para la pista y para el viaje.</p><p>Además de sus propios lanzamientos, son una pieza clave del underground australiano como responsables del sello <strong>Butter Sessions</strong>, plataforma desde la que han impulsado a artistas afines y han definido un sonido de escena con alcance internacional.</p><p>En su discografía destacan trabajos como <strong>Rebel Force</strong> y <strong>Electronic Arts</strong>, y proyectos que expanden su universo más allá del club, incluyendo colaboraciones y reinterpretaciones que muestran su interés por el diseño sonoro y la narrativa.</p>"
+    },
+    "sugar-free": {
+      "intro": "DJ y productora madrileña afincada en Berlín, de gusto camaleónico y enfoque emocional: sets que cambian de piel sin perder el pulso del baile.",
+      "bio": "<p><strong>Sugar Free</strong> nació en Madrid y creció en un entorno familiar muy musical, rodeada de discos e instrumentos. Forjada en la escena local, dio el salto internacional cuando <strong>DJ Hell</strong> la programó para sus primeras fechas fuera de España, y desde entonces ha ido ampliando su radio de acción con una propuesta flexible y muy personal.</p><p>En 2016 se trasladó a Berlín, donde terminó de afinar una identidad artística que huye de la ortodoxia: selecciones que pueden cruzar electro, house, italo o aristas más ácidas, siempre con una narrativa pensada para el espacio y el público. En la ciudad también ha impulsado sus propias iniciativas y colaboraciones, conectando con distintos colectivos.</p><p>Como productora, su música refleja esa misma apertura. En 2025 publicó <strong>Disociando</strong> en el sello <strong>Icelab</strong>, un trabajo que consolida su enfoque: detalle, sorpresa y conexión emocional con la pista.</p>"
+    },
+    "unreal-vibes": {
+      "intro": "Colectivo o proyecto con un sonido que explora house, techno y vibraciones de pista.",
+      "bio": "<p><strong>Unreal Vibes</strong> es un proyecto que conecta house, techno y atmósferas de club con una propuesta centrada en el groove y la experiencia de baile.</p>"
+    },
+    "vlada": {
+      "intro": "DJ nacida en Moscú con formación musical y un sonido hipnótico de largas transiciones; un puente constante entre Moscú y Berlín.",
+      "bio": "<p><strong>Vlada</strong> nació en Moscú y empezó con el piano desde niña, alimentando una escucha amplia marcada también por la colección de jazz y funk de su padre. Esa formación se nota en su manera de construir sesiones: paciencia, musicalidad y un control fino del tempo y de la dinámica.</p><p>Su nombre está ligado a la escena moscovita desde hace años, con una residencia de largo recorrido en <strong>Arma17</strong>, y una presencia que se extiende igualmente a Berlín. Sus sets destacan por transiciones largas y un pulso hipnótico que mezcla profundidad y tensión sin prisa, sosteniendo la narrativa durante horas.</p><p>Además de la cabina, ha desarrollado proyectos de curaduría y, en 2020, lanzó su propio sello, <strong>Fauna</strong>, como extensión natural de su universo sonoro.</p>"
+    },
+    "willikens": {
+      "intro": "Selectora de culto desde Düsseldorf, residente en Salon des Amateurs, con un sonido entre new wave, industrial, electro, EBM y lo inclasificable.",
+      "bio": "<p><strong>Lena Willikens</strong>, desde Düsseldorf, se ha ganado una reputación como una de las DJs más originales de su generación. Residente durante años en <strong>Salon des Amateurs</strong>, sus sets cruzan new wave, industrial, electro, EBM y sonidos inclasificables con una lógica interna que desafía cualquier convención.</p><p>Su aproximación radical a la música de club, donde las etiquetas se disuelven, la ha convertido en una figura de referencia para quienes entienden la pista como un territorio de exploración sin límites predefinidos. Ha publicado en sellos como <strong>Cómeme</strong> y <strong>Dekmantel</strong>, y sus colaboraciones muestran esa misma curiosidad insaciable.</p><p>En RIT/MO, actuará en formato B2B con <strong>Ivkovic</strong>: dos bibliotecas musicales inmensas que se cruzan y dialogan, generando sesiones únicas, impredecibles y profundamente inmersivas.</p>"
+    },
+    "ivkovic": {
+      "intro": "Selector de largo recorrido con raíces entre los Balcanes y Alemania, conocido por sesiones maratonianas entre ambient, kosmische musik, techno arcano y rarezas globales.",
+      "bio": "<p><strong>Vladimir Ivkovic</strong> es un selector de largo recorrido con raíces entre los Balcanes y Alemania, conocido por sesiones maratonianas que pueden abarcar desde ambient y kosmische musik hasta techno arcano y rarezas globales. Su capacidad para trazar puentes entre géneros, épocas y geografías lo sitúa como una referencia ineludible del underground europeo.</p><p>Vinculado al sello <strong>Offen Music</strong> y habitual de programas de radio en <strong>NTS</strong>, Ivkovic es un digger incansable y un conector de escenas cuya trayectoria abarca décadas de inmersión en la música más avanzada.</p><p>En RIT/MO, compartirá cabina con <strong>Willikens</strong> en formato B2B: una combinación extraordinaria que trasciende el formato DJ convencional y promete una experiencia de escucha única e irrepetible.</p>"
+    }
+  },
+  "previous": {
+    "title": "Ediciones anteriores",
+    "2023": "Edición anterior (2023)",
+    "intro": "Algunas fotos de buenos momentos en eventos pasados."
+  },
+  "faqs": {
+    "title": "FAQs",
+    "intro": "Hemos recopilado las consultas más comunes para facilitarte la información que necesitas sobre:",
+    "more": "Ver más preguntas",
+
+    "sections": {
+      "tickets": {
+        "title": "Entradas",
+        "items": {
+          "doncompr": {
+            "q": "¿Dónde puedo comprar mi entrada para RIT/MO?",
+            "a": "Compra tus entradas exclusivamente a través de nuestro canal oficial en Tickbox. Accede directamente desde este enlace: <tickboxLink>Compra aquí tu entrada</tickboxLink>."
+          },
+          "puecom": {
+            "q": "¿Es posible comprar entradas directamente en el festival?",
+            "a": "<strong>Sí</strong>, podrás comprarlas en nuestras taquillas, sujeto a disponibilidad."
+          },
+          "noemail": {
+            "q": "Compré mi entrada pero no he recibido el email de confirmación, ¿qué debo hacer?",
+            "a": "Contacta con nuestro equipo de soporte de TickBox enviando un correo a <strong>{ticketingSupportEmail}</strong> con tu nombre completo y la fecha de tu compra."
+          },
+          "nooficial": {
+            "q": "¿Qué sucede si compro una entrada a través de un canal no oficial?",
+            "a": "No podemos garantizar la validez de entradas compradas fuera de nuestros canales oficiales."
+          },
+          "perdida": {
+            "q": "¿Qué debo hacer si pierdo mi entrada?",
+            "a": "Verifica que tu entrada no haya sido usada por otra persona. La primera entrada presentada en el acceso será la única válida. Cualquier entrada duplicada será considerada inválida."
+          },
+          "atencli": {
+            "q": "¿Cómo puedo contactar al servicio de atención al cliente?",
+            "a": "Si tienes consultas que no están resueltas en esta sección, puedes escribirnos a <strong>{festivalEmail}</strong>."
+          },
+          "factura": {
+            "q": "¿Puedo obtener una factura por la compra de mi entrada?",
+            "a": "Tu entrada sirve como comprobante de compra. Si necesitas una factura formal, especialmente si eres una empresa, solicítala enviando un correo a <strong>{ticketingSupportEmail}</strong>."
+          },
+          "devolentr": {
+            "q": "¿Puedo devolver o modificar mi entrada después de comprarla?",
+            "a": "Las entradas no son reembolsables ni modificables una vez compradas."
+          },
+          "nominal": {
+            "q": "¿Puedo entrar con una entrada a nombre de otra persona?",
+            "a": "<strong>Sí</strong>, no hay problema (las entradas no son nominativas). Aun así, recomendamos usar siempre canales oficiales y desconfiar de reventas no autorizadas."
+          }
+        }
+      },
+      "services": {
+        "title": "Servicios",
+        "items": {
+          "objper": {
+            "q": "¿Hay un servicio de objetos perdidos?",
+            "a": "Si pierdes o encuentras algún objeto, acude a nuestro punto de información en el festival."
+          },
+          "comglu": {
+            "q": "¿Están disponibles opciones de comida sin gluten, vegetariana o vegana?",
+            "a": "<strong>Sí</strong>, ofrecemos diversas opciones alimenticias para satisfacer diferentes necesidades y preferencias."
+          },
+          "cerveglu": {
+            "q": "¿Hay cerveza sin gluten disponible?",
+            "a": "<strong>Sí</strong>, disponemos de opciones de cerveza sin gluten."
+          },
+          "comprataba": {
+            "q": "¿Puedo comprar tabaco en el recinto?",
+            "a": "<strong>No</strong>, no vendemos tabaco en el festival."
+          },
+          "internet": {
+            "q": "¿Hay conexión a Internet disponible?",
+            "a": "<strong>No</strong>. Aunque el recinto tiene cobertura móvil, no garantizamos la calidad de la conexión."
+          },
+          "banoreduci": {
+            "q": "¿Existen baños adaptados para personas con movilidad reducida?",
+            "a": "<strong>Sí</strong>, disponemos de instalaciones accesibles para personas con movilidad reducida."
+          },
+          "acampa": {
+            "q": "¿Hay área de campers/autocaravanas?",
+            "a": "<strong>No</strong>. Este año no contamos con zona de acampada ni área para campers/autocaravanas en el festival. Gracias por tu comprensión; te recomendamos alojarte en Granada, Atarfe o pueblos cercanos."
+          }
+        }
+      },
+      "access": {
+        "title": "Acceso",
+        "items": {
+          "accanima": {
+            "q": "¿Puedo llevar animales al festival?",
+            "a": "El acceso con animales no está permitido, excepto para perros de asistencia debidamente identificados."
+          },
+          "accamara": {
+            "q": "¿Puedo entrar al recinto con mi cámara?",
+            "a": "No se permite la entrada con equipos profesionales de fotografía, vídeo, drones o palos selfie."
+          },
+          "objgrand": {
+            "q": "¿Puedo acceder con elementos grandes como el casco de mi moto?",
+            "a": "No está permitido el acceso con objetos de gran tamaño o que puedan considerarse peligrosos por la organización, como maletas grandes, mochilas, monopatines o cascos de moto."
+          },
+          "edadmin": {
+            "q": "¿Cuál es la edad mínima para entrar al festival?",
+            "a": "Los menores de edad pueden acceder acompañados de un adulto responsable. Mayores de 10 años deben tener entrada. Es obligatorio presentar una autorización firmada por los padres o tutores legales en <minorsFormLink>este enlace</minorsFormLink>."
+          },
+          "accreduci": {
+            "q": "¿Hay accesibilidad para personas con movilidad reducida?",
+            "a": "<strong>Sí</strong>, proporcionamos accesos adecuados para personas con movilidad reducida."
+          },
+          "volveracc": {
+            "q": "¿Puedo salir y volver a entrar al festival?",
+            "a": "<strong>Sí</strong>, el reingreso está permitido."
+          }
+        }
+      },
+      "site-and-schedule": {
+        "title": "Recinto y Horarios",
+        "items": {
+          "autobus": {
+            "q": "¿Hay un servicio de autobús?",
+            "a": "<strong>Sí</strong>, ofrecemos un servicio de autobús de ida y vuelta desde Granada (C. C. Neptuno, Gimnasio O2). <busPageLink>Tickets bus.</busPageLink>"
+          },
+          "comlleg": {
+            "q": "¿Cómo llego al festival RIT/MO?",
+            "a": "El festival se celebra en el Paraje Natural de la Ermita de los Tres Juanes, Atarfe, Granada. Sigue las indicaciones para llegar desde Granada por la Circunvalación dirección Jaén."
+          },
+          "parking": {
+            "q": "¿Existe aparcamiento en el recinto?",
+            "a": "<strong>Sí</strong>, contamos con aparcamiento disponible con tarifa diaria de <strong>{parkingDailyPrice}</strong>. También recomendamos utilizar el servicio de autobús lanzadera proporcionado."
+          },
+          "horfest": {
+            "q": "¿Cuáles son los horarios?",
+            "a": "Apertura de puertas el <strong>viernes</strong> a las <strong>{fridayDoor}</strong>, actuaciones hasta las <strong>{fridayEnd}</strong>.<br></br>El <strong>sábado</strong> abrimos a las <strong>{saturdayDoor}</strong>, hasta las <strong>{saturdayEnd}</strong>."
+          },
+          "guiavuelos": {
+            "q": "¿Qué opciones tengo si viajo en avión?",
+            "a": "Consulta nuestra guía de aeropuertos y transporte para más detalles en <airportsLink>este enlace</airportsLink>."
+          },
+          "recaloja": {
+            "q": "¿Dónde puedo alojarme durante el festival?",
+            "a": "Visita nuestras recomendaciones de alojamiento para opciones cerca del evento en <accommodationLink>este enlace</accommodationLink>."
+          },
+          "coviprot": {
+            "q": "¿Qué medidas de seguridad se aplicarán respecto al Covid-19?",
+            "a": "Seguiremos las directrices de las autoridades sanitarias y proporcionaremos actualizaciones conforme se acerque la fecha del evento."
+          }
+        }
+      }
+    }
+  }
+}

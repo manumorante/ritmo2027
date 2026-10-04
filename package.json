@@ -1,0 +1,40 @@
+{
+  "name": "ritmo2026",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "prod": "npm run build",
+    "start": "next start",
+    "lint": "biome check --write",
+    "lint:all": "biome check --write --unsafe",
+    "check": "biome check && next build"
+  },
+  "dependencies": {
+    "@heroicons/react": "2.1.1",
+    "@types/js-cookie": "^3.0.6",
+    "@vercel/analytics": "^1.2.0",
+    "@vercel/speed-insights": "^1.1.0",
+    "accept-language": "^3.0.20",
+    "framer-motion": "11.15.0",
+    "js-cookie": "^3.0.5",
+    "lenis": "1.1.18",
+    "next": "^15.5.9",
+    "next-intl": "^4.7.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "swiper": "11.0.6"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.3.10",
+    "@tailwindcss/postcss": "^4.1.18",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "clsx": "^2.1.1",
+    "postcss": "^8.4.47",
+    "tailwindcss": "^4.1.18",
+    "typescript": "^5.7.2"
+  }
+}
