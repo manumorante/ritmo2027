@@ -48,7 +48,7 @@ export default function FaqCategoryNav({ categories }: { categories: Category[] 
             href={`#${id}`}
             aria-current={active === id}
             className={cx(
-              'shrink-0 whitespace-nowrap rounded-full border px-4 py-2 text-sm no-underline transition-colors',
+              'shrink-0 whitespace-nowrap rounded-full border px-4 py-2 text-xl no-underline transition-colors md:text-sm',
               active === id
                 ? 'border-primary bg-primary text-white'
                 : 'border-neutral-300 text-neutral-700',

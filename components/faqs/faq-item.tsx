@@ -37,14 +37,16 @@ export default function FaqItem({
   }
 
   return (
-    <div id={id} className="scroll-mt-24 xl:scroll-mt-12 border-b border-neutral-200">
+    <div
+      id={id}
+      className="scroll-mt-26 md:scroll-mt-24 xl:scroll-mt-12 border-b border-neutral-200">
       <h4>
         <button
           type="button"
           aria-expanded={open}
           aria-controls={panelId}
           onClick={toggle}
-          className="flex w-full min-h-14 cursor-pointer items-center justify-between gap-4 py-4 text-left text-lg font-medium">
+          className="flex w-full min-h-14 cursor-pointer items-center justify-between gap-4 py-4 text-left text-2xl font-semibold md:text-lg md:font-medium">
           <span>{question}</span>
           <PlusIcon
             aria-hidden="true"
@@ -65,7 +67,7 @@ export default function FaqItem({
           open ? 'grid-rows-[1fr] opacity-100' : 'grid-rows-[0fr] opacity-0',
         )}>
         <div className="overflow-hidden">
-          <div className="pb-5 text-neutral-700">{children}</div>
+          <div className="pb-5 text-2xl text-neutral-700 md:text-lg">{children}</div>
         </div>
       </div>
     </div>
