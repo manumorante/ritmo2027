@@ -40,7 +40,7 @@ export default function FaqCategoryNav({ categories }: { categories: Category[] 
   return (
     <nav
       aria-label="FAQ categories"
-      className="sticky top-[65px] z-10 bg-white/95 backdrop-blur">
+      className="sticky top-(--header-height) z-10 bg-white/95 backdrop-blur">
       <div
         ref={listRef}
         className="subcontainer relative flex gap-2 overflow-x-auto py-3 [scrollbar-width:none]">

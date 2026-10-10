@@ -39,7 +39,7 @@ export default function FaqItem({
   return (
     <div
       id={id}
-      className="scroll-mt-26 md:scroll-mt-24 xl:scroll-mt-12 border-b border-neutral-200">
+      className="scroll-mt-34 md:scroll-mt-32 lg:scroll-mt-24 xl:scroll-mt-12 border-b border-neutral-200">
       <h4>
         <button
           type="button"

@@ -9,6 +9,15 @@
 }
 
 @layer base {
+  :root {
+    /* Fixed header height: taller on mobile so its content is as far from the top as from the sides */
+    --header-height: 96px;
+
+    @variant lg {
+      --header-height: 65px;
+    }
+  }
+
   html {
     @apply scroll-pt-12 xl:scroll-pt-24;
   }
@@ -121,6 +130,6 @@
   }
 
   .header-flat {
-    @apply h-[65px] bg-white w-full sticky top-0 z-20;
+    @apply h-(--header-height) bg-white w-full sticky top-0 z-20;
   }
 }
