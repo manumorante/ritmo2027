@@ -26,7 +26,7 @@ export default function MobileMenu({ lang }: { lang: string }) {
   return (
     <>
       {/* Top bar (keeps mix-blend-difference) */}
-      <div className="BurgerMenu mix-blend-difference lg:hidden flex items-center justify-between gap-2 fixed top-0 left-0 right-0 z-40 px-5 h-[65px]">
+      <div className="BurgerMenu mix-blend-difference lg:hidden flex items-center justify-between gap-2 fixed top-0 left-0 right-0 z-40 px-8 h-[65px]">
         <Link href="/" className="no-underline grow-0 shrink-0 w-24" onClick={closeMenu}>
           <Logo />
         </Link>
@@ -62,7 +62,7 @@ export default function MobileMenu({ lang }: { lang: string }) {
         {/* Fullscreen panel */}
         <div id={panelId} role="dialog" aria-modal="true" className="absolute inset-0 bg-white">
           {/* Header (align close button with burger position) */}
-          <div className="lg:hidden flex items-center justify-between gap-2 fixed top-0 left-0 right-0 z-50 px-5 h-[65px]">
+          <div className="lg:hidden flex items-center justify-between gap-2 fixed top-0 left-0 right-0 z-50 px-8 h-[65px]">
             <Link href="/" className="no-underline grow-0 shrink-0 w-24" onClick={closeMenu}>
               <Logo />
             </Link>

@@ -108,11 +108,11 @@
 }
 
 @utility container {
-  @apply max-w-7xl mx-auto px-5;
+  @apply max-w-7xl mx-auto px-8;
 }
 
 @utility subcontainer {
-  @apply max-w-4xl mx-auto px-5;
+  @apply max-w-4xl mx-auto px-8;
 }
 
 @layer utilities {
