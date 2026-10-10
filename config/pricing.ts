@@ -1,6 +1,5 @@
 export const pricing = {
   // Festival services
-  parkingDailyEur: 10,
 
   // Local transport estimates (taxi)
   taxiOneWayEur: 10,
@@ -22,7 +21,6 @@ function formatEUR(amount: number): string {
 
 export function getPricingMessageValues() {
   return {
-    parkingDailyPrice: formatEUR(pricing.parkingDailyEur),
     taxiOneWayPrice: formatEUR(pricing.taxiOneWayEur),
     taxiReturnMinPrice: formatEUR(pricing.taxiReturnMinEur),
     taxiReturnMaxPrice: formatEUR(pricing.taxiReturnMaxEur),

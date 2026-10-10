@@ -1,17 +1,13 @@
 import cx from 'clsx'
-import { notFound } from 'next/navigation'
 import { getTranslations, setRequestLocale } from 'next-intl/server'
 import { Button, HeroImage } from '@/components'
 import { getPricingMessageValues } from '@/config/pricing'
-import { fullSiteEnabled } from '@/config/site'
 
 export default async function AirportsPage({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params
 
   // Enable static rendering
   setRequestLocale(locale)
-
-  if (!fullSiteEnabled) notFound()
 
   const tAirports = await getTranslations({ locale, namespace: 'airports' })
   const tGeneric = await getTranslations({ locale, namespace: 'generic' })

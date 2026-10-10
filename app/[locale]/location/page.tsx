@@ -1,15 +1,11 @@
-import { notFound } from 'next/navigation'
 import { getTranslations, setRequestLocale } from 'next-intl/server'
 import { links } from '@/config/links'
-import { fullSiteEnabled } from '@/config/site'
 
 export default async function LocationPage({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params
 
   // Enable static rendering
   setRequestLocale(locale)
-
-  if (!fullSiteEnabled) notFound()
 
   const t = await getTranslations({ locale, namespace: 'location' })
 

@@ -1,9 +1,7 @@
 import cx from 'clsx'
-import { notFound } from 'next/navigation'
 import { getTranslations, setRequestLocale } from 'next-intl/server'
 import { Button, HeroImage } from '@/components'
 import { getPricingMessageValues } from '@/config/pricing'
-import { fullSiteEnabled } from '@/config/site'
 
 export default async function AccommodationPage({
   params,
@@ -14,8 +12,6 @@ export default async function AccommodationPage({
 
   // Enable static rendering
   setRequestLocale(locale)
-
-  if (!fullSiteEnabled) notFound()
 
   const t = await getTranslations({ locale, namespace: 'accommodation' })
   const tGeneric = await getTranslations({ locale, namespace: 'generic' })

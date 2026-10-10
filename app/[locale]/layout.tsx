@@ -9,7 +9,6 @@ import { hasLocale, NextIntlClientProvider } from 'next-intl'
 import { getMessages, getTranslations, setRequestLocale } from 'next-intl/server'
 import { FBPixel, Footer, Header, MailerLiteUniversal, Newsletter, Partners } from '@/components'
 import { links } from '@/config/links'
-import { fullSiteEnabled } from '@/config/site'
 import { routing } from '@/lib/i18n/routing'
 import { ReactLenis } from '@/lib/lenis'
 import type { RootLayoutProps } from '@/types'
@@ -71,13 +70,11 @@ export default async function RootLayout({ children, params }: RootLayoutProps) 
             {children}
 
             <Newsletter locale={locale} />
-            {fullSiteEnabled && (
-              <Partners
-                organizer={t('organizer')}
-                partners={t('partners')}
-                ticketing={t('ticketing')}
-              />
-            )}
+            <Partners
+              organizer={t('organizer')}
+              partners={t('partners')}
+              ticketing={t('ticketing')}
+            />
             <Footer />
 
             <MailerLiteUniversal />

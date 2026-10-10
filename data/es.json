@@ -60,7 +60,7 @@
     "intro": "Alojamiento en Granada, Atarfe y pueblos cercanos",
     "granada": {
       "title": "Granada",
-      "text": "Está situada a <strong>sólo 15 minutos en coche</strong> del recinto del festival."
+      "text": "Está situada a <strong>sólo 15 minutos en coche</strong> del recinto del festival. Aunque puedes ir al festival en coche dado que se ofrece parking privado, te recomendamos que cojas el bus. Si te alojas en Granada, podrás coger los buses ida-vuelta que habilitará la organización."
     },
     "pueblos": {
       "title": "Pueblos más cercanos",
@@ -194,7 +194,7 @@
           },
           "acampa": {
             "q": "¿Hay área de campers/autocaravanas?",
-            "a": "<strong>No</strong>. Este año no contamos con zona de acampada ni área para campers/autocaravanas en el festival. Gracias por tu comprensión; te recomendamos alojarte en Granada, Atarfe o pueblos cercanos."
+            "a": "<strong>No</strong>. No contamos con zona de acampada ni área para campers/autocaravanas en el festival. Gracias por tu comprensión; te recomendamos alojarte en Granada, Atarfe o pueblos cercanos."
           }
         }
       },
@@ -232,7 +232,7 @@
         "items": {
           "autobus": {
             "q": "¿Hay un servicio de autobús?",
-            "a": "Aún no está confirmado. Si este año hay autobús, lo anunciaremos aquí."
+            "a": "<strong>Sí</strong>, habrá autobús lanzadera de ida y vuelta desde Granada. Precio y horarios por confirmar."
           },
           "comlleg": {
             "q": "¿Cómo llego al festival RIT/MO?",
@@ -240,7 +240,7 @@
           },
           "parking": {
             "q": "¿Existe aparcamiento en el recinto?",
-            "a": "<strong>Sí</strong>, contamos con aparcamiento disponible con tarifa diaria de <strong>{parkingDailyPrice}</strong>."
+            "a": "<strong>Sí</strong>, contamos con aparcamiento. Tarifa diaria por confirmar. También recomendamos utilizar el servicio de autobús lanzadera."
           },
           "horfest": {
             "q": "¿Cuáles son los horarios?",
@@ -253,10 +253,6 @@
           "recaloja": {
             "q": "¿Dónde puedo alojarme durante el festival?",
             "a": "Visita nuestras recomendaciones de alojamiento para opciones cerca del evento en <accommodationLink>este enlace</accommodationLink>."
-          },
-          "coviprot": {
-            "q": "¿Qué medidas de seguridad se aplicarán respecto al Covid-19?",
-            "a": "Seguiremos las directrices de las autoridades sanitarias y proporcionaremos actualizaciones conforme se acerque la fecha del evento."
           }
         }
       }

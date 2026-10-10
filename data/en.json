@@ -84,7 +84,7 @@
     "intro": "Accommodation in Granada, Atarfe, and Nearby Villages",
     "granada": {
       "title": "Granada city",
-      "text": "It is located <strong>only 15 minutes by car</strong> from the festival site."
+      "text": "It is located <strong>only 15 minutes by car</strong> from the festival site. Although you can go to the festival by car since private parking is offered, we recommend that you take the bus. If you are staying in Granada, you can take the round-trip buses that the organization will enable."
     },
     "pueblos": {
       "title": "Nearest towns",
@@ -198,7 +198,7 @@
           },
           "acampa": {
             "q": "Is there a camper area?",
-            "a": "<strong>No</strong>. This year we won’t have a camping/camper area service at the festival. Please plan your stay in Granada, Atarfe, or nearby towns."
+            "a": "<strong>No</strong>. We don’t have a camping/camper area service at the festival. Please plan your stay in Granada, Atarfe, or nearby towns."
           }
         }
       },
@@ -240,11 +240,11 @@
           },
           "autobus": {
             "q": "Is there a bus service?",
-            "a": "Not confirmed yet. If there is a shuttle bus this year, we will announce it here."
+            "a": "<strong>Yes</strong>, there will be a round-trip shuttle bus from Granada. Price and schedule to be confirmed."
           },
           "parking": {
             "q": "Is there parking at the venue?",
-            "a": "<strong>Yes</strong>, we have parking available with a daily rate of <strong>{parkingDailyPrice}</strong>."
+            "a": "<strong>Yes</strong>, parking is available. Daily rate to be confirmed. We also recommend using the shuttle bus service."
           },
           "horfest": {
             "q": "What are the opening hours?",
@@ -257,10 +257,6 @@
           "recaloja": {
             "q": "Looking for accommodation recommendations?",
             "a": "Check our <accommodationLink>recommended accommodations</accommodationLink> for options near the festival site."
-          },
-          "coviprot": {
-            "q": "What COVID-19 protocols will be implemented at the festival?",
-            "a": "We will adhere to guidelines set by health authorities at the time of the festival and will provide updates as the event approaches."
           }
         }
       }
