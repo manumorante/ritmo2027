@@ -46,7 +46,7 @@ export default function FaqItem({
           aria-expanded={open}
           aria-controls={panelId}
           onClick={toggle}
-          className="flex w-full min-h-14 cursor-pointer items-center justify-between gap-4 py-4 text-left text-2xl font-semibold md:text-lg md:font-medium">
+          className="flex w-full min-h-14 cursor-pointer items-center justify-between gap-4 py-4 text-left text-headline">
           <span>{question}</span>
           <PlusIcon
             aria-hidden="true"
@@ -67,7 +67,7 @@ export default function FaqItem({
           open ? 'grid-rows-[1fr] opacity-100' : 'grid-rows-[0fr] opacity-0',
         )}>
         <div className="overflow-hidden">
-          <div className="pb-5 text-2xl text-neutral-700 md:text-lg">{children}</div>
+          <div className="pb-5 text-body text-neutral-700">{children}</div>
         </div>
       </div>
     </div>

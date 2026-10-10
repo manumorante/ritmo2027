@@ -7,6 +7,19 @@ Website for the RIT/MO festival, 2027 edition. Next.js 15 + next-intl (ES/EN) + 
 - `npm install`, then `npm run dev` → http://localhost:3000/es
 - `npm run lint` (Biome) · `npm run check` (Biome + build)
 
+## Typography
+
+Use the type scale in `styles/tokens.css`, never raw Tailwind sizes (`text-2xl md:text-lg`). Each style already switches from mobile to desktop (md+).
+
+- `text-large-title`: page title
+- `text-title`: section heading
+- `text-headline`: title of an item (question, card); includes its weight
+- `text-body`: reading text
+- `text-subhead`: navigation, buttons, labels
+- `text-footnote`: numbers, secondary data
+
+Mobile sizes are Apple Dynamic Type xxLarge rounded up to the next Tailwind step; desktop keeps the previous sizes. So far only the FAQs page uses it; the global `body` is still `text-xl md:text-lg`.
+
 ## One repo per edition
 
 - Each edition has its own repo (`ritmo2024`, `ritmo2025`, `ritmo2026`, `ritmo2027`), started as a clean copy of the previous one, without its history.

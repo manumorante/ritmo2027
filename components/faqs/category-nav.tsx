@@ -38,7 +38,9 @@ export default function FaqCategoryNav({ categories }: { categories: Category[] 
   }, [active])
 
   return (
-    <nav aria-label="FAQ categories" className="sticky top-[65px] z-10 bg-white/95 backdrop-blur">
+    <nav
+      aria-label="FAQ categories"
+      className="sticky top-[65px] z-10 bg-white/95 backdrop-blur">
       <div
         ref={listRef}
         className="subcontainer relative flex gap-2 overflow-x-auto py-3 [scrollbar-width:none]">
@@ -48,7 +50,7 @@ export default function FaqCategoryNav({ categories }: { categories: Category[] 
             href={`#${id}`}
             aria-current={active === id}
             className={cx(
-              'shrink-0 whitespace-nowrap rounded-full border px-4 py-2 text-xl no-underline transition-colors md:text-sm',
+              'shrink-0 whitespace-nowrap rounded-full border px-4 py-2 text-subhead no-underline transition-colors',
               active === id
                 ? 'border-primary bg-primary text-white'
                 : 'border-neutral-300 text-neutral-700',
