@@ -28,6 +28,7 @@
 
   /* Core sizing */
   --spacing: 0.25rem;
+  --spacing-gutter: 2rem; /* page side margin: px-gutter, -mx-gutter */
 
   --radius-sm: 0.25rem;
   --radius-md: 0.5rem;

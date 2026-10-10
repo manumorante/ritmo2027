@@ -117,11 +117,16 @@
 }
 
 @utility container {
-  @apply max-w-7xl mx-auto px-8;
+  @apply max-w-7xl mx-auto px-gutter;
 }
 
 @utility subcontainer {
-  @apply max-w-4xl mx-auto px-8;
+  @apply max-w-4xl mx-auto px-gutter;
+}
+
+/* Full bleed on mobile: an element inside container/subcontainer reaches the screen edges */
+@utility bleed {
+  @apply -mx-gutter w-[calc(100%+2*var(--spacing-gutter))] max-w-none md:mx-0 md:w-full;
 }
 
 @layer utilities {
