@@ -26,7 +26,7 @@ export default function MobileMenu({ lang }: { lang: string }) {
   return (
     <>
       {/* Top bar (keeps mix-blend-difference) */}
-      <div className="BurgerMenu mix-blend-difference lg:hidden flex items-center justify-between gap-2 fixed top-0 left-0 right-0 z-40 px-5 h-[65px]">
+      <div className="BurgerMenu mix-blend-difference lg:hidden flex items-center justify-between gap-2 fixed top-0 left-0 right-0 z-40 px-gutter h-(--header-height)">
         <Link href="/" className="no-underline grow-0 shrink-0 w-24" onClick={closeMenu}>
           <Logo />
         </Link>
@@ -62,7 +62,7 @@ export default function MobileMenu({ lang }: { lang: string }) {
         {/* Fullscreen panel */}
         <div id={panelId} role="dialog" aria-modal="true" className="absolute inset-0 bg-white">
           {/* Header (align close button with burger position) */}
-          <div className="lg:hidden flex items-center justify-between gap-2 fixed top-0 left-0 right-0 z-50 px-5 h-[65px]">
+          <div className="lg:hidden flex items-center justify-between gap-2 fixed top-0 left-0 right-0 z-50 px-gutter h-(--header-height)">
             <Link href="/" className="no-underline grow-0 shrink-0 w-24" onClick={closeMenu}>
               <Logo />
             </Link>
@@ -81,7 +81,7 @@ export default function MobileMenu({ lang }: { lang: string }) {
           </div>
 
           {/* Centered menu */}
-          <div className="h-full w-full pt-[65px] flex items-center justify-center">
+          <div className="h-full w-full pt-(--header-height) flex items-center justify-center">
             <div className="w-full px-6 flex flex-col items-center gap-10">
               <nav className="flex flex-col items-center justify-center gap-6 text-center [&_a]:text-3xl [&_a]:text-neutral-900 [&_a]:uppercase [&_a]:no-underline">
                 <Link href={`/${lang}`} className="no-underline" onClick={closeMenu}>

@@ -9,6 +9,15 @@
 }
 
 @layer base {
+  :root {
+    /* Fixed header height: taller on mobile so its content is as far from the top as from the sides */
+    --header-height: 96px;
+
+    @variant lg {
+      --header-height: 65px;
+    }
+  }
+
   html {
     @apply scroll-pt-12 xl:scroll-pt-24;
   }
@@ -108,11 +117,16 @@
 }
 
 @utility container {
-  @apply max-w-7xl mx-auto px-5;
+  @apply max-w-7xl mx-auto px-gutter;
 }
 
 @utility subcontainer {
-  @apply max-w-4xl mx-auto px-5;
+  @apply max-w-4xl mx-auto px-gutter;
+}
+
+/* Full bleed on mobile: an element inside container/subcontainer reaches the screen edges */
+@utility bleed {
+  @apply -mx-gutter w-[calc(100%+2*var(--spacing-gutter))] max-w-none md:mx-0 md:w-full;
 }
 
 @layer utilities {
@@ -121,6 +135,6 @@
   }
 
   .header-flat {
-    @apply h-[65px] bg-white w-full sticky top-0 z-20;
+    @apply h-(--header-height) bg-white w-full sticky top-0 z-20;
   }
 }

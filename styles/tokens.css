@@ -28,8 +28,64 @@
 
   /* Core sizing */
   --spacing: 0.25rem;
+  --spacing-gutter: 2rem; /* page side margin: px-gutter, -mx-gutter */
 
   --radius-sm: 0.25rem;
   --radius-md: 0.5rem;
   --radius-lg: 0.875rem;
+}
+
+/* Type scale. Mobile follows Apple Dynamic Type xxLarge rounded up to the next
+   Tailwind step; desktop (md+) keeps the site's previous sizes.
+   Usage guide: AGENTS.md § Typography */
+@utility text-large-title {
+  font-size: var(--text-5xl);
+  line-height: var(--text-5xl--line-height);
+  @variant md {
+    font-size: var(--text-3xl);
+    line-height: var(--text-3xl--line-height);
+  }
+}
+
+@utility text-title {
+  font-size: var(--text-4xl);
+  line-height: var(--text-4xl--line-height);
+}
+
+@utility text-headline {
+  font-size: var(--text-2xl);
+  line-height: var(--text-2xl--line-height);
+  font-weight: var(--font-weight-semibold);
+  @variant md {
+    font-size: var(--text-lg);
+    line-height: var(--text-lg--line-height);
+    font-weight: var(--font-weight-medium);
+  }
+}
+
+@utility text-body {
+  font-size: var(--text-2xl);
+  line-height: var(--text-2xl--line-height);
+  @variant md {
+    font-size: var(--text-lg);
+    line-height: var(--text-lg--line-height);
+  }
+}
+
+@utility text-subhead {
+  font-size: var(--text-xl);
+  line-height: var(--text-xl--line-height);
+  @variant md {
+    font-size: var(--text-sm);
+    line-height: var(--text-sm--line-height);
+  }
+}
+
+@utility text-footnote {
+  font-size: var(--text-lg);
+  line-height: var(--text-lg--line-height);
+  @variant md {
+    font-size: var(--text-base);
+    line-height: var(--text-base--line-height);
+  }
 }

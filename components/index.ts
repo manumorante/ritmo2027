@@ -1,5 +1,7 @@
 export { default as ArtistImage } from './artist-image'
+export { default as FaqCategoryNav } from './faqs/category-nav'
 export { default as FAQ } from './faqs/faq'
+export { default as FaqItem } from './faqs/faq-item'
 export { default as FeaturedFAQs } from './faqs/featured-faqs'
 export { default as ViewMore } from './faqs/view-more'
 // Scripts

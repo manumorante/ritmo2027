@@ -1,5 +1,6 @@
 import Link from 'next/link'
 import { getTranslations, setRequestLocale } from 'next-intl/server'
+import { FaqCategoryNav, FaqItem, HeroImage } from '@/components'
 import { contact } from '@/config/contact'
 import { links } from '@/config/links'
 import { getPricingMessageValues } from '@/config/pricing'
@@ -59,60 +60,55 @@ export default async function FaqsPage({ params }: { params: Promise<{ locale: s
 
   return (
     <main className="Page FAQs">
+      <HeroImage src="/photos/1.jpg" />
+
       <div className="header-flat" />
 
-      <div className="container">
-        <div className="subcontainer">
-          <h2 className="pageTitle">{tFaqs('title')}</h2>
+      <div className="subcontainer">
+        <h2 className="pageTitle text-large-title">{tFaqs('title')}</h2>
+      </div>
 
-          <p className="mb-6">
-            {tFaqs('intro')}{' '}
-            {sections.map((key) => {
-              const section = sectionsData[key]
-              return (
-                <span key={key}>
-                  <Link href={`#${key}`}>{section.title}</Link>,{' '}
-                </span>
-              )
-            })}
-            {'...'}
-          </p>
-          <div className="Sections space-y-10">
-            {sections.map((key) => {
-              const section = sectionsData[key]
-              const items = Object.keys(section.items)
-              return (
-                <div key={key} id={key}>
-                  <Link className="sectionTitle" href={`#${key}`}>
-                    {section.title}
-                  </Link>
+      <FaqCategoryNav
+        categories={sections.map((key) => ({ id: key, title: sectionsData[key].title }))}
+      />
 
-                  <div className="FAQs space-y-10 subcontainer">
-                    {items.map((itemKey) => (
-                      <div key={itemKey} id={`${key}-${itemKey}`} className="group">
-                        <Link
-                          className="cursor-pointer font-medium text-[1.2em] block mb-1 no-underline"
-                          href={`#${key}-${itemKey}`}>
-                          {section.items[itemKey].q}
-                        </Link>
+      <div className="subcontainer">
+        {sections.map((key, index) => {
+          const section = sectionsData[key]
+          const items = Object.keys(section.items)
+          return (
+            <section
+              key={key}
+              id={key}
+              className="mt-10 scroll-mt-34 md:scroll-mt-32 lg:scroll-mt-24 xl:scroll-mt-12">
+              <h3 className="mb-4 text-title font-extralight text-primary">
+                <Link className="flex items-baseline gap-3 no-underline" href={`#${key}`}>
+                  <span className="text-footnote font-medium tabular-nums">
+                    {String(index + 1).padStart(2, '0')}
+                  </span>
+                  {section.title}
+                </Link>
+              </h3>
 
-                        <div>
-                          {tFaqs.rich(`sections.${key}.items.${itemKey}.a`, {
-                            ...richTags,
-                            ...pricingValues,
-                            ...schedule,
-                            festivalEmail: contact.festivalEmail,
-                            ticketingSupportEmail: contact.ticketingSupportEmail,
-                          })}
-                        </div>
-                      </div>
-                    ))}
-                  </div>
-                </div>
-              )
-            })}
-          </div>
-        </div>
+              <div className="border-t border-neutral-200">
+                {items.map((itemKey) => (
+                  <FaqItem
+                    key={itemKey}
+                    id={`${key}-${itemKey}`}
+                    question={section.items[itemKey].q}>
+                    {tFaqs.rich(`sections.${key}.items.${itemKey}.a`, {
+                      ...richTags,
+                      ...pricingValues,
+                      ...schedule,
+                      festivalEmail: contact.festivalEmail,
+                      ticketingSupportEmail: contact.ticketingSupportEmail,
+                    })}
+                  </FaqItem>
+                ))}
+              </div>
+            </section>
+          )
+        })}
       </div>
     </main>
   )

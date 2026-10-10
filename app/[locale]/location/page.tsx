@@ -16,7 +16,7 @@ export default async function LocationPage({ params }: { params: Promise<{ local
   return (
     <main className="Location">
       <div className="container relative z-10">
-        <div className="h-[65px]" />
+        <div className="h-(--header-height)" />
 
         <h2 className="pageTitle">{t('title')}</h2>
 

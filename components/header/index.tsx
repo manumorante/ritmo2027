@@ -7,7 +7,7 @@ export default function Header({ lang }: { lang: string }) {
   return (
     <div className="Header">
       <div className="Desktop hidden lg:block w-full fixed top-0 left-0 right-0 z-40 container mix-blend-difference">
-        <div className="w-full h-[65px] md:w-auto flex items-center justify-between gap-8">
+        <div className="w-full h-(--header-height) md:w-auto flex items-center justify-between gap-8">
           <Link href="/" className="no-underline grow-0 shrink-0 w-24">
             <Logo />
           </Link>

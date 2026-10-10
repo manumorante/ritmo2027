@@ -11,7 +11,7 @@ export default async function AboutPage({ params }: { params: Promise<{ locale: 
 
   const t = await getTranslations({ locale })
   const textCx = 'text-xl mx-10'
-  const imageCx = 'w-full h-[40vh] sm:h-[500px] object-cover my-12'
+  const imageCx = 'bleed h-[40vh] sm:h-[500px] object-cover my-12'
 
   return (
     <main className="Page About">
