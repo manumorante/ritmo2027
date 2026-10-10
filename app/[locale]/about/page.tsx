@@ -10,7 +10,7 @@ export default async function AboutPage({ params }: { params: Promise<{ locale: 
   setRequestLocale(locale)
 
   const t = await getTranslations({ locale })
-  const textCx = 'text-xl mx-10'
+  const textCx = 'text-body mx-10'
   const imageCx = 'bleed h-[40vh] sm:h-[500px] object-cover my-12'
 
   return (
@@ -20,9 +20,7 @@ export default async function AboutPage({ params }: { params: Promise<{ locale: 
       <div className="header-flat" />
 
       <div className="subcontainer">
-        <p className="text-primary text-4xl lg:text-6xl text-center mb-12 mx-7">
-          {t('about.text')}
-        </p>
+        <p className="text-primary text-display text-center mb-12">{t('about.text')}</p>
 
         <p className={textCx}>{t('about.text2')}</p>
 

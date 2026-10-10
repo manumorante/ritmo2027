@@ -14,7 +14,7 @@ export default function Footer() {
   return (
     <footer className="w-full py-8">
       <div className="container">
-        <div className="flex justify-between items-center gap-4">
+        <div className="flex flex-col gap-6 md:flex-row md:items-center md:justify-between md:gap-4">
           {/* FooterLinks */}
           <div className="FooterLinks flex gap-4 text-neutral-600 *:no-underline">
             <Link href={`/${locale}/privacy`} target="_blank">

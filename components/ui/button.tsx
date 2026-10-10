@@ -20,7 +20,7 @@ export default function Button({
 
     // Text
     'justify-center',
-    'text-xl font-medium',
+    'text-label font-medium',
     'text-white',
     'whitespace-nowrap no-underline',
     'bg-black',

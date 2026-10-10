@@ -9,7 +9,7 @@ export default function Location() {
   return (
     <div className="Section py-20 lg:py-40 bg-white">
       <div className="container text-center">
-        <p className="text-3xl text-primary text-center mb-4">
+        <p className="text-title text-primary text-center mb-4">
           {t.rich('large', {
             br: () => <br />,
           })}

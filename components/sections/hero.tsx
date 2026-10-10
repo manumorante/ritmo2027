@@ -22,7 +22,7 @@ export default function Hero() {
       <div aria-hidden="true" className="pointer-events-none absolute inset-0" />
 
       <div className="HeroContent container relative z-10 flex flex-col items-center text-center">
-        <p className="text-2xl text-white font-light mb-4">
+        <p className="text-display text-white font-light mb-4">
           {t(isOnSale ? 'earlyBird' : 'earlyBirdSoon')}
         </p>
 

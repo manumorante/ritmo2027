@@ -14,10 +14,10 @@ export default async function AirportsPage({ params }: { params: Promise<{ local
 
   const pricingValues = getPricingMessageValues()
 
-  const optionTitleCx = cx(' text-3xl lg:text-4xl font-light pt-0 mb-2')
-  const boxTitleCx = cx('text-3xl  font-light pt-0 mb-2')
+  const optionTitleCx = cx('text-title font-light pt-0 mb-2')
+  const boxTitleCx = cx('text-headline pt-0 mb-2')
   const idCx = cx(
-    'inline-block text-2xl leading-none  font-mono font-normal text-primary  border-2 rounded-lg px-1.5 py-1 mb-3',
+    'inline-block text-footnote leading-none font-mono font-normal text-primary  border-2 rounded-lg px-1.5 py-1 mb-3',
   )
 
   return (
@@ -28,15 +28,13 @@ export default async function AirportsPage({ params }: { params: Promise<{ local
 
       <div className="subcontainer">
         <div className="">
-          <h2 className="text-primary text-4xl lg:text-6xl text-center mb-16 mx-7">
-            {tAirports('intro')}
-          </h2>
+          <h2 className="text-primary text-display text-center mb-16">{tAirports('intro')}</h2>
 
           <div className="">
             <p className={idCx}>GRX</p>
 
             <h3 className={optionTitleCx}>{tAirports('granada.title')}</h3>
-            <p className="text-2xl mb-8">{tAirports('granada.text')}</p>
+            <p className="text-body mb-8">{tAirports('granada.text')}</p>
 
             <div className="flex flex-col lg:flex-row gap-6">
               <div className="flex-1">
@@ -55,7 +53,7 @@ export default async function AirportsPage({ params }: { params: Promise<{ local
             <p className={idCx}>AGP</p>
             <h3 className={optionTitleCx}>{tAirports('malaga.title')}</h3>
 
-            <p className="text-2xl mb-8">{tAirports('malaga.text')}</p>
+            <p className="text-body mb-8">{tAirports('malaga.text')}</p>
 
             <div className="flex flex-col lg:flex-row gap-6">
               <div className="flex-1">

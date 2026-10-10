@@ -63,7 +63,7 @@ export default function Partners({
         {PARTNERS.map((e) => {
           return (
             <div className={clsx('flex-none pt-6 h-[140px] relative', e.boxWidth)} key={e.src}>
-              <span className="text-white uppercase text-sm absolute top-6">{e.cat}</span>
+              <span className="text-white uppercase text-footnote absolute top-6">{e.cat}</span>
               <Image
                 className="w-full h-full object-contain"
                 alt={e.alt}

@@ -15,7 +15,7 @@ export default function Header({ lang }: { lang: string }) {
           <div className="flex items-center gap-x-6">
             <FestivalDate lang={lang} />
 
-            <div className="flex items-center *:leading-none *:whitespace-nowrap gap-x-4 *:no-underline *:text-white *:text-lg *:font-light uppercase">
+            <div className="flex items-center *:leading-none *:whitespace-nowrap gap-x-4 *:no-underline *:text-white *:text-subhead *:font-light uppercase">
               <MenuItems locale={lang} />
             </div>
           </div>
