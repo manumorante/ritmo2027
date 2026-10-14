@@ -23,7 +23,7 @@
   }
 
   body {
-    @apply text-xl md:text-lg font-light text-main bg-white;
+    @apply text-body font-light text-main bg-white;
   }
 
   main {
@@ -94,7 +94,7 @@
   }
 
   .pageTitle {
-    @apply pt-3 pb-5 text-3xl text-primary font-extralight;
+    @apply pt-3 pb-5 text-large-title text-primary font-extralight;
   }
 
   .sectionTitle {

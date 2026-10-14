@@ -14,8 +14,8 @@ export default async function Newsletter({ locale }: { locale: string }) {
       <div className="container">
         <div className="flex flex-col lg:flex-row gap-4 lg:gap-12 lg:items-center justify-between">
           <div>
-            <h3 className="text-2xl font-semibold mb-2">{t('title')}</h3>
-            <p className="text-xl mb-4 ">{t('text')}</p>
+            <h3 className="text-headline mb-2">{t('title')}</h3>
+            <p className="text-body mb-4">{t('text')}</p>
           </div>
           <div
             key={formId}

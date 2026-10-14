@@ -39,7 +39,7 @@ export default function FaqItem({
   return (
     <div
       id={id}
-      className="scroll-mt-34 md:scroll-mt-32 lg:scroll-mt-24 xl:scroll-mt-12 border-b border-neutral-200">
+      className="scroll-mt-34 lg:scroll-mt-26 xl:scroll-mt-14 border-b border-neutral-200">
       <h4>
         <button
           type="button"
@@ -47,7 +47,7 @@ export default function FaqItem({
           aria-controls={panelId}
           onClick={toggle}
           className="flex w-full min-h-14 cursor-pointer items-center justify-between gap-4 py-4 text-left text-headline">
-          <span>{question}</span>
+          <span className="wrap-anywhere">{question}</span>
           <PlusIcon
             aria-hidden="true"
             className={cx(

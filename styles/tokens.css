@@ -35,57 +35,36 @@
   --radius-lg: 0.875rem;
 }
 
-/* Type scale. Mobile follows Apple Dynamic Type xxLarge rounded up to the next
-   Tailwind step; desktop (md+) keeps the site's previous sizes.
-   Usage guide: AGENTS.md § Typography */
+/* Type scale. Mobile starts from Apple Dynamic Type xxLarge rounded up to the next
+   Tailwind step; desktop switches at md. Usage guide: AGENTS.md § Typography */
+@utility text-display {
+  @apply text-5xl hyphens-auto wrap-break-word md:text-6xl;
+}
+
 @utility text-large-title {
-  font-size: var(--text-5xl);
-  line-height: var(--text-5xl--line-height);
-  @variant md {
-    font-size: var(--text-3xl);
-    line-height: var(--text-3xl--line-height);
-  }
+  @apply text-5xl md:text-3xl;
 }
 
 @utility text-title {
-  font-size: var(--text-4xl);
-  line-height: var(--text-4xl--line-height);
+  @apply text-4xl;
 }
 
 @utility text-headline {
-  font-size: var(--text-2xl);
-  line-height: var(--text-2xl--line-height);
-  font-weight: var(--font-weight-semibold);
-  @variant md {
-    font-size: var(--text-lg);
-    line-height: var(--text-lg--line-height);
-    font-weight: var(--font-weight-medium);
-  }
+  @apply text-2xl font-semibold md:text-lg md:font-medium;
 }
 
 @utility text-body {
-  font-size: var(--text-2xl);
-  line-height: var(--text-2xl--line-height);
-  @variant md {
-    font-size: var(--text-lg);
-    line-height: var(--text-lg--line-height);
-  }
+  @apply text-2xl md:text-xl;
 }
 
 @utility text-subhead {
-  font-size: var(--text-xl);
-  line-height: var(--text-xl--line-height);
-  @variant md {
-    font-size: var(--text-sm);
-    line-height: var(--text-sm--line-height);
-  }
+  @apply text-xl md:text-lg;
+}
+
+@utility text-label {
+  @apply text-xl;
 }
 
 @utility text-footnote {
-  font-size: var(--text-lg);
-  line-height: var(--text-lg--line-height);
-  @variant md {
-    font-size: var(--text-base);
-    line-height: var(--text-base--line-height);
-  }
+  @apply text-lg md:text-base;
 }

@@ -65,7 +65,7 @@ export default async function FaqsPage({ params }: { params: Promise<{ locale: s
       <div className="header-flat" />
 
       <div className="subcontainer">
-        <h2 className="pageTitle text-large-title">{tFaqs('title')}</h2>
+        <h2 className="pageTitle">{tFaqs('title')}</h2>
       </div>
 
       <FaqCategoryNav
@@ -80,7 +80,7 @@ export default async function FaqsPage({ params }: { params: Promise<{ locale: s
             <section
               key={key}
               id={key}
-              className="mt-10 scroll-mt-34 md:scroll-mt-32 lg:scroll-mt-24 xl:scroll-mt-12">
+              className="mt-10 scroll-mt-34 lg:scroll-mt-26 xl:scroll-mt-14">
               <h3 className="mb-4 text-title font-extralight text-primary">
                 <Link className="flex items-baseline gap-3 no-underline" href={`#${key}`}>
                   <span className="text-footnote font-medium tabular-nums">

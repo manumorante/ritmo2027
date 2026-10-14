@@ -11,14 +11,16 @@ Website for the RIT/MO festival, 2027 edition. Next.js 15 + next-intl (ES/EN) + 
 
 Use the type scale in `styles/tokens.css`, never raw Tailwind sizes (`text-2xl md:text-lg`). Each style already switches from mobile to desktop (md+).
 
+- `text-display`: lead statement at the top of a page
 - `text-large-title`: page title
-- `text-title`: section heading
+- `text-title`: section heading; links of the full-screen mobile menu
 - `text-headline`: title of an item (question, card); includes its weight
 - `text-body`: reading text
-- `text-subhead`: navigation, buttons, labels
+- `text-subhead`: inline navigation, labels
+- `text-label`: text of every button (CTA, chips, toggles)
 - `text-footnote`: numbers, secondary data
 
-Mobile sizes are Apple Dynamic Type xxLarge rounded up to the next Tailwind step; desktop keeps the previous sizes. So far only the FAQs page uses it; the global `body` is still `text-xl md:text-lg`.
+Mobile sizes start from Apple Dynamic Type xxLarge rounded up to the next Tailwind step; when in doubt, the larger size wins. Use as few styles as possible. Not migrated yet: legal/privacy (`.html-content`) and the lineup pages.
 
 ## One repo per edition
 

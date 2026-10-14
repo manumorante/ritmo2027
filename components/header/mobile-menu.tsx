@@ -83,7 +83,7 @@ export default function MobileMenu({ lang }: { lang: string }) {
           {/* Centered menu */}
           <div className="h-full w-full pt-(--header-height) flex items-center justify-center">
             <div className="w-full px-6 flex flex-col items-center gap-10">
-              <nav className="flex flex-col items-center justify-center gap-6 text-center [&_a]:text-3xl [&_a]:text-neutral-900 [&_a]:uppercase [&_a]:no-underline">
+              <nav className="flex flex-col items-center justify-center gap-6 text-center [&_a]:text-title [&_a]:text-neutral-900 [&_a]:uppercase [&_a]:no-underline">
                 <Link href={`/${lang}`} className="no-underline" onClick={closeMenu}>
                   Home
                 </Link>
@@ -93,7 +93,7 @@ export default function MobileMenu({ lang }: { lang: string }) {
               <div className="flex justify-center">
                 <Lang
                   lang={lang}
-                  className="text-neutral-900 uppercase text-lg font-light px-4 py-2 border border-neutral-900"
+                  className="text-neutral-900 uppercase text-label font-light px-4 py-2 border border-neutral-900"
                 />
               </div>
             </div>

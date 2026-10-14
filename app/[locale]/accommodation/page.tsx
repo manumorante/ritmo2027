@@ -17,8 +17,8 @@ export default async function AccommodationPage({
   const tGeneric = await getTranslations({ locale, namespace: 'generic' })
 
   const optionCx = cx('Option')
-  const optionTitleCx = cx('text-primary text-4xl mb-2')
-  const textCx = cx('text-xl')
+  const optionTitleCx = cx('text-primary text-title mb-2')
+  const textCx = cx('text-body')
   const noteCx = cx('text-gray')
 
   const richTags = {
@@ -32,42 +32,38 @@ export default async function AccommodationPage({
 
       <div className="header-flat" />
 
-      <div className="container">
-        <div className="subcontainer">
-          <h2 className="text-primary text-4xl lg:text-6xl text-center mb-14 lg:mb-16 mx-7">
-            {t('intro')}
-          </h2>
+      <div className="subcontainer">
+        <h2 className="text-primary text-display text-center mb-14 lg:mb-16">{t('intro')}</h2>
 
-          <div className="space-y-20">
-            <div className={optionCx}>
-              <h3 className={optionTitleCx}>{t('granada.title')}</h3>
+        <div className="space-y-20">
+          <div className={optionCx}>
+            <h3 className={optionTitleCx}>{t('granada.title')}</h3>
 
-              <p className={textCx}>{t.rich('granada.text', richTags)}</p>
-            </div>
-
-            <div className={optionCx}>
-              <h3 className={optionTitleCx}>{t('pueblos.title')}</h3>
-
-              <p className={textCx}>
-                {t.rich('pueblos.text', {
-                  ...richTags,
-                  ...pricingValues,
-                })}
-              </p>
-              <p className={noteCx}>{t('pueblos.note')}</p>
-            </div>
-
-            <div className={optionCx}>
-              <h3 className={optionTitleCx}>{t('atarfe.title')}</h3>
-              <p className={textCx}>{t.rich('atarfe.text', richTags)}</p>
-            </div>
+            <p className={textCx}>{t.rich('granada.text', richTags)}</p>
           </div>
 
-          <div className="mx-auto mt-12 flex justify-center">
-            <Button href={`/${locale}/tickets`}>
-              <div>{tGeneric('buyTickets')}</div>
-            </Button>
+          <div className={optionCx}>
+            <h3 className={optionTitleCx}>{t('pueblos.title')}</h3>
+
+            <p className={textCx}>
+              {t.rich('pueblos.text', {
+                ...richTags,
+                ...pricingValues,
+              })}
+            </p>
+            <p className={noteCx}>{t('pueblos.note')}</p>
           </div>
+
+          <div className={optionCx}>
+            <h3 className={optionTitleCx}>{t('atarfe.title')}</h3>
+            <p className={textCx}>{t.rich('atarfe.text', richTags)}</p>
+          </div>
+        </div>
+
+        <div className="mx-auto mt-12 flex justify-center">
+          <Button href={`/${locale}/tickets`}>
+            <div>{tGeneric('buyTickets')}</div>
+          </Button>
         </div>
       </div>
     </main>
