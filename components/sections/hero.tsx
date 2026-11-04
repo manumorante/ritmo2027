@@ -11,8 +11,6 @@ export default function Hero() {
   const locale = useLocale()
   const t = useTranslations('tickets')
 
-  const isOnSale = new Date() >= new Date('2026-10-05T00:00:00+02:00')
-
   return (
     <section
       className="relative flex min-h-svh flex-col justify-center overflow-hidden"
@@ -22,9 +20,7 @@ export default function Hero() {
       <div aria-hidden="true" className="pointer-events-none absolute inset-0" />
 
       <div className="HeroContent container relative z-10 flex flex-col items-center text-center">
-        <p className="text-display text-white font-light mb-4">
-          {t(isOnSale ? 'earlyBird' : 'earlyBirdSoon')}
-        </p>
+        <p className="text-display text-white font-light mb-4">{t('generalOnSale')}</p>
 
         <Buy />
       </div>

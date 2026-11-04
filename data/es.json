@@ -20,8 +20,7 @@
     { "title": "FAQs", "href": "faqs" }
   ],
   "tickets": {
-    "earlyBird": "Abonos a precio reducido ya a la venta!",
-    "earlyBirdSoon": "Primeros abonos a precio reducido a la venta el lunes 5 de octubre",
+    "generalOnSale": "Abonos generales ya a la venta",
     "buy": "Comprar tickets"
   },
   "date": {

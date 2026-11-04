@@ -1,5 +1,36 @@
 {
-  "lineup": [],
+  "lineup": [
+    {
+      "name": "Dresden",
+      "id": "dresden",
+      "br": true
+    },
+    {
+      "name": "Jane Fitz",
+      "id": "jane-fitz",
+      "br": true
+    },
+    {
+      "name": "mad miran",
+      "id": "mad-miran",
+      "br": true
+    },
+    {
+      "name": "Marie Montexier",
+      "id": "marie-montexier",
+      "br": true
+    },
+    {
+      "name": "Senda Fatal",
+      "id": "senda-fatal",
+      "br": true
+    },
+    {
+      "name": "Sybil",
+      "id": "sybil",
+      "br": true
+    }
+  ],
   "timetables": {
     "friday": {
       "start": 17,
