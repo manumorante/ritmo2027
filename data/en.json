@@ -20,8 +20,7 @@
     { "title": "FAQs", "href": "faqs" }
   ],
   "tickets": {
-    "earlyBird": "Early bird tickets are now on sale!",
-    "earlyBirdSoon": "First early bird tickets on sale Monday, October 5",
+    "generalOnSale": "General tickets now on sale",
     "buy": "Buy tickets"
   },
   "date": {

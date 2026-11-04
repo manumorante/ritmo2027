@@ -28,10 +28,10 @@ Mobile sizes start from Apple Dynamic Type xxLarge rounded up to the next Tailwi
 - `ritmofestival.com` points to the current edition in Vercel; the domain switch is done by hand.
 - Content from past editions (bus page, 2026 lineup) can be recovered from `manumorante/ritmo2026`.
 
-## Early bird
+## Tickets
 
-- The hero (`components/sections/hero.tsx`) shows `tickets.earlyBirdSoon` until the sale date, then `tickets.earlyBird`. The buy button is always shown: Tickbox handles the sale opening.
-- Every edition opens with early bird passes: when that period ends, the hero goes back to `about.slogan`.
+- The hero (`components/sections/hero.tsx`) shows `tickets.generalOnSale`. The buy button is always shown: Tickbox handles the sale opening.
+- Every edition opens with early bird passes, then moves on to general tickets.
 
 ## Pending for 2027
 
