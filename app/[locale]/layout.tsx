@@ -22,7 +22,7 @@ export const metadata: Metadata = {
     type: 'website',
     title: 'RITMO Festival',
     description: 'Festival de música electrónica en plena naturaleza para un aforo muy reducido.',
-    images: [{ url: '/og-ritmo-festival.jpg', width: 800, height: 600, alt: 'RITMO Festival' }],
+    images: [{ url: '/og-ritmo-festival.jpg', width: 1200, height: 630, alt: 'RITMO Festival' }],
   },
 }
 
