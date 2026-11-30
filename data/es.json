@@ -214,7 +214,7 @@
           },
           "edadmin": {
             "q": "¿Cuál es la edad mínima para entrar al festival?",
-            "a": "Los menores de edad pueden acceder acompañados de un adulto responsable. Mayores de 10 años deben tener entrada. Es obligatorio presentar una autorización firmada por los padres o tutores legales en <minorsFormLink>este enlace</minorsFormLink>."
+            "a": "Los menores de 18 años pueden acceder acompañados de un adulto responsable. A partir de los 11 años, es obligatorio tener entrada. Todos los menores de 18 años deben presentar la <minorsFormLink>autorización de acceso</minorsFormLink> firmada por su madre, padre o tutor legal."
           },
           "accreduci": {
             "q": "¿Hay accesibilidad para personas con movilidad reducida?",
