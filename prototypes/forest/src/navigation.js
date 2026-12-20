@@ -12,7 +12,11 @@ export function mountNavigation() {
     en: node.dataset.en,
   }))
   const languages = document.querySelectorAll('.languages button')
+  const menu = document.getElementById('menu')
+  const trigger = document.querySelector('.burger')
   function translate(lang) {
+    for (const node of [menu, trigger])
+      node.setAttribute('aria-label', lang === 'es' ? 'Menú' : 'Menu')
     document.documentElement.lang = lang
     for (const label of labels) label.node.textContent = label[lang]
     for (const button of languages)
@@ -65,6 +69,7 @@ export function mountNavigation() {
     { signal },
   )
   return () => {
+    translate('es')
     controller.abort()
     film.pause()
     mobile.replaceChildren()

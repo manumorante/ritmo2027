@@ -1,5 +1,6 @@
+import { mountAnchors } from './anchors.js'
 import { mountNavigation } from './navigation.js'
-import { mountAnchors, mountScroll } from './scroll.js'
+import { mountScroll } from './scroll.js'
 
 function mountStudy() {
   const reduced = window.matchMedia('(prefers-reduced-motion: reduce)')

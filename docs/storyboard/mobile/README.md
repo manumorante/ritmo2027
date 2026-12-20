@@ -4,7 +4,7 @@
 
 **Review 3 · visual direction approved.** Manu approved the look of these four mobile stills. The slash from the RIT/MO wordmark widens into a view of the crowd. The same photograph stays behind the opening with a gradual change of crop.
 
-The [interactive study](../../../prototypes/forest/README.md) still ends at the line-up. Manu already tried and approved that movement pattern on mobile. These stills introduce no changes to the demo. Timing and performance for the new sequence remain untested.
+Manu approved the movement from the hero to the line-up. The [extended interactive study](../../../prototypes/forest/README.md) continues from the line-up through these four frames. Review this new motion separately.
 
 | [06 · Leaving the line-up](06.png) | [07 · El festival](07.png) | [08 · Dusk](08.png) | [09 · Bajo los pinos](09.png) |
 | --- | --- | --- | --- |

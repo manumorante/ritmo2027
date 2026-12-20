@@ -14,7 +14,7 @@ Follow the [engineering standards](docs/engineering.md) for code organization, r
 
 Design and test each scene on mobile first. Smooth touch scrolling takes priority over any individual effect. Follow the [mobile performance plan](docs/engineering.md#mobile-performance) and simplify costly effects while preserving the approved transition. Then adapt and verify the desktop composition.
 
-The owner authorized an isolated [Three.js study](prototypes/forest/README.md) for the first transition. Keep its dependencies and build inside `prototypes/forest`. Next.js integration, upgrades and production changes await approval. Keep the plan and handoff notes in English.
+The owner authorized an isolated [Three.js study](prototypes/forest/README.md) through the line-up and night scene. Keep its dependencies and build inside `prototypes/forest`. Next.js integration, upgrades and production changes await approval. Keep the plan and handoff notes in English.
 
 ## Run
 

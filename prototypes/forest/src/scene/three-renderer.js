@@ -30,14 +30,8 @@ export function petalGeometry(cell) {
   return geometry
 }
 
-export function createScene(root, images, onLoss) {
-  const canvas = document.createElement('canvas')
-  const gl = canvas.getContext('webgl2', {
-    alpha: true,
-    antialias: false,
-    powerPreference: 'low-power',
-  })
-  if (!gl) return null
+export function createScene(root, gl, images, onLoss) {
+  const { canvas } = gl
   const renderer = new WebGLRenderer({ canvas, context: gl, alpha: true, antialias: false })
   const scene = new Scene()
   const camera = new PerspectiveCamera(38, 1, 1, 10000)

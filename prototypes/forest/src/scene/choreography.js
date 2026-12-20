@@ -99,3 +99,27 @@ export function compose(p, { width: w, height: h, portrait }) {
     ),
   }
 }
+
+// Keep the same meshes across frame 06. The branch clears the title first.
+export function leaveLineup(poses, p, { width, height, portrait }) {
+  const rise = interval(0, 0.425, p)
+  const { bloom, pine, small, rose, curl, wine } = poses
+  pine.y -= height * rise * 0.65
+  pine.opacity = 1 - interval(0, 0.2, p)
+  bloom.y -= height * rise * 0.86
+  bloom.x -= width * rise * 0.19
+  bloom.turn -= rise * 0.84
+  bloom.width *= 1 + rise * 0.78
+  bloom.opacity = 1 - interval(0.21, 0.41, p)
+  small.y -= height * rise * 0.48
+  rose.y -= height * rise * 0.53
+  wine.y -= height * rise * 0.94
+  curl.x += width * rise * (portrait ? 0.93 : 0.5)
+  curl.y += height * rise * 0.48
+  curl.turn += rise * 0.8
+  curl.opacity = 1 - interval(0.13, 0.25, p)
+  for (const petal of [small, rose, wine]) {
+    petal.opacity = 1 - interval(0.18, 0.34, p)
+    petal.turn += rise * 0.55
+  }
+}

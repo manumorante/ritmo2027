@@ -352,7 +352,7 @@ h1 img {
 }
 @media (prefers-reduced-motion: no-preference) {
   .animated main {
-    height: calc(var(--screen) + 148svh);
+    height: calc(var(--screen) + var(--travel));
   }
   .animated .stage {
     position: sticky;

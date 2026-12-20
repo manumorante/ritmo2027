@@ -16,7 +16,7 @@
   <header class="masthead">
     <a class="brand" href="#inicio"><img src="./assets/ritmo.svg" alt="RIT/MO"></a>
     <nav class="desktop-nav">
-      <a data-page="about" href="https://ritmofestival.com/es/about">Festival</a>
+      <a href="#festival">Festival</a>
       <a href="#lineup">Line-up</a>
       <a data-page="location" href="https://ritmofestival.com/es/location" data-en="Location">Ubicación</a>
       <details>
@@ -79,11 +79,51 @@
       <div class="ribbon" aria-hidden="true">
         <div><!-- ticker --></div><div><!-- ticker --></div>
       </div>
-      <section class="lineup" id="lineup" aria-labelledby="lineup-title" tabindex="-1">
+      <span class="stop" id="lineup" aria-hidden="true"></span>
+      <section class="lineup" aria-labelledby="lineup-title" tabindex="-1">
         <h2 id="lineup-title">Line-up <span data-en="First wave">Primer avance</span></h2>
         <ul><!-- artists --></ul>
         <p data-en="More artists to be announced">Más artistas por anunciar</p>
-        <a class="back" href="#inicio"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22V2M3 11L12 2L21 11"/></svg><span data-en="Back to top">Volver arriba</span></a>
+        <a class="back next" href="#festival">
+          <span data-en="The festival">El festival</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2V22M3 13L12 22L21 13"/></svg>
+        </a>
+      </section>
+      <span class="stop" id="festival" aria-hidden="true"></span>
+      <section class="festival" aria-labelledby="festival-title" tabindex="-1">
+        <div class="reveal" aria-hidden="true">
+          <div class="dusk"></div>
+          <div class="shard rear"></div>
+          <img class="canopy" src="./assets/canopy.webp" width="1280" height="853" alt="" decoding="async" fetchpriority="low">
+          <div class="shard front"></div>
+          <div class="opening"><img class="crowd" src="./assets/crowd.webp" width="1500" height="1000" alt="" decoding="async" fetchpriority="low"></div>
+          <div class="traces"></div>
+          <i class="petal curl"></i><i class="petal wine"></i><i class="petal rose"></i>
+        </div>
+        <div class="festival-copy">
+          <p class="eyebrow" data-en="28 — 29 May 2027">28 — 29 Mayo 2027</p>
+          <h2 id="festival-title" data-en="The festival">El festival</h2>
+          <p class="statement" data-en="Two days of electronic music in the heart of nature.">Dos días de música electrónica en plena naturaleza.</p>
+        </div>
+        <a href="#noche" class="night-link">
+          <span data-en="At night">De noche</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2V22M3 13L12 22L21 13"/></svg>
+        </a>
+      </section>
+      <span class="stop" id="noche" aria-hidden="true"></span>
+      <section class="night" aria-labelledby="night-title" tabindex="-1">
+        <div class="night-copy">
+          <p class="eyebrow">Sierra Elvira</p>
+          <h2 id="night-title"><span data-en="Under the">Bajo los</span><br><span data-en="pines">pinos</span></h2>
+          <button type="button" class="watch" data-open="film" aria-haspopup="dialog">
+            <span class="play"><svg viewBox="0 0 12 14" aria-hidden="true"><path d="M1 0L12 7L1 14Z" fill="currentColor" stroke="none"/></svg></span>
+            <span><span data-en="Watch aftermovie">Ver aftermovie</span><small>RIT/MO 2025</small></span>
+          </button>
+        </div>
+        <a class="back" href="#inicio">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22V2M3 11L12 2L21 11"/></svg>
+          <span data-en="Back to top">Volver arriba</span>
+        </a>
       </section>
     </div>
   </main>

@@ -2,7 +2,7 @@
 
 **Desktop stills for discussion.** [Clara](01-clara.png) is the working start. [The alternative crop](02-full-bleed.png) informs how artwork can leave the frame. The opening composition is still open. See the [design plan](../redesign-2027.md).
 
-**Continue to [06–09 · From the line-up to night](mobile/README.md).** These mobile stills pick up after 05B. The interactive preview ends at the line-up.
+**Continue to [06–09 · From the line-up to night](mobile/README.md).** These mobile stills pick up after 05B. The interactive preview now continues through the night scene.
 
 ## Current proposal
 

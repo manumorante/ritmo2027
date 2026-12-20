@@ -1,6 +1,7 @@
 @import "./navigation.css";
 @import "./scenes.css";
 @import "./art.css";
+@import "./festival.css";
 
 @font-face {
   font-family: Archivo;
@@ -18,7 +19,7 @@
   --gutter: 5.3vw;
   --header: clamp(74px, 12.4svh, 124px);
   --ribbon: clamp(56px, 8.8svh, 100px);
-  --screen: max(540px, 100svh);
+  --screen: max(540px, 100dvh);
   --unit: min(1vw, 1.65svh);
   font-family: Archivo, Arial, sans-serif;
   font-weight: 500;
@@ -72,14 +73,14 @@ img {
     --gutter: 6vw;
     --header: clamp(62px, 9svh, 94px);
     --ribbon: clamp(46px, 6.8svh, 72px);
-    --screen: max(630px, 100svh);
+    --screen: max(630px, 100dvh);
   }
 }
 @media (max-height: 540px) and (orientation: landscape) {
   :root {
     --header: 50px;
     --ribbon: 40px;
-    --screen: max(340px, 100svh);
+    --screen: max(340px, 100dvh);
     --unit: min(1vw, 1.9svh);
   }
 }

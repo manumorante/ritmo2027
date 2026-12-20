@@ -2,9 +2,9 @@
 
 **Phase — design exploration.** Manu approved the first transition's movement pattern after trying the [interactive study](https://ritmo-2027-maquetas.founderz-6886.chatgpt.site/escena/) on mobile. Desktop review, final compositions, timing and performance validation remain open. Work on `feat/redesign-2027` in `manumorante/ritmo2027`. Next.js integration awaits approval.
 
-**Visual direction approved — [mobile frames 06–09](storyboard/mobile/README.md).** Manu approved the look of the four stills from the line-up to the night scene. No further owner feedback is needed on this batch. The only interactive study still ends at the line-up. There is no newer performance build.
+**Visual direction approved — [mobile frames 06–09](storyboard/mobile/README.md).** Manu approved the look of the four stills from the line-up to the night scene. No further owner feedback is needed on this batch. The interactive study now extends through the night scene.
 
-**Next proposed review.** Extend the study through the night scene. Evaluate only the new transition with the owner once it is playable. The team owns [performance measurements](engineering.md#mobile-performance). Identify what changed and what feedback is needed with each new preview.
+**Current review — [line-up to night](https://ritmo-2027-maquetas.founderz-6886.chatgpt.site/escena/#lineup).** Review when the audience appears and how long the festival text stays readable. The earlier motion approval stands. The team owns [performance measurements](engineering.md#mobile-performance). Identify what changed and what feedback is needed with each new preview.
 
 ## Decisions from the design review
 
@@ -113,7 +113,7 @@ Proposed scope — eight reviews with stills and two motion studies. One slide s
 | 1 · Desktop hero | Awaiting feedback | [01 · Clara](storyboard/01-clara.png) and [02 · Full bleed](storyboard/02-full-bleed.png) presented. No composition selected. |
 | 2 · Hero to line-up | Composition open | Distinct connected scenes confirmed. The fixed split is rejected. [03B–05B](storyboard/README.md#current-proposal) propose staggered names, drifting petals, a color field and shifts of focus. |
 | 2 · Interactive study | Movement pattern approved on mobile | Manu endorsed the way elements enter and leave across the transition. He requested more scenes and elements, a darker photographic scene and mobile-first performance. [Study notes](../prototypes/forest/README.md) record the scope of his review. |
-| 3 · Festival and night | Visual direction approved | Manu approved the aesthetic of [06–09](storyboard/mobile/README.md), including the photographic reveal and the darker scene. Motion for this stretch has yet to be prototyped. |
+| 3 · Festival and night | Visual direction approved | Manu approved the aesthetic of [06–09](storyboard/mobile/README.md), including the photographic reveal and the darker scene. The [extended prototype](../prototypes/forest/README.md) is ready for motion review. |
 | Reviews 4–8 | Pending | Reuse the first transition for motion A. Review B, the full sequence and production scope separately. |
 
 ## Development after design approval

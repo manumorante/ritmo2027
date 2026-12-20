@@ -176,3 +176,27 @@ dialog::backdrop {
     padding: 0 17px;
   }
 }
+
+.at-night .masthead {
+  background: linear-gradient(#150f21c9, transparent);
+  color: #f6f1e7;
+}
+.at-night .brand {
+  filter: invert(1);
+}
+.at-night .ticket {
+  background: #f6f1e7;
+  color: var(--ink);
+}
+.at-night .ticket:hover {
+  background: var(--lilac);
+}
+.at-night .masthead .languages :is(button[aria-pressed="false"], span) {
+  color: #e0d1ea;
+}
+.at-night .flyout {
+  color: var(--ink);
+}
+.masthead :focus-visible {
+  outline-color: currentColor;
+}
