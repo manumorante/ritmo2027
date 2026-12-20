@@ -8,9 +8,8 @@ import { mountScene } from './scene/mount'
 import { travel } from './scene/timeline'
 
 // The page scrolls natively. Only the scene trails behind it, on touch, wheel and trackpad alike.
-// TODO(human): tune visualDuration (seconds of delay) and bounce on a real phone.
 // The rest thresholds are in track units: Framer's defaults would end each glide with a visible snap.
-const follow = { visualDuration: 0.35, bounce: 0, restDelta: 0.00005, restSpeed: 0.0005 }
+const follow = { visualDuration: 0.2, bounce: 0, restDelta: 0.00005, restSpeed: 0.0005 }
 
 export default function JourneyMotion({ children }: { children: ReactNode }) {
   const main = useRef<HTMLElement>(null)

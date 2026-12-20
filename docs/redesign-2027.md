@@ -4,7 +4,7 @@
 
 **Visual direction approved — [mobile frames 06–09](storyboard/mobile/README.md).** Manu approved the look of the four stills from the line-up to the night scene. No further owner feedback is needed on this batch.
 
-**Current review — line-up to night, at `/es/2027#lineup`.** Review the amount of scroll delay, when the audience appears and how long the festival text stays readable. The earlier motion approval stands. The team owns [performance measurements](engineering.md#mobile-performance). Identify what changed and what feedback is needed with each new preview.
+**Current review — line-up to night, at `/es/2027#lineup`.** Review when the audience appears and how long the festival text stays readable. The earlier motion approval stands. The team owns [performance measurements](engineering.md#mobile-performance). Identify what changed and what feedback is needed with each new preview.
 
 ## Decisions from the design review
 
@@ -114,7 +114,7 @@ Proposed scope — eight reviews with stills and two motion studies. One slide s
 | 2 · Hero to line-up | Composition open | Distinct connected scenes confirmed. The fixed split is rejected. [03B–05B](storyboard/README.md#current-proposal) propose staggered names, drifting petals, a color field and shifts of focus. |
 | 2 · Interactive study | Movement pattern approved on mobile | Manu endorsed the way elements enter and leave across the transition. He requested more scenes and elements, a darker photographic scene and mobile-first performance. |
 | 3 · Festival and night | Visual direction approved | Manu approved the aesthetic of [06–09](storyboard/mobile/README.md), including the photographic reveal and the darker scene. The [working scenes](../components/sections/journey/index.tsx) are ready for motion review. |
-| 3 · Scroll feel | Awaiting feedback | Manu found the study's scroll too hard. At `/es/2027` the scene now trails the native scroll, and the photograph no longer stalls between poses. Review the amount of delay on a phone. [Rationale](engineering.md#scroll-smoothing--framer-motion-on-native-scroll). |
+| 3 · Scroll feel | Settled | Manu tuned how far the scene trails the native scroll: a [short delay without overshoot](../components/sections/journey/journey-motion.tsx). [Rationale](engineering.md#scroll-smoothing--framer-motion-on-native-scroll). |
 | Reviews 4–8 | Pending | Reuse the first transition for motion A. Review B, the full sequence and production scope separately. |
 
 ## Development after design approval
