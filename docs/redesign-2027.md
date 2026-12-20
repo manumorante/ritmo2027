@@ -2,7 +2,7 @@
 
 **Phase — design exploration.** Reviews 1 and 2 are open. Only the cream visual reference is selected. Work on `feat/redesign-2027` in `manumorante/ritmo2027`. Development remains paused.
 
-**Current proposal — [hero to line-up](storyboard/README.md).** Use Clara as a working start. Let the initial mass dissolve into a new botanical composition. Slides 03–05 illustrate the idea. Await feedback on the composition and transition before progressing to festival footage.
+**Current proposal — [hero to line-up](storyboard/README.md).** Use Clara as a working start. Let the initial mass dissolve into a new botanical composition. [Slides 03B–05B](storyboard/README.md#current-proposal) explore a full-width composition after the first pass. Await feedback on the composition and transition before progressing to festival footage.
 
 ## Decisions from the design review
 
@@ -20,7 +20,7 @@
 
 - Follow [@ritmo_festival](https://www.instagram.com/ritmo_festival/), especially the [first artist announcement](https://www.instagram.com/ritmo_festival/p/DfUFgsZBkkH/). Use the image to guide the mood and hierarchy. Test the composition. Social posts inform the artwork.
 - Warm cream paper, subtle grain, black type, generous margins. Use lavender for emphasis. Reserve violet, pink, blue and turquoise for the photographic collage. Keep the fine dot grid and registration marks sparse.
-- Small logo and navigation above. Left column with the black wordmark, raised year, dates, venue, line-up and aftermovie controls. Right column with an abstract mass of recolored nature photography and translucent vertical strips. Keep ticket access visible and the first artists in a contrasting band below.
+- For the opening frame only, keep a small logo and navigation above. Left column with the black wordmark, raised year, dates, venue, line-up and aftermovie controls. Right column with an abstract mass of recolored nature photography and translucent vertical strips. Keep ticket access visible and the first artists in a contrasting band below.
 - Reference values sampled from the mockup layout: paper `#e5e4df`, ink `#18171a`, lavender `#c9b0ee`, Archivo Variable. Validate on mobile before committing design tokens. The mockup is a visual reference, not a source of production copy or executable UI.
 
 ## Scenes and movement
@@ -30,6 +30,14 @@ A scene is a full-width composition occupying roughly one visible viewport. Allo
 ### Evolving nature collage
 
 The owner wants one strong opening mass that gradually dissolves. Introduce other unexpected natural forms, crops and color combinations throughout the page. A rocky outline is one possible texture. Avoid treating a rock as a permanent object or repeating the same silhouette in every scene. Tie scenes together through color, scale, translucent planes and fragments of the outgoing image. The choice of motifs remains open.
+
+### Composition across scenes
+
+**Owner decision.** Each scene has its own visual identity. Introduce new imagery while carrying recognizable pieces across the boundary. Recompose the entire viewport. The opening text-left, image-right arrangement is specific to Clara. Avoid a repeating split layout, including one that just alternates sides.
+
+- For each handoff, name what stays, what dissolves and what arrives. Allow the incoming image to appear before the old one leaves. The same fragment can change scale, crop or focus.
+- Vary the reading position, negative space and visual weight. Combine large edge crops with smaller floating details at different heights and depths. Use a field of color or an oversized, barely recognizable blurred image behind the content when it helps establish the scene.
+- Give layers distinct scroll travel. Protect the text and navigation throughout the transition, including between frames. Recompose for mobile. Avoid imposing the centered line-up treatment on the next scene.
 
 ### Motion direction
 
@@ -43,7 +51,12 @@ The owner wants one strong opening mass that gradually dissolves. Introduce othe
 
 Draw on existing work as each scene is explored. Add verified examples here over time, separate from the Instagram references for still artwork. For each, record the source link, exact section or timestamp, observed behavior and the RIT/MO scene where it could help. Mark the adaptation as proposed until reviewed.
 
-Start with examples of layered forest parallax, a soft foreground passing a sharp subject, and an object continuing across two sections. Choose speeds, blur strength and timing during motion studies.
+| Existing pattern | Evidence | Proposed application |
+| --- | --- | --- |
+| Multiplane parallax | [Firewatch landing page](https://www.firewatchgame.com/) · opening landscape. The page markup separates nine layers with different speed values and includes a static alternative. | Keep the distant woodland slow and move the nearer cutouts farther. Keep a composed still for reduced motion. |
+| Independent scroll rates | [GSAP ScrollSmoother](https://gsap.com/docs/v3/Plugins/ScrollSmoother/) · effects examples. The documented speed settings allow some elements to travel less than the page and others more. | Vary petal travel around the names. Keep the names in normal reading order. This reference leaves library selection open. |
+
+These patterns were checked against the source markup and documentation. Assess focus changes, relative speeds and reverse scroll in the motion studies.
 
 **Scene ideas to test**
 
@@ -62,7 +75,7 @@ The current PNGs are composition studies. After choosing the framing, plan the f
 
 ## Design reviews
 
-Proposed scope — 16 stills and two short motion studies across eight reviews. One slide shows one viewport at a specific scroll position. Several slides may describe one scene. Slides 01–05 are ready for review. Adjust the sequence after feedback.
+Proposed scope — 16 stills and two short motion studies across eight reviews. One slide shows one viewport at a specific scroll position. Several slides may describe one scene. Slides 01–05 and the 03B–05B revision are available. Adjust the sequence after feedback.
 
 | Review | Slides or clips | What to show | Decision to record |
 | --- | --- | --- | --- |
@@ -88,7 +101,7 @@ Proposed scope — 16 stills and two short motion studies across eight reviews. 
 | --- | --- | --- |
 | Visual reference | Selected | Clara sets the mood. Nocturna rejected. Composition remains open. |
 | 1 · Desktop hero | Awaiting feedback | [01 · Clara](storyboard/01-clara.png) and [02 · Full bleed](storyboard/02-full-bleed.png) presented. No composition selected. |
-| 2 · Hero to line-up | Proposed | [03–05](storyboard/README.md) explore the requested dissolve and changing natural forms. The pine, poppy and movement are proposals. |
+| 2 · Hero to line-up | Revised, awaiting feedback | Distinct connected scenes confirmed. The fixed split is rejected. [03B–05B](storyboard/README.md#current-proposal) propose staggered names, drifting petals, a color field and shifts of focus. |
 | Reviews 3–8 | Pending | No motion study or implementation approved yet. |
 
 ## Development after design approval
