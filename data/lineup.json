@@ -1,8 +1,43 @@
 {
   "lineup": [
     {
+      "name": "Abscal",
+      "id": "abscal",
+      "b2b": true
+    },
+    {
+      "name": "Charles",
+      "id": "charles",
+      "br": true
+    },
+    {
+      "name": "Aedis",
+      "id": "aedis",
+      "b2b": true
+    },
+    {
+      "name": "Daniel Kelsan",
+      "id": "daniel-kelsan",
+      "br": true
+    },
+    {
+      "name": "CCL",
+      "id": "ccl",
+      "br": true
+    },
+    {
+      "name": "Dj Koolt",
+      "id": "dj-koolt",
+      "br": true
+    },
+    {
       "name": "Dresden",
       "id": "dresden",
+      "br": true
+    },
+    {
+      "name": "Hervé",
+      "id": "herve",
       "br": true
     },
     {
