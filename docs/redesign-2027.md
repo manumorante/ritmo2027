@@ -1,8 +1,8 @@
 # RIT/MO 2027 · Website redesign
 
-**Phase — design exploration, review 1 of 8 pending.** Only the cream visual reference is selected. The hero, other screens, motion and final design are open. Keep development paused on `feat/redesign-2027` in `manumorante/ritmo2027`.
+**Phase — design exploration, review 1 of 8 awaiting feedback.** Only the cream visual reference is selected. The hero, other screens, motion and final design are open. Keep development paused on `feat/redesign-2027` in `manumorante/ritmo2027`.
 
-**Next review — two hero compositions.** Reuse Clara and show one new still with a different landscape crop. Keep the typography, palette and content constant. Ask which balance of whitespace and landscape best frames the date and ticket action. Record the choice before designing the transition.
+**Current review — desktop hero.** Compare [A · Clara](storyboard/01-clara.png) and [B · Full bleed](storyboard/02-full-bleed.png). A leaves space around the landscape. B reimagines the trees and extends the cliff to the artist band. Watch the gap between the pine and the O. Record the owner’s choice before designing the transition.
 
 ## Decisions from the design review
 
@@ -35,7 +35,7 @@ A scene is a full-width composition occupying roughly one visible viewport. Allo
 
 ## Design reviews
 
-Proposed scope — 16 stills and two short motion studies across eight reviews. One slide shows one viewport at a specific scroll position. Several slides may describe one scene. Only slide 01 exists. Adjust the sequence after feedback.
+Proposed scope — 16 stills and two short motion studies across eight reviews. One slide shows one viewport at a specific scroll position. Several slides may describe one scene. Slides 01 and 02 are ready for review. Adjust the sequence after feedback.
 
 | Review | Slides or clips | What to show | Decision to record |
 | --- | --- | --- | --- |
@@ -60,7 +60,8 @@ Proposed scope — 16 stills and two short motion studies across eight reviews. 
 | Item | Status | Outcome |
 | --- | --- | --- |
 | Visual reference | Selected | Clara sets the mood. Nocturna rejected. Composition remains open. |
-| Reviews 1–8 | Pending | No screen, motion study or implementation approved yet. |
+| 1 · Desktop hero | Awaiting feedback | [01 · Clara](storyboard/01-clara.png) and [02 · Full bleed](storyboard/02-full-bleed.png) presented. No composition selected. |
+| Reviews 2–8 | Pending | No motion study or implementation approved yet. |
 
 ## Development after design approval
 
