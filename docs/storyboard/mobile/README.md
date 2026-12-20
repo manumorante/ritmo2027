@@ -2,7 +2,9 @@
 
 [Public mobile gallery](https://ritmo-2027-maquetas.founderz-6886.chatgpt.site/movil/) · [Side-by-side view](https://ritmo-2027-maquetas.founderz-6886.chatgpt.site/movil/secuencia.webp) · [Previous frames](../README.md#current-proposal)
 
-**Review 3 · proposed stills.** The slash from the RIT/MO wordmark widens into a view of the crowd. The same photograph stays in place behind the opening, with a gradual change of crop. The four frames describe one scroll sequence. The [interactive study](../../../prototypes/forest/README.md) still ends at the line-up.
+**Review 3 · visual direction approved.** Manu approved the look of these four mobile stills. The slash from the RIT/MO wordmark widens into a view of the crowd. The same photograph stays behind the opening with a gradual change of crop.
+
+The [interactive study](../../../prototypes/forest/README.md) still ends at the line-up. Manu already tried and approved that movement pattern on mobile. These stills introduce no changes to the demo. Timing and performance for the new sequence remain untested.
 
 | [06 · Leaving the line-up](06.png) | [07 · El festival](07.png) | [08 · Dusk](08.png) | [09 · Bajo los pinos](09.png) |
 | --- | --- | --- | --- |
