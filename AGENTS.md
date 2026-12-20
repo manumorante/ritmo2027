@@ -4,7 +4,7 @@ Website for the RIT/MO festival, 2027 edition. Next.js 15 + next-intl (ES/EN) + 
 
 ## 2027 redesign
 
-GitHub is the source of truth. Save every design decision, source file, reusable asset, test and publication input on `feat/redesign-2027`. Push checkpoints before publishing. Rebuild [the public review](prototypes/review/README.md) from the pushed commit. Keep credentials and temporary build output out of source control. Never leave unique work only in chat, local scratch space or Sites.
+GitHub is the source of truth. Save every design decision, source file, reusable asset, test and publication input on `feat/redesign-2027`. Each push to that branch rebuilds and publishes [the public review](prototypes/review/README.md) on GitHub Pages. Keep credentials and temporary build output out of source control. Never leave unique work only in chat or local scratch space.
 
 Read [the current design plan](docs/redesign-2027.md) before redesign work. Follow its current phase. Record each new design requirement, preference, reference or open question in the relevant Markdown section on the design branch, even between reviews. Distinguish owner decisions from proposed treatments. It supersedes the older visual direction and backlog in `specs.md`.
 

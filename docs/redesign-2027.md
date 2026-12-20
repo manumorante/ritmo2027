@@ -1,10 +1,10 @@
 # RIT/MO 2027 · Website redesign
 
-**Phase — design exploration.** Manu approved the first transition's movement pattern after trying the [interactive study](https://ritmo-2027-maquetas.founderz-6886.chatgpt.site/escena/) on mobile. Desktop review, final compositions, timing and performance validation remain open. Work on `feat/redesign-2027` in `manumorante/ritmo2027`. Next.js integration awaits approval.
+**Phase — design exploration.** Manu approved the first transition's movement pattern after trying the [interactive study](https://manumorante.github.io/ritmo2027/escena/) on mobile. Desktop review, final compositions, timing and performance validation remain open. Work on `feat/redesign-2027` in `manumorante/ritmo2027`. Next.js integration awaits approval.
 
 **Visual direction approved — [mobile frames 06–09](storyboard/mobile/README.md).** Manu approved the look of the four stills from the line-up to the night scene. No further owner feedback is needed on this batch. The interactive study now extends through the night scene.
 
-**Current review — [line-up to night](https://ritmo-2027-maquetas.founderz-6886.chatgpt.site/escena/#lineup).** Review when the audience appears and how long the festival text stays readable. The earlier motion approval stands. The team owns [performance measurements](engineering.md#mobile-performance). Identify what changed and what feedback is needed with each new preview.
+**Current review — [line-up to night](https://manumorante.github.io/ritmo2027/escena/#lineup).** Review when the audience appears and how long the festival text stays readable. The earlier motion approval stands. The team owns [performance measurements](engineering.md#mobile-performance). Identify what changed and what feedback is needed with each new preview.
 
 ## Decisions from the design review
 

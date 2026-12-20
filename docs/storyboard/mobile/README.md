@@ -1,6 +1,6 @@
 # RIT/MO 2027 · From the line-up to night
 
-[Public mobile gallery](https://ritmo-2027-maquetas.founderz-6886.chatgpt.site/movil/) · [Side-by-side view](https://ritmo-2027-maquetas.founderz-6886.chatgpt.site/movil/secuencia.webp) · [Previous frames](../README.md#current-proposal)
+[Public mobile gallery](https://manumorante.github.io/ritmo2027/movil/) · [Side-by-side view](https://manumorante.github.io/ritmo2027/movil/secuencia.webp) · [Previous frames](../README.md#current-proposal)
 
 **Review 3 · visual direction approved.** Manu approved the look of these four mobile stills. The slash from the RIT/MO wordmark widens into a view of the crowd. The same photograph stays behind the opening with a gradual change of crop.
 

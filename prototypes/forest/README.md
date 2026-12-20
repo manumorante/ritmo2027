@@ -1,6 +1,6 @@
 # RIT/MO 2027 · Woodland to night
 
-[Try the new transition](https://ritmo-2027-maquetas.founderz-6886.chatgpt.site/escena/#lineup) · [Start from the hero](https://ritmo-2027-maquetas.founderz-6886.chatgpt.site/escena/) · [Mobile frames 06–09](../../docs/storyboard/mobile/README.md) · [Rebuild the public preview](../review/README.md)
+[Try the new transition](https://manumorante.github.io/ritmo2027/escena/#lineup) · [Start from the hero](https://manumorante.github.io/ritmo2027/escena/) · [Mobile frames 06–09](../../docs/storyboard/mobile/README.md) · [Rebuild the public preview](../review/README.md)
 
 ## Owner review
 
@@ -51,5 +51,5 @@ The six WebP exports in [assets](assets/) come from [five transparent originals]
 - CSS starts immediately. The optional Three.js chunk (~133 KiB gzipped) requires a working WebGL2 context and skips Save-Data. Context loss restores the CSS layers. The device pixel ratio cap is 1.65 and the drawing buffer cap is 2.3 million pixels. Rendering stops when settled, hidden or past the last opening petal.
 - The four opening WebPs went from 1,897,826 to 806,332 bytes. With the new canopy and crowd, all six total 1,296,946 bytes. This measures file size only.
 - [Motion tests](test/motion.test.js) check poses, reversal, curvature and texture coordinates. [Journey tests](test/journey.test.js) cover the reading stops, the slash within one pixel of frames 06–08 at 390 × 844, photo coverage at 501 positions across nine sizes in both directions and the point where drawing stops.
-- Seven tests passed for [the published study](../review/README.md#published-versions). Desktop Chrome used the CSS path. Checked wide and narrow layouts, scrolling in both directions, anchors, ES/EN and the film dialog.
+- Seven tests pass on every [publication](../review/README.md#publication). Desktop Chrome used the CSS path. Checked wide and narrow layouts, scrolling in both directions, anchors, ES/EN and the film dialog.
 - Pending on real phones and WebGL2 hardware are touch response, sustained frame times, memory, camera depth, petal lighting, orientation changes, reduced motion and context loss. Check intermediate contrast, zoom and keyboard focus before integration.
