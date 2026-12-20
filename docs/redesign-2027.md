@@ -33,6 +33,15 @@ A scene is a full-width composition occupying roughly one visible viewport. Allo
 - Let a recognizable fragment cross a section boundary. Preserve its position and scale at the handoff so the visitor can follow it in either scroll direction.
 - Explore color filters and blending where natural images overlap. Keep effects off text and controls. Use short festival footage within the landscape. A brief hold can let the background change while the foreground stays readable.
 
+### Required artwork for motion
+
+The current PNGs are composition studies. After choosing the framing, plan the forest as reusable pieces before rendering motion studies. Prepare only the layers needed for the next preview.
+
+- Use the selected frame to match grain, light, perspective, scale and palette. Generate a continuous background, distant woodland, individual foreground trees (especially the solitary pine), rock and vegetation separately. Keep translucent color planes, masks, dot grid and type independent.
+- Give moving cutouts clean transparency. Complete any parts hidden behind neighboring layers. Extend the background and every moving edge beyond the viewport by the full planned travel distance, including mobile crops.
+- Keep a shared alignment reference and document each layer’s source, prompt or reference, resting position, depth, movement range and reuse across scenes. Preserve neutral masters so filters and blending remain adjustable.
+- Reassemble the chosen composition, then test extreme offsets and reverse scroll for gaps, seams and unwanted overlaps. Reuse the same objects between frames to avoid flicker or changes in shape.
+
 ## Design reviews
 
 Proposed scope — 16 stills and two short motion studies across eight reviews. One slide shows one viewport at a specific scroll position. Several slides may describe one scene. Slides 01 and 02 are ready for review. Adjust the sequence after feedback.
@@ -45,7 +54,7 @@ Proposed scope — 16 stills and two short motion studies across eight reviews. 
 | 4 · Location and closing | 08–10 | Sierra Elvira with directions, a gallery transition and the closing view with newsletter, partners and footer. | Where does the parallax end and ordinary reading resume? |
 | 5 · Navigation and tickets | 11–12 | Open navigation over a scene and the ticket entry point with real sale information. | Are the routes, language switch and purchase action clear? |
 | 6 · Mobile | 13–16 | Narrow hero, full artist list, video poster and location. Recompose for touch and short screens. | Which layers stay, which simplify and where can content exceed one screen? |
-| 7 · Motion | A–B | Two short rendered previews using reviewed stills. A follows the rock into the line-up. B reveals footage through the trees. | Review pace, pauses, depth, blending and reverse scroll. Compare with the reduced-motion stills. |
+| 7 · Motion | A–B | Two short rendered previews using independent layers aligned to the reviewed stills. A follows the rock into the line-up. B reveals footage through the trees. | Review pace, pauses, depth, blending and reverse scroll. Compare with the reduced-motion stills. |
 | 8 · Whole journey | Selected frames and clips | Replay the sequence in order on desktop and mobile. Include revisions and remaining gaps. | Ask the owner to approve the complete design and explicitly authorize implementation. |
 
 ### Review rules
