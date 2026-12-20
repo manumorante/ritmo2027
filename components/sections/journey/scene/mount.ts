@@ -1,5 +1,5 @@
-import { cancelFrame, frame, frameData, type MotionValue } from 'framer-motion'
-import { interval, mix, type Viewport } from './choreography.ts'
+import { cancelFrame, frame, type MotionValue } from 'framer-motion'
+import { interval, type Viewport } from './choreography.ts'
 import { mountFestival } from './festival.ts'
 import { query } from './query.ts'
 import { mountStage } from './stage.ts'
@@ -23,10 +23,7 @@ export function mountScene(main: HTMLElement, progress: MotionValue<number>) {
   const sky = get('.sky-details')
   const flora = get('.botanical-details')
   const artLayer = get('.artwork')
-  const focus = { x: 0, y: 0 }
-  const target = { x: 0, y: 0 }
   let viewport: Viewport
-  let lastTime = 0
   let lastProgress = -1
   let lastReveal = -1
   const festival = mountFestival(stage)
@@ -71,29 +68,15 @@ export function mountScene(main: HTMLElement, progress: MotionValue<number>) {
     }
     if (lastReveal >= 0.45 !== (exit === 0.45) || lastReveal < 0) artLayer.hidden = exit === 0.45
     lastReveal = reveal
-    if (artLayer.hidden) return
-    const now = frameData.timestamp
-    const ease = 1 - Math.exp(-Math.min(65, now - lastTime) / 105)
-    lastTime = now
-    focus.x = mix(focus.x, target.x, ease)
-    focus.y = mix(focus.y, target.y, ease)
-    artwork.draw(p, focus, exit, viewport)
-    if (Math.max(Math.abs(focus.x - target.x), Math.abs(focus.y - target.y)) > 0.004) schedule()
+    if (!artLayer.hidden) artwork.draw(p, exit, viewport)
   }
   function schedule() {
     if (!document.hidden) frame.render(draw)
-  }
-  function pointer(event: PointerEvent) {
-    if (event.pointerType !== 'mouse' || lastReveal > 0 || !artwork.hasPerspective()) return
-    target.x = (event.clientX / window.innerWidth) * 2 - 1
-    target.y = (event.clientY / window.innerHeight) * 2 - 1
-    schedule()
   }
 
   const observer = new ResizeObserver(layout)
   observer.observe(stage)
   const unsubscribe = progress.on('change', schedule)
-  window.addEventListener('pointermove', pointer, { passive: true, signal })
   document.addEventListener('visibilitychange', schedule, { signal })
   layout()
   draw()

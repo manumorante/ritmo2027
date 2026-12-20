@@ -53,7 +53,7 @@ The flower settles at the right edge. A square of blue woodland survives inside 
 
 ## Working artwork
 
-These transparent PNGs are design studies. [export-art.mjs](export-art.mjs) turns them into the images in [public/2027](../../public/2027/). The scene uses separate type, grain, dot grids, masks and colored strips. The woodland is still a composite. Rebuild any internal layers that need their own movement before animation.
+These transparent PNGs are design studies. [export-art.mjs](export-art.mjs) turns them into the images in [public/2027](../../public/2027/). The scene uses separate type, dot grids, masks and colored strips. The woodland is still a composite. Rebuild any internal layers that need their own movement before animation.
 
 | Layer | Source and direction | Placement in original study at 1440 × 900 |
 | --- | --- | --- |

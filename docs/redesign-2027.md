@@ -15,6 +15,7 @@
 | Visual baseline | [01 · Clara, original desktop PNG](storyboard/01-clara.png). Preserve its calm, spacious composition. |
 | Rejected direction | 02 · Nocturna. Drop the dark base, full-width purple wordmark, acid accents, orbit and ticket sticker. Keep the logo legible and within the layout. |
 | Hero | Clear and very elegant. Nothing repeats: the wordmark lives only in the header, ticket access only in its button and the aftermovie only in the night scene. The island is large and bleeds off the frame. The year, dates, venue and line-up button stay small. No coordinates, registration marks or moving band of artist names. |
+| Performance first | Keep only what is needed. An effect stays when what it adds is worth what it costs to run. When in doubt, remove it. Artwork responds to scroll only, never to the mouse position. [How to apply it](engineering.md#mobile-performance). |
 | Experimentation | Use animation, video and scrolling for surprise. Keep typography, navigation and reading order clear as the artwork moves. |
 | Review format | Begin with inexpensive stills. Evaluate movement on the redesign route. Share previews publicly without a password, separate from the festival site. Vercel previews ask for a login until Deployment Protection is turned off in the project settings. |
 | 3D direction | Use established Three.js features from the first study. Plan for more 3D artwork later. Prioritize smooth scrolling, reusable modules and a clear handoff to a Next.js team. |
@@ -26,7 +27,7 @@
 ![Selected cream visual reference with the RIT/MO wordmark at left and the floating landscape at right](storyboard/01-clara.png)
 
 - Follow [@ritmo_festival](https://www.instagram.com/ritmo_festival/), especially the [first artist announcement](https://www.instagram.com/ritmo_festival/p/DfUFgsZBkkH/). Use the image to guide the mood and hierarchy. Test the composition. Social posts inform the artwork.
-- Warm cream paper, subtle grain, black type, generous margins. Use lavender for emphasis. Reserve violet, pink, blue and turquoise for the photographic collage. Keep the fine dot grid sparse.
+- Warm, flat cream paper, black type, generous margins. Use lavender for emphasis. Reserve violet, pink, blue and turquoise for the photographic collage. Keep the fine dot grid sparse.
 - For the opening frame only, keep a small logo and navigation above. An abstract mass of recolored nature photography with translucent vertical strips bleeds off the right and bottom edges. Keep ticket access visible in the header. The artists wait for their own scene.
 - Proposed hero text: one block holding the date with its year, the venue and the line-up button. Bottom left on desktop, under the header on mobile.
 - Reference values sampled from the mockup layout: paper `#e5e4df`, ink `#18171a`, lavender `#c9b0ee`, Archivo Variable. Validate on mobile before committing design tokens. The mockup is a visual reference, not a source of production copy or executable UI.

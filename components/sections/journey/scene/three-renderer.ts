@@ -15,7 +15,6 @@ import {
 } from 'three'
 import { elements, type Poses, type Viewport } from './choreography.ts'
 
-export type Focus = { x: number; y: number }
 export type ThreeScene = ReturnType<typeof createScene>
 
 // Only the loose petals need curvature. Each uses one quadrant of a shared texture.
@@ -93,13 +92,9 @@ export function createScene(
     previousRatio = ratio
   }
 
-  function draw(poses: Poses, { width, height }: Viewport, progress: number, focus: Focus) {
+  function draw(poses: Poses, { width, height }: Viewport, progress: number) {
     fitCamera(width, height)
-    camera.position.set(
-      focus.x * width * 0.018,
-      focus.y * height * 0.024,
-      distance * (1 - 0.055 * Math.sin(progress * Math.PI)),
-    )
+    camera.position.z = distance * (1 - 0.055 * Math.sin(progress * Math.PI))
     for (const { mesh, id, depth, ratio } of objects) {
       const pose = poses[id]
       mesh.visible = pose.opacity > 0.001

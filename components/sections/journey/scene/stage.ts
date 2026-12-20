@@ -1,6 +1,6 @@
 import { compose, elements, leaveLineup, type Poses, type Viewport } from './choreography.ts'
 import { createFallback } from './fallback.ts'
-import type { Focus, ThreeScene } from './three-renderer.ts'
+import type { ThreeScene } from './three-renderer.ts'
 
 async function loadImages() {
   const files = new Set(elements.map((layer) => layer.image))
@@ -54,12 +54,12 @@ export function mountStage(root: HTMLElement, invalidate: () => void) {
     }
   }
 
-  function draw(progress: number, focus: Focus, exit: number, viewport: Viewport) {
+  function draw(progress: number, exit: number, viewport: Viewport) {
     poses = compose(progress, viewport)
     if (exit > 0) leaveLineup(poses, exit, viewport)
     if (scene) {
       try {
-        scene.draw(poses, viewport, progress, focus)
+        scene.draw(poses, viewport, progress)
         // Keep the CSS composition in place until the first WebGL frame exists.
         if (fallback) {
           root.append(scene.canvas)
@@ -78,7 +78,6 @@ export function mountStage(root: HTMLElement, invalidate: () => void) {
 
   upgrade()
   return {
-    hasPerspective: () => Boolean(scene),
     draw,
     dispose() {
       active = false

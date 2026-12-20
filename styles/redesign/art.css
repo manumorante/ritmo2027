@@ -3,7 +3,6 @@
 .landscape,
 .botanical-details,
 .sky-details,
-.stage::after,
 .fallback,
 .artwork canvas {
   position: absolute;
@@ -51,12 +50,6 @@
   width: 20%;
   right: 29.4%;
 }
-.stage::after {
-  content: "";
-  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 170 170' xmlns='http://www.w3.org/2000/svg' width='170' height='170'%3E%3Cfilter id='t'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.72' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Cpath fill='%23000' filter='url(%23t)' d='M0 0h170v170H0z'/%3E%3C/svg%3E");
-  opacity: 0.075;
-  z-index: 4;
-}
 .botanical-details {
   top: auto;
   height: var(--screen);
@@ -66,7 +59,6 @@
   position: absolute;
   width: 6.7vw;
   height: 59%;
-  mix-blend-mode: multiply;
 }
 .block.left {
   bottom: 0;
@@ -105,24 +97,21 @@
   position: absolute;
   background-size: contain;
   background-repeat: no-repeat;
-  filter: blur(14px);
 }
 .ghost {
-  width: 85vw;
-  height: 70%;
-  top: -21%;
-  left: -46%;
+  width: 102vw;
+  height: 84%;
+  top: -28%;
+  left: -54.5%;
   opacity: 0.25;
-  background-image: url("/2027/pine.webp");
+  background-image: url("/2027/pine-blur.webp");
 }
 .haze {
-  width: 25vw;
-  height: 25vw;
-  bottom: -6vw;
-  right: -5vw;
-  background-image: url("/2027/petals.webp");
-  background-size: 200%;
-  background-position: right bottom;
+  width: 40vw;
+  height: 40vw;
+  bottom: -13.5vw;
+  right: -12.5vw;
+  background-image: url("/2027/petal-blur.webp");
   transform: rotate(-25deg);
   opacity: 0.69;
 }
@@ -200,14 +189,13 @@
     width: 37%;
   }
   .ghost {
-    top: 0;
-    left: -42%;
-    width: 130vw;
-    filter: blur(10px);
+    top: -3.5%;
+    left: -55%;
+    width: 156vw;
   }
   .haze {
-    right: 7%;
-    bottom: 8%;
+    right: -0.5%;
+    bottom: calc(8% - 7.5vw);
   }
 }
 .wash,
