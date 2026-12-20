@@ -22,8 +22,10 @@ test('the starting landscape dissolves as the new artwork enters', () => {
     const viewport = { width, height, portrait: width <= height }
     const start = compose(0, viewport)
     assert.equal(start.woods.opacity, 1)
-    assert.equal(start.woods.y - start.woods.width / 2 > 0, true)
-    assert.ok(start.woods.y + start.woods.width / 2 < height * 0.9)
+    const { x, y, width: size } = start.woods
+    assert.ok(y - size / 2 > 0, 'clears the top edge')
+    assert.ok(x + size / 2 > width * 1.05, 'bleeds off the right edge')
+    assert.ok(y + size / 2 > height, 'bleeds off the bottom edge')
     for (const element of elements.slice(1)) assert.equal(start[element.id].opacity, 0)
     const end = compose(1, viewport)
     assert.equal(end.woods.opacity, 0)

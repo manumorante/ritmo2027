@@ -23,7 +23,11 @@
 .landscape {
   bottom: auto;
   height: var(--screen);
-  background: url("/2027/woodland.webp") 97% 54% / min(45vw, 71svh) auto no-repeat;
+  --size: min(70vw, 1.25 * var(--screen));
+  background: url("/2027/woodland.webp") no-repeat;
+  background-size: var(--size);
+  background-position: right calc(-0.2 * var(--size)) top
+    max(0.12 * var(--screen), var(--screen) - 0.9 * var(--size));
 }
 .sky-details {
   height: var(--screen);
@@ -46,21 +50,6 @@
   height: 31%;
   width: 20%;
   right: 29.4%;
-}
-.sky-details::before,
-.sky-details::after {
-  content: "+";
-  position: absolute;
-  font-weight: 350;
-  font-size: max(22px, 2.1vw);
-}
-.sky-details::before {
-  top: 18%;
-  right: 36.4%;
-}
-.sky-details::after {
-  top: 70%;
-  right: 4.7%;
 }
 .stage::after {
   content: "";
@@ -178,22 +167,15 @@
     width: 56%;
   }
   .sky-details i:last-child {
-    top: 68%;
-    left: 5%;
-    height: 18%;
+    top: 79%;
+    left: 6%;
+    height: 14%;
     width: 38%;
   }
-  .sky-details::before {
-    top: 48%;
-    right: 77%;
-  }
-  .sky-details::after {
-    top: 79%;
-    right: 9%;
-  }
   .landscape {
-    background-size: min(88vw, 44svh);
-    background-position: 66% 72%;
+    --size: min(145vw, 0.68 * var(--screen));
+    background-position: right calc(-0.32 * var(--size)) top
+      calc(var(--screen) - 0.86 * var(--size));
   }
   .block.left {
     top: 77%;

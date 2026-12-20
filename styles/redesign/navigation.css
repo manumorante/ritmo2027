@@ -26,8 +26,7 @@ summary,
   font-size: clamp(1rem, 1.18vw, 1.3rem);
 }
 .desktop-nav a:hover,
-.desktop-nav summary:hover,
-.watch:hover {
+.desktop-nav summary:hover {
   text-decoration: underline;
   text-underline-offset: 5px;
 }

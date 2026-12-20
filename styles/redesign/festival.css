@@ -200,9 +200,6 @@
   font-size: clamp(1rem, 4.36vw, 1.5rem);
   text-align: left;
 }
-.night .watch:hover {
-  text-decoration: none;
-}
 .night .watch:hover .play {
   color: #151316;
   background: #f6f1e7;

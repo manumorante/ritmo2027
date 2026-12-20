@@ -52,12 +52,11 @@ export function compose(p: number, { width: w, height: h, portrait }: Viewport):
   const small = interval(0.13, 0.96, p)
   const rose = interval(0.09, 0.89, p)
   const wine = interval(0.38, 1, p)
-  const desktopSize = Math.min(w * 0.45, h * 0.71)
-  const mobileSize = Math.min(w * 0.88, h * 0.44)
-  const size = portrait ? mobileSize : desktopSize
+  // The island bleeds off the right and bottom edges. Keep .landscape in art.css in step.
+  const size = portrait ? Math.min(w * 1.45, h * 0.68) : Math.min(w * 0.7, h * 1.25)
+  const startX = w - size * (portrait ? 0.18 : 0.3)
+  const startY = portrait ? h - size * 0.36 : Math.max(h * 0.12 + size * 0.5, h - size * 0.4)
   const sceneWidth = portrait ? Math.min(w, h * 0.64) : w
-  const startX = portrait ? w * 0.535 : w * 0.755
-  const startY = portrait ? h * 0.654 : h * 0.51
   const petals = portrait ? sceneWidth * 1.35 : Math.min(w, h * 1.8)
   const pineWidth = (portrait ? 0.73 : 0.45) * sceneWidth
   const bloomWidth = (portrait ? 0.64 : 0.43) * sceneWidth

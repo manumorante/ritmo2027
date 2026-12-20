@@ -4,7 +4,9 @@
 
 **Visual direction approved — [mobile frames 06–09](storyboard/mobile/README.md).** Manu approved the look of the four stills from the line-up to the night scene. No further owner feedback is needed on this batch.
 
-**Current review — line-up to night, at `/es/2027#lineup`.** Review when the audience appears and how long the festival text stays readable. The earlier motion approval stands. The team owns [performance measurements](engineering.md#mobile-performance). Identify what changed and what feedback is needed with each new preview.
+**Current review — simplified hero, at `/es/2027`.** Review the crop of the island, the size of the text block and whether the merged date reads well. The island artwork itself is the next piece of work.
+
+**Also open — line-up to night, at `/es/2027#lineup`.** Review when the audience appears and how long the festival text stays readable. The earlier motion approval stands. The team owns [performance measurements](engineering.md#mobile-performance). Identify what changed and what feedback is needed with each new preview.
 
 ## Decisions from the design review
 
@@ -12,6 +14,7 @@
 | --- | --- |
 | Visual baseline | [01 · Clara, original desktop PNG](storyboard/01-clara.png). Preserve its calm, spacious composition. |
 | Rejected direction | 02 · Nocturna. Drop the dark base, full-width purple wordmark, acid accents, orbit and ticket sticker. Keep the logo legible and within the layout. |
+| Hero | Clear and very elegant. Nothing repeats: the wordmark lives only in the header, ticket access only in its button and the aftermovie only in the night scene. The island is large and bleeds off the frame. The year, dates, venue and line-up button stay small. No coordinates, registration marks or moving band of artist names. |
 | Experimentation | Use animation, video and scrolling for surprise. Keep typography, navigation and reading order clear as the artwork moves. |
 | Review format | Begin with inexpensive stills. Evaluate movement on the redesign route. Share previews publicly without a password, separate from the festival site. Vercel previews ask for a login until Deployment Protection is turned off in the project settings. |
 | 3D direction | Use established Three.js features from the first study. Plan for more 3D artwork later. Prioritize smooth scrolling, reusable modules and a clear handoff to a Next.js team. |
@@ -23,8 +26,9 @@
 ![Selected cream visual reference with the RIT/MO wordmark at left and the floating landscape at right](storyboard/01-clara.png)
 
 - Follow [@ritmo_festival](https://www.instagram.com/ritmo_festival/), especially the [first artist announcement](https://www.instagram.com/ritmo_festival/p/DfUFgsZBkkH/). Use the image to guide the mood and hierarchy. Test the composition. Social posts inform the artwork.
-- Warm cream paper, subtle grain, black type, generous margins. Use lavender for emphasis. Reserve violet, pink, blue and turquoise for the photographic collage. Keep the fine dot grid and registration marks sparse.
-- For the opening frame only, keep a small logo and navigation above. Left column with the black wordmark, raised year, dates, venue, line-up and aftermovie controls. Right column with an abstract mass of recolored nature photography and translucent vertical strips. Keep ticket access visible and the first artists in a contrasting band below.
+- Warm cream paper, subtle grain, black type, generous margins. Use lavender for emphasis. Reserve violet, pink, blue and turquoise for the photographic collage. Keep the fine dot grid sparse.
+- For the opening frame only, keep a small logo and navigation above. An abstract mass of recolored nature photography with translucent vertical strips bleeds off the right and bottom edges. Keep ticket access visible in the header. The artists wait for their own scene.
+- Proposed hero text: one block holding the date with its year, the venue and the line-up button. Bottom left on desktop, under the header on mobile.
 - Reference values sampled from the mockup layout: paper `#e5e4df`, ink `#18171a`, lavender `#c9b0ee`, Archivo Variable. Validate on mobile before committing design tokens. The mockup is a visual reference, not a source of production copy or executable UI.
 
 ## Scenes and movement
@@ -45,7 +49,7 @@ The owner wants one strong opening mass that gradually dissolves. Introduce othe
 
 ### Color and contrast
 
-**Owner decision.** Keep most scenes light and introduce a darker scene for contrast. Combine a deep color field with background photography, natural textures and translucent layers. Let some areas show the color clearly and others reveal the image. Keep the cream opening and black wordmark. Maintain readable text, navigation and ticket controls throughout the change.
+**Owner decision.** Keep most scenes light and introduce a darker scene for contrast. Combine a deep color field with background photography, natural textures and translucent layers. Let some areas show the color clearly and others reveal the image. Keep the cream opening and the black logo. Maintain readable text, navigation and ticket controls throughout the change.
 
 ### Motion direction
 
@@ -110,7 +114,7 @@ Proposed scope — eight reviews with stills and two motion studies. One slide s
 | Item | Status | Outcome |
 | --- | --- | --- |
 | Visual reference | Selected | Clara sets the mood. Nocturna rejected. Composition remains open. |
-| 1 · Desktop hero | Awaiting feedback | [01 · Clara](storyboard/01-clara.png) and [02 · Full bleed](storyboard/02-full-bleed.png) presented. No composition selected. |
+| 1 · Hero | Awaiting feedback | Manu found the first version overloaded and repetitive, and asked for a larger island cut by the frame, close to [02 · Full bleed](storyboard/02-full-bleed.png). The simplified version runs at `/es/2027`. The island is enlarged from the current 1254 px master, so new artwork needs more resolution and a longer right side. |
 | 2 · Hero to line-up | Composition open | Distinct connected scenes confirmed. The fixed split is rejected. [03B–05B](storyboard/README.md#current-proposal) propose staggered names, drifting petals, a color field and shifts of focus. |
 | 2 · Interactive study | Movement pattern approved on mobile | Manu endorsed the way elements enter and leave across the transition. He requested more scenes and elements, a darker photographic scene and mobile-first performance. |
 | 3 · Festival and night | Visual direction approved | Manu approved the aesthetic of [06–09](storyboard/mobile/README.md), including the photographic reveal and the darker scene. The [working scenes](../components/sections/journey/index.tsx) are ready for motion review. |

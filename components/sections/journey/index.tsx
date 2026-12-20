@@ -17,9 +17,7 @@ const anchors = Object.entries(stops).map(([id, at], i) => ({
 
 export default async function Journey() {
   const t = await getTranslations('journey')
-  const tTickets = await getTranslations('tickets')
   const artists = getPublishedArtists()
-  const ticker = artists.map(({ id, name }) => <span key={id}>{name}</span>)
   preload('/2027/woodland.webp', { as: 'image' })
 
   return (
@@ -47,38 +45,21 @@ export default async function Journey() {
 
         <section className="hero" aria-label="RIT/MO 2027">
           <div className="intro">
-            <h1>
-              <Image src="/2027/ritmo.svg" width={310} height={105} alt="RIT/MO" priority />
-              <span>2027</span>
-            </h1>
-            <div className="date-place">
-              <span className="date">
-                <time dateTime="2027-05-28">28.05</time>—<time dateTime="2027-05-29">29.05</time>
-              </span>
-              <Link className="location" href="/location">
-                Sierra Elvira
-                <br />
-                Atarfe, Granada
-              </Link>
-            </div>
-            <div className="intro-actions">
-              <a href="#lineup" className="primary">
-                <span>{t('viewLineup')}</span>
-                <Arrow d="M12 1V22M2 12L12 22L22 12" />
-              </a>
-              <Film closeLabel={t('close')}>Aftermovie</Film>
-            </div>
-          </div>
-          <div className="metadata">
-            <span className="sale">{tTickets('generalOnSale')}</span>
-            <span className="coords">37°14′11″N &nbsp; 3°41′16″W</span>
+            <h1>RIT/MO 2027</h1>
+            <p className="date">
+              <time dateTime="2027-05-28">28</time>—<time dateTime="2027-05-29">29.05.2027</time>
+            </p>
+            <Link className="place" href="/location">
+              Sierra Elvira
+              <br />
+              Atarfe, Granada
+            </Link>
+            <a href="#lineup" className="primary">
+              <span>{t('viewLineup')}</span>
+              <Arrow d={down} />
+            </a>
           </div>
         </section>
-
-        <div className="ribbon" aria-hidden="true">
-          <div>{ticker}</div>
-          <div>{ticker}</div>
-        </div>
 
         <section className="lineup" aria-label="Line-up" tabIndex={-1}>
           <h2>

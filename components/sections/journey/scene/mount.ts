@@ -18,7 +18,6 @@ export function mountScene(main: HTMLElement, progress: MotionValue<number>) {
   const hero = get('.hero')
   const lineup = get('.lineup')
   const next = get('.next')
-  const ribbon = get('.ribbon')
   const wash = get('.wash')
   const ghost = get('.ghost')
   const sky = get('.sky-details')
@@ -47,8 +46,6 @@ export function mountScene(main: HTMLElement, progress: MotionValue<number>) {
     const { height } = viewport
     const leaving = interval(0, 0.41, exit)
     moveY(hero, -height * p)
-    moveY(ribbon, -height * p)
-    ribbon.style.setProperty('--offset', `${-p * 52}%`)
     moveY(lineup, height * ((1 - p) * 0.91 - exit * 1.93))
     hero.style.opacity = String(1 - interval(0.62, 0.86, p))
     lineup.style.opacity = String(interval(0.035, 0.19, p) * (1 - interval(0.265, 0.395, exit)))
@@ -110,8 +107,7 @@ export function mountScene(main: HTMLElement, progress: MotionValue<number>) {
     festival.dispose()
     next.style.removeProperty('opacity')
     document.documentElement.classList.remove('animated')
-    for (const item of [hero, ribbon, lineup, wash, sky, ghost, flora])
-      item.removeAttribute('style')
+    for (const item of [hero, lineup, wash, sky, ghost, flora]) item.removeAttribute('style')
     hero.inert = false
     lineup.inert = false
   }
