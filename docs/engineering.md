@@ -2,6 +2,21 @@
 
 This site is also a developer portfolio. Someone reviewing the repository should be able to trace a scene from content to motion, understand the trade-offs and change one layer without rewriting the rest. The [design plan](redesign-2027.md) governs when implementation can start.
 
+## Framework and dependency maintenance
+
+**Owner requirement.** Keep Next.js and upgrade it to the latest stable release available at migration time. Retain the App Router and ES/EN experience. Review every direct dependency. This work is planned for the authorized development phase.
+
+**Baseline at design review 1.** The lockfile resolves Next.js 15.5.9, React and React DOM 19.2.3, next-intl 4.7.0 and Biome 2.3.11. TypeScript strict mode is enabled. Biome already formats, lints and organizes imports. Keep it as the primary tool unless a specific coverage gap warrants a change.
+
+### Upgrade checklist
+
+- [ ] Establish a reproducible baseline with `npm ci` and `npm run check`. Review existing Dependabot alerts promptly, starting with critical advisories. Track urgent security fixes separately from the redesign.
+- [ ] Check `npm view next@latest version` and the [official upgrade guides](https://nextjs.org/docs/app/guides/upgrading). Record the selected release and compatible Node.js, React, TypeScript, next-intl and deployment versions. Use stable releases and review major migrations in sequence.
+- [ ] Isolate the framework migration from visual changes. Verify the locale routing in `middleware.ts` against the target version's proxy conventions, `next.config.js`, build tooling, server and client boundaries and static rendering.
+- [ ] Review `npm outdated`, `npm ls`, `npm audit` and actual usage, including scripts, configuration, CSS and dynamic imports. Remove confirmed unused packages, consolidate overlapping tools, separate development and runtime dependencies and resolve peer conflicts. Commit the reviewed npm lockfile with the manifest.
+- [ ] Check Biome's schema against the installed version and review its Next.js and accessibility coverage. Keep non-writing checks separate from fixes. Currently `npm run lint` writes fixes and `npm run check` runs Biome checks and the Next.js build. Keep explicit type checking and linting in the validation workflow.
+- [ ] From a clean checkout, repeat installation, checks and production build. Smoke-test ES/EN navigation, language switching, ticket links and embeds, images, video and production startup. Document the supported Node.js version and updated commands in the README and AGENTS.md.
+
 ## Organization and reuse
 
 - Compose sections in the route. Keep each scene's layout, layer definitions and specific behavior together under `components/sections`. Use `components/ui` for shared controls and `lib` for reusable logic independent of a particular scene.

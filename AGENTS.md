@@ -1,6 +1,6 @@
 # RIT/MO Festival 2027
 
-Website for the RIT/MO festival, 2027 edition. Next.js 15 + next-intl (ES/EN) + Tailwind v4.
+Website for the RIT/MO festival, 2027 edition. Next.js 15 + next-intl (ES/EN) + Tailwind v4. Next.js is required. Follow the [upgrade checklist](docs/engineering.md#upgrade-checklist) to move to the latest stable release once development is authorized. Biome is already configured.
 
 ## 2027 redesign
 
