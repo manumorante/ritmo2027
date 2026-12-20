@@ -1,8 +1,8 @@
 # RIT/MO 2027 · Website redesign
 
-**Phase — design exploration.** Reviews 1 and 2 are open. Work on `feat/redesign-2027` in `manumorante/ritmo2027`. The owner authorized an isolated interactive study of the first transition. The Next.js site and production deployment remain unchanged.
+**Phase — design exploration.** Manu approved the first transition's movement pattern after trying the [interactive study](https://ritmo-2027-maquetas.founderz-6886.chatgpt.site/escena/) on mobile. Desktop review, final compositions, timing and performance validation remain open. Work on `feat/redesign-2027` in `manumorante/ritmo2027`. Next.js integration awaits approval.
 
-**Next review — [try the transition](https://ritmo-2027-maquetas.founderz-6886.chatgpt.site/escena/).** Scroll through Clara and [03B–05B](storyboard/README.md#current-proposal) in both directions. Check whether the eye can follow the woodland into the pine and poppy, whether the band passes at the right moment and whether the names have enough space. Get feedback before designing the transition into festival footage. See the [study notes and test limits](../prototypes/forest/README.md).
+**Next review — proposed slides 06–07.** Explore how the line-up gives way to festival footage on mobile. Carry one botanical detail forward and introduce new imagery. This is one possible place for the darker scene. Its placement and palette remain open. See the [study notes](../prototypes/forest/README.md) and [mobile performance plan](engineering.md#mobile-performance).
 
 ## Decisions from the design review
 
@@ -13,6 +13,7 @@
 | Experimentation | Use animation, video and scrolling for surprise. Keep typography, navigation and reading order clear as the artwork moves. |
 | Review format | Begin with inexpensive stills. Use an independent JavaScript study when movement needs evaluation. Share previews publicly without a password, separate from the festival site. |
 | 3D direction | Use established Three.js features from the first study. Plan for more 3D artwork later. Prioritize smooth scrolling, reusable modules and a clear handoff to a Next.js team. |
+| Mobile first | Design each scene for touch first. Preserve fluid scrolling even when that means replacing an animation. Adapt framing, scale and movement for desktop. |
 | Scope | Start with the homepage. Preserve existing routes and festival information. Inner page redesigns and a separate design system site are outside the current review. |
 
 ## Visual reference
@@ -40,7 +41,13 @@ The owner wants one strong opening mass that gradually dissolves. Introduce othe
 - Vary the reading position, negative space and visual weight. Combine large edge crops with smaller floating details at different heights and depths. Use a field of color or an oversized, barely recognizable blurred image behind the content when it helps establish the scene.
 - Give layers distinct scroll travel. Protect the text and navigation throughout the transition, including between frames. Recompose for mobile. Avoid imposing the centered line-up treatment on the next scene.
 
+### Color and contrast
+
+**Owner decision.** Keep most scenes light and introduce a darker scene for contrast. Combine a deep color field with background photography, natural textures and translucent layers. Let some areas show the color clearly and others reveal the image. Keep the cream opening and black wordmark. Maintain readable text, navigation and ticket controls throughout the change.
+
 ### Motion direction
+
+**Approved on mobile.** Keep the gradual overlap between scenes. New elements arrive while earlier ones recede, and a recognizable fragment connects the two compositions. Vary depth, speed, focus and color from scene to scene. A broad color shift can carry a transition when moving many individual pieces costs too much on a phone.
 
 **Design goal.** Make the landscape feel expansive and the movement feel effortless. Build visual impact through depth, scale and continuity across scenes. Keep individual gestures subtle, with smooth changes of speed and quiet moments for reading.
 
@@ -85,7 +92,7 @@ Proposed scope — 16 stills and two short motion studies across eight reviews. 
 | 3 · Festival and video | 06–07 | A still landscape with a window into the crowd, then a wider view of the footage and an aftermovie control. | Where does video enter, how much of the screen does it occupy and what remains still? |
 | 4 · Location and closing | 08–10 | Sierra Elvira with directions, a gallery transition and the closing view with newsletter, partners and footer. | Where does the parallax end and ordinary reading resume? |
 | 5 · Navigation and tickets | 11–12 | Open navigation over a scene and the ticket entry point with real sale information. | Are the routes, language switch and purchase action clear? |
-| 6 · Mobile | 13–16 | Narrow hero, full artist list, video poster and location. Recompose for touch and short screens. | Which layers stay, which simplify and where can content exceed one screen? |
+| 6 · Mobile continuity | 13–16 | Review the mobile compositions from earlier rounds together. Check the hero, full artist list, video poster and location on short screens. | Which layers stay, which simplify and where can content exceed one screen? |
 | 7 · Motion | A–B | Two short rendered previews using independent layers aligned to the reviewed stills. A explores a change of focus into the line-up. B explores a reveal of festival footage through the artwork. | Review relative speeds, pauses, selective focus, blending and reverse scroll. Compare with the reduced-motion stills. |
 | 8 · Whole journey | Selected frames and clips | Replay the sequence in order on desktop and mobile. Include revisions and remaining gaps. | Ask the owner to approve the complete design and explicitly authorize implementation. |
 
@@ -102,8 +109,8 @@ Proposed scope — 16 stills and two short motion studies across eight reviews. 
 | --- | --- | --- |
 | Visual reference | Selected | Clara sets the mood. Nocturna rejected. Composition remains open. |
 | 1 · Desktop hero | Awaiting feedback | [01 · Clara](storyboard/01-clara.png) and [02 · Full bleed](storyboard/02-full-bleed.png) presented. No composition selected. |
-| 2 · Hero to line-up | Revised, awaiting feedback | Distinct connected scenes confirmed. The fixed split is rejected. [03B–05B](storyboard/README.md#current-proposal) propose staggered names, drifting petals, a color field and shifts of focus. |
-| 2 · Interactive study | Ready for review | [Three.js prototype](../prototypes/forest/README.md) brings the first motion test forward. Owner requested standard library features, performance checks and team-ready modules. Composition, scroll timing and mobile framing remain open. |
+| 2 · Hero to line-up | Composition open | Distinct connected scenes confirmed. The fixed split is rejected. [03B–05B](storyboard/README.md#current-proposal) propose staggered names, drifting petals, a color field and shifts of focus. |
+| 2 · Interactive study | Movement pattern approved on mobile | Manu endorsed the way elements enter and leave across the transition. He requested more scenes and elements, a darker photographic scene and mobile-first performance. [Study notes](../prototypes/forest/README.md) record the scope of his review. |
 | Reviews 3–8 | Pending | Reuse this study for motion A. Review B, the full sequence and production scope separately. |
 
 ## Development after design approval

@@ -25,6 +25,16 @@ This site is also a developer portfolio. Someone reviewing the repository should
 - Keep text in the ES/EN messages, festival facts in the existing data and configuration modules, and shared visual values in `styles/tokens.css`.
 - Keep semantic content server-rendered where possible. Limit client code to interactive elements. Keep motion calculations separate from DOM access, event subscriptions and rendering.
 
+## Mobile performance
+
+**Owner priority.** Keep touch scrolling fluid through the entire journey. Choose the simplest reliable technique that conveys the intended movement. A scene can use different effects on mobile and desktop.
+
+1. **Define the effect.** Identify what the viewer should follow, what must stay readable and which details can be simplified. Check current browser support and established guidance for that effect before implementation. Start with [animation performance](https://web.dev/articles/animations-guide) and [Three.js rendering on demand](https://threejs.org/manual/en/rendering-on-demand.html).
+2. **Build the lightest mobile version first.** Prefer native scrolling and CSS transforms or opacity for flat layers. For a color change, compare fading one prepared image over a tinted background with moving many fragments in JavaScript. Check repaint area and memory before choosing. Reserve Three.js for visible spatial effects such as curved surfaces, lighting and camera depth.
+3. **Keep work proportional to change.** Share scroll progress across layers, measure layout on resize and avoid duplicate calculations per frame. Stop drawing when settled or hidden. Size textures for the visible crop, reuse assets and defer media until needed. Profile large blurs, transparency and overlapping layers.
+4. **Compare on real phones.** Record the device, browser, refresh rate and rendering path. Compare the same cold load, slow drag, fast swipe, reversal and idle period with and without the effect. Record transferred bytes, image decode time, frame times, dropped frames, long tasks and memory where available. Check input response, legibility, reduced motion and the lightweight path.
+5. **Decide from measurements.** If an effect introduces stutter, simplify it or substitute a change of color, crop or focus. Repeat the same test and record the result with the study. Once mobile works well, adapt scale, travel and pointer behavior for desktop and verify again.
+
 ## Hero to line-up
 
 The [motion study](../prototypes/forest/README.md) defines each botanical fragment once. A pure function maps scroll progress to each layer's position, rotation, scale and opacity. One controller owns subscriptions and cleanup. Both renderers use the same positions. Artist names and ticket links stay in HTML.

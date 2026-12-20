@@ -4,6 +4,12 @@
 
 Scroll slowly, reverse midway, then try **Ver line-up** and **Volver arriba**. Wheel, touch or keyboard input can interrupt the automatic movement. Compare the moment the branch enters with the moment the names become readable. The timing and crops are proposals.
 
+## Owner review
+
+Manu tried [the first build](https://github.com/manumorante/ritmo2027/commit/8576108bf6accf276c010f8aa93ec7272f9c3709) on mobile only. He approved how the scenes overlap and how individual elements appear and recede. Keep that rhythm when simplifying effects. Desktop feedback, exact timing and final framing remain open.
+
+The phone, browser and rendering path were never recorded. Follow the [mobile performance plan](../../docs/engineering.md#mobile-performance) to compare CSS and WebGL2 on the same phone before adding more moving layers. Record measurements separately from visual feedback.
+
 ## Run from the repository root
 
 Tested with Node.js 24 and npm. The study has its own lockfile.
