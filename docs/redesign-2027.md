@@ -4,7 +4,7 @@
 
 **Visual direction approved — [mobile frames 06–09](storyboard/mobile/README.md).** Manu approved the look of the four stills from the line-up to the night scene. No further owner feedback is needed on this batch.
 
-**Current review — simplified hero, at `/es/2027`.** Review the crop of the island, the size of the text block and whether the merged date reads well. The island artwork itself is the next piece of work.
+**Current review — simplified hero, at `/es/2027`.** Review the crop of the island, the size of the text block and whether the merged date reads well. Next, at Manu's request: make the island move smoothly in a single direction, then split it into at least a purple and a blue part. [Handoff](handoffs/2026-12-20-island-image-handoff.md).
 
 **Also open — line-up to night, at `/es/2027#lineup`.** Review when the audience appears and how long the festival text stays readable. The earlier motion approval stands. The team owns [performance measurements](engineering.md#mobile-performance). Identify what changed and what feedback is needed with each new preview.
 
