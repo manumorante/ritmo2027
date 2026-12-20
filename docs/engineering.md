@@ -37,9 +37,9 @@ This site is also a developer portfolio. Someone reviewing the repository should
 
 ## Hero to night
 
-The [motion study](../prototypes/forest/README.md) defines each botanical fragment once. A pure function maps scroll progress to each layer's position, rotation, scale and opacity. One controller owns subscriptions and cleanup. Both renderers use the same positions. Artist names and ticket links stay in HTML.
+The [journey](../components/sections/journey/index.tsx) defines each botanical fragment once. A pure function maps scroll progress to each layer's position, rotation, scale and opacity. One controller owns subscriptions and cleanup. Both renderers use the same positions. Artist names and ticket links stay in HTML.
 
-The [night transition](../prototypes/forest/src/scene/festival.js) uses one archive photo and a CSS `clip-path` polygon following the logo slash. A separate canopy and reused petals move at different speeds. Once the opening layers disappear, the controller skips their draw calls. The [geometry tests](../prototypes/forest/test/journey.test.js) check the crop and reverse motion. Compare the cost of the clip with a simple fade on real phones before production.
+The [night transition](../components/sections/journey/scene/festival.ts) uses one archive photo and a CSS `clip-path` polygon following the logo slash. A separate canopy and reused petals move at different speeds. Once the opening layers disappear, the controller skips their draw calls. The [geometry tests](../components/sections/journey/scene/timeline.test.ts) check the crop and reverse motion. Compare the cost of the clip with a simple fade on real phones before production.
 
 ## Library decisions
 
@@ -51,20 +51,28 @@ Before adopting or replacing a library, recommend one approach to Manu in Spanis
 4. Support hiring claims with dated examples from relevant job listings when making the choice. Distinguish hiring evidence from package popularity. Mark unknowns explicitly.
 5. Record the proposed choice, strongest alternative, trade-off, evidence, status and what would justify revisiting it. Separate a recommendation from an accepted decision.
 
-### Three.js · chosen for the isolated study
+### Three.js · in use on the redesign route
 
 Manu wants to use a JavaScript library during design and expand the amount of 3D later. Start with standard APIs and components. The team should be able to change a scene, asset or rendering technique independently. Keep the rendering cost proportionate to the visible effect.
 
 - Use [Three.js](https://threejs.org/docs/) 0.187.0 for perspective, textured geometry and lighting. Four curved petals give the camera and lights a job that flat image translation alone cannot do. WebGL adds download, texture memory and GPU costs. Load it independently and keep the lightweight path working.
-- Native scroll, CSS sticky positioning and one scheduled draw per update cover the four sections. Framer Motion could drive the flat layers. A second scroll controller adds little while the timeline is a single reversible value. Revisit this choice if later sequences need coordinated pinning or playback.
-- esbuild bundles the standalone study and splits out Three.js. Keep the Next.js build pipeline for the application. Neither study dependency changes the root manifest or lockfile.
+- It loads as a separate chunk, only on the redesign route and only with WebGL2.
 - This demonstrates transferable camera, geometry, texture and resource management skills. Hiring demand remains unverified. Confirm the production choice after design review and device profiling.
+
+### Scroll smoothing · Framer Motion on native scroll
+
+The study felt hard for two reasons: every scrolled pixel moved the scene at once, and the photograph came to a stop at each intermediate pose.
+
+- Native scroll drives the page. `useScroll` and `useSpring`, already installed, make the scene trail it on touch, wheel and trackpad alike. The whole stage is pinned and depends on one value, so every layer stays in step.
+- Lenis was the alternative. By default it leaves touch scrolling untouched, so it would not help on phones, and its touch mode is documented as unstable on iOS before 16. It stays on the current site only. Never combine both: the delays add up.
+- A monotone cubic joins the photograph's poses. It passes through each approved frame without stopping, except where the copy is read.
+- Revisit if a later sequence needs coordinated pinning or playback. The strongest candidate is GSAP ScrollTrigger.
 
 ### Options for production
 
 | Need | Initial recommendation | Why and when to reconsider |
 | --- | --- | --- |
-| Layered 2D parallax | CSS transforms and the installed Framer Motion | The [home image](../components/sections/home-image.tsx) already maps scroll to position and handles reduced motion. Check the existing Lenis integration against native scrolling on touch devices. |
+| Layered 2D parallax | CSS transforms and the installed Framer Motion | The [home image](../components/sections/home-image.tsx) already maps scroll to position and handles reduced motion. |
 | Coordinated sequences across scenes | Evaluate GSAP ScrollTrigger if the approved sequence needs it | Compare the readability of a single timeline with the current approach for pinning and reverse scrolling. Avoid two systems driving the same property. |
 | Spatial camera movement and geometry | Reuse the study's Three.js renderer where the effect justifies its cost | Compare with the lightweight version on mobile. Check frame times, memory, load cost, context loss and cleanup. Keep static compositions available. |
 

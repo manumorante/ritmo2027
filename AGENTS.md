@@ -14,12 +14,13 @@ Follow the [engineering standards](docs/engineering.md) for code organization, r
 
 Design and test each scene on mobile first. Smooth touch scrolling takes priority over any individual effect. Follow the [mobile performance plan](docs/engineering.md#mobile-performance) and simplify costly effects while preserving the approved transition. Then adapt and verify the desktop composition.
 
-The owner authorized an isolated [Three.js study](prototypes/forest/README.md) through the line-up and night scene. Keep its dependencies and build inside `prototypes/forest`. Next.js integration, upgrades and production changes await approval. Keep the plan and handoff notes in English.
+The redesign lives at `/es/2027` and `/en/2027`, next to the current site. Each has its own root layout: `app/[locale]/(redesign)` and `app/[locale]/(site)`. Add new scenes to the [journey](components/sections/journey/index.tsx), never to the [original study](prototypes/forest/README.md), which stays only until the owner confirms that the port matches it. The framework upgrade and replacing the current home await approval. Keep the plan and handoff notes in English.
 
 ## Run
 
 - `npm install`, then `npm run dev` → http://localhost:3000/es
-- `npm run lint` (Biome) · `npm run check` (Biome + build)
+- Redesign → http://localhost:3000/es/2027
+- `npm test` (motion calculations, Node.js 24) · `npm run lint` (Biome) · `npm run check` (Biome + build)
 
 ## Typography
 

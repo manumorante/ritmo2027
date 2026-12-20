@@ -1,6 +1,6 @@
 # RIT/MO 2027 · Website redesign
 
-**Phase — design exploration.** Manu approved the first transition's movement pattern after trying the [interactive study](https://manumorante.github.io/ritmo2027/escena/) on mobile. Desktop review, final compositions, timing and performance validation remain open. Work on `feat/redesign-2027` in `manumorante/ritmo2027`. Next.js integration awaits approval.
+**Phase — design exploration.** Manu approved the first transition's movement pattern after trying the [interactive study](https://manumorante.github.io/ritmo2027/escena/) on mobile. Desktop review, final compositions, timing and performance validation remain open. Work on `feat/redesign-2027` in `manumorante/ritmo2027`. The owner authorized moving the study into Next.js: it runs at `/es/2027` and `/en/2027`, hidden from search engines, while the current site keeps its routes.
 
 **Visual direction approved — [mobile frames 06–09](storyboard/mobile/README.md).** Manu approved the look of the four stills from the line-up to the night scene. No further owner feedback is needed on this batch. The interactive study now extends through the night scene.
 
@@ -114,6 +114,7 @@ Proposed scope — eight reviews with stills and two motion studies. One slide s
 | 2 · Hero to line-up | Composition open | Distinct connected scenes confirmed. The fixed split is rejected. [03B–05B](storyboard/README.md#current-proposal) propose staggered names, drifting petals, a color field and shifts of focus. |
 | 2 · Interactive study | Movement pattern approved on mobile | Manu endorsed the way elements enter and leave across the transition. He requested more scenes and elements, a darker photographic scene and mobile-first performance. [Study notes](../prototypes/forest/README.md) record the scope of his review. |
 | 3 · Festival and night | Visual direction approved | Manu approved the aesthetic of [06–09](storyboard/mobile/README.md), including the photographic reveal and the darker scene. The [extended prototype](../prototypes/forest/README.md) is ready for motion review. |
+| 3 · Scroll feel | Awaiting feedback | Manu found the study's scroll too hard. At `/es/2027` the scene now trails the native scroll, and the photograph no longer stalls between poses. Review the amount of delay on a phone. [Rationale](engineering.md#scroll-smoothing--framer-motion-on-native-scroll). |
 | Reviews 4–8 | Pending | Reuse the first transition for motion A. Review B, the full sequence and production scope separately. |
 
 ## Development after design approval
