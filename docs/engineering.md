@@ -25,9 +25,9 @@ This site is also a developer portfolio. Someone reviewing the repository should
 - Keep text in the ES/EN messages, festival facts in the existing data and configuration modules, and shared visual values in `styles/tokens.css`.
 - Keep semantic content server-rendered where possible. Limit client code to interactive elements. Keep motion calculations separate from DOM access, event subscriptions and rendering.
 
-## Example: hero to line-up
+## Hero to line-up
 
-Define the rock once across the transition. A scene specifies its artwork, travel range and depth. A pure function maps scroll progress to the layer's position. A hook owns the scroll subscription and cleanup. The renderer applies the result. Reuse that mapping for the trees with their own ranges. Leave artist names and ticket links usable without animation.
+The [motion study](../prototypes/forest/README.md) defines each botanical fragment once. A pure function maps scroll progress to each layer's position, rotation, scale and opacity. One controller owns subscriptions and cleanup. Both renderers use the same positions. Artist names and ticket links stay in HTML.
 
 ## Library decisions
 
@@ -39,15 +39,22 @@ Before adopting or replacing a library, recommend one approach to Manu in Spanis
 4. Support hiring claims with dated examples from relevant job listings when making the choice. Distinguish hiring evidence from package popularity. Mark unknowns explicitly.
 5. Record the proposed choice, strongest alternative, trade-off, evidence, status and what would justify revisiting it. Separate a recommendation from an accepted decision.
 
-### Motion candidates · pending design review
+### Three.js · chosen for the isolated study
+
+Manu wants to use a JavaScript library during design and expand the amount of 3D later. Start with standard APIs and components. The team should be able to change a scene, asset or rendering technique independently. Keep the rendering cost proportionate to the visible effect.
+
+- Use [Three.js](https://threejs.org/docs/) 0.187.0 for perspective, textured geometry and lighting. Four curved petals give the camera and lights a job that flat image translation alone cannot do. WebGL adds download, texture memory and GPU costs. Load it independently and keep the lightweight path working.
+- Native scroll, CSS sticky positioning and one scheduled frame per update cover this two-scene study. Framer Motion could drive the flat layers. A second scroll controller adds little while the timeline is a single reversible value. Revisit this choice if later sequences need coordinated pinning or playback.
+- esbuild bundles the standalone study and splits out Three.js. Keep the Next.js build pipeline for the application. Neither study dependency changes the root manifest or lockfile.
+- This demonstrates transferable camera, geometry, texture and resource management skills. Hiring demand remains unverified. Confirm the production choice after design review and device profiling.
+
+### Options for production
 
 | Need | Initial recommendation | Why and when to reconsider |
 | --- | --- | --- |
 | Layered 2D parallax | CSS transforms and the installed Framer Motion | The [home image](../components/sections/home-image.tsx) already maps scroll to position and handles reduced motion. Check the existing Lenis integration against native scrolling on touch devices. |
 | Coordinated sequences across scenes | Evaluate GSAP ScrollTrigger if the approved sequence needs it | Compare the readability of a single timeline with the current approach for pinning and reverse scrolling. Avoid two systems driving the same property. |
-| Spatial camera movement, geometry or custom shaders | Evaluate Three.js for a scene that benefits from real 3D or GPU effects | Demonstrate a specific graphics skill. Compare the effect with flat layers, measure mobile cost and provide a still fallback. |
-
-No new dependency has been selected. Hiring demand has not been evaluated yet.
+| Spatial camera movement and geometry | Reuse the study's Three.js renderer where the effect justifies its cost | Compare with the lightweight version on mobile. Check frame times, memory, load cost, context loss and cleanup. Keep static compositions available. |
 
 ## Review before merging
 

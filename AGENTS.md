@@ -8,7 +8,9 @@ Read [the current design plan](docs/redesign-2027.md) before redesign work. Foll
 
 ## Engineering and portfolio
 
-Follow the [engineering standards](docs/engineering.md) for code organization, reuse, testing and technical decisions. Before introducing or replacing a library, explain the recommendation and alternatives to the owner, including professional relevance. Record the rationale and status. Keep development paused until authorized.
+Follow the [engineering standards](docs/engineering.md) for code organization, reuse, testing and technical decisions. Before introducing or replacing a library, explain the recommendation and alternatives to the owner, including professional relevance. Record the rationale and status.
+
+The owner authorized an isolated [Three.js study](prototypes/forest/README.md) for the first transition. Keep its dependencies and build inside `prototypes/forest`. Next.js integration, upgrades and production changes await approval. Keep the plan and handoff notes in English.
 
 ## Run
 

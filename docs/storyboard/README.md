@@ -4,7 +4,7 @@
 
 ## Current proposal
 
-The owner selected evolving compositions with shared fragments. The specific artwork and positions below are under review. The previous split layout is retained for comparison.
+The owner selected evolving compositions with shared fragments. The specific artwork and positions below are under review. [Scroll through the working transition](https://ritmo-2027-maquetas.founderz-6886.chatgpt.site/escena/) or read the [layer and motion notes](../../prototypes/forest/README.md). The previous split layout is retained for comparison.
 
 ### 03B · First petals
 

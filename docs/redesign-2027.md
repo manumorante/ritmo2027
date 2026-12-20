@@ -1,8 +1,8 @@
 # RIT/MO 2027 · Website redesign
 
-**Phase — design exploration.** Reviews 1 and 2 are open. Only the cream visual reference is selected. Work on `feat/redesign-2027` in `manumorante/ritmo2027`. Development remains paused.
+**Phase — design exploration.** Reviews 1 and 2 are open. Work on `feat/redesign-2027` in `manumorante/ritmo2027`. The owner authorized an isolated interactive study of the first transition. The Next.js site and production deployment remain unchanged.
 
-**Current proposal — [hero to line-up](storyboard/README.md).** Use Clara as a working start. Let the initial mass dissolve into a new botanical composition. [Slides 03B–05B](storyboard/README.md#current-proposal) explore a full-width composition after the first pass. Await feedback on the composition and transition before progressing to festival footage.
+**Next review — [try the transition](https://ritmo-2027-maquetas.founderz-6886.chatgpt.site/escena/).** Scroll through Clara and [03B–05B](storyboard/README.md#current-proposal) in both directions. Check whether the eye can follow the woodland into the pine and poppy, whether the band passes at the right moment and whether the names have enough space. Get feedback before designing the transition into festival footage. See the [study notes and test limits](../prototypes/forest/README.md).
 
 ## Decisions from the design review
 
@@ -11,7 +11,8 @@
 | Visual baseline | [01 · Clara, original desktop PNG](https://ritmo-2027-maquetas.founderz-6886.chatgpt.site/RITMO-2027.png). Preserve its calm, spacious composition. |
 | Rejected direction | 02 · Nocturna. Drop the dark base, full-width purple wordmark, acid accents, orbit and ticket sticker. Keep the logo legible and within the layout. |
 | Experimentation | Use animation, video and scrolling for surprise. Keep typography, navigation and reading order clear as the artwork moves. |
-| Review format | Low-cost static images first. No additional HTML mockups, interactive prototypes or production changes during this phase. Use direct PNG links if sharing is requested. |
+| Review format | Begin with inexpensive stills. Use an independent JavaScript study when movement needs evaluation. Share previews publicly without a password, separate from the festival site. |
+| 3D direction | Use established Three.js features from the first study. Plan for more 3D artwork later. Prioritize smooth scrolling, reusable modules and a clear handoff to a Next.js team. |
 | Scope | Start with the homepage. Preserve existing routes and festival information. Inner page redesigns and a separate design system site are outside the current review. |
 
 ## Visual reference
@@ -66,7 +67,7 @@ These patterns were checked against the source markup and documentation. Assess 
 
 ### Required artwork for motion
 
-The current PNGs are composition studies. After choosing the framing, plan the forest as reusable pieces before rendering motion studies. Prepare only the layers needed for the next preview.
+The [source PNGs](storyboard/README.md#working-artwork) separate the woodland, pine, poppy and petals for this study. The opening woodland still moves as one image. Prepare only the additional layers needed for the next preview.
 
 - Use the selected frame to match grain, light, perspective, scale and palette. Generate a continuous background, distant woodland, individual foreground trees (especially the solitary pine), flowers and other vegetation separately. Keep translucent color planes, masks, dot grid and type independent.
 - Give moving cutouts clean transparency. Complete any parts hidden behind neighboring layers. Extend the background and every moving edge beyond the viewport by the full planned travel distance, including mobile crops.
@@ -91,7 +92,7 @@ Proposed scope — 16 stills and two short motion studies across eight reviews. 
 ### Review rules
 
 - Lead with a concrete visual proposal. Invite feedback in plain language without deadlines, forced choices or asking the owner to specify a timeline. Send one small batch at a time. Reuse existing images. Get feedback before spending time on the next batch. Add intermediate frames or alternatives wherever a decision remains unclear.
-- Start with stills. Show motion as clips once the relevant compositions have been reviewed. Stills alone cannot establish timing. Use the existing 2025 footage only as a labelled placeholder.
+- Start with stills. Review timing with the interactive study or a short clip. Use the existing 2025 footage only as a labelled placeholder.
 - For each handoff, capture the moving layer, direction, relative speed, focus, overlap, resting position and reduced-motion behavior. Follow the layer in both scroll directions.
 - Record each review below with the asset links, owner feedback, requested changes and open questions. An accepted frame resolves only that frame. Keep the next review at the top current.
 
@@ -102,14 +103,15 @@ Proposed scope — 16 stills and two short motion studies across eight reviews. 
 | Visual reference | Selected | Clara sets the mood. Nocturna rejected. Composition remains open. |
 | 1 · Desktop hero | Awaiting feedback | [01 · Clara](storyboard/01-clara.png) and [02 · Full bleed](storyboard/02-full-bleed.png) presented. No composition selected. |
 | 2 · Hero to line-up | Revised, awaiting feedback | Distinct connected scenes confirmed. The fixed split is rejected. [03B–05B](storyboard/README.md#current-proposal) propose staggered names, drifting petals, a color field and shifts of focus. |
-| Reviews 3–8 | Pending | No motion study or implementation approved yet. |
+| 2 · Interactive study | Ready for review | [Three.js prototype](../prototypes/forest/README.md) brings the first motion test forward. Owner requested standard library features, performance checks and team-ready modules. Composition, scroll timing and mobile framing remain open. |
+| Reviews 3–8 | Pending | Reuse this study for motion A. Review B, the full sequence and production scope separately. |
 
 ## Development after design approval
 
 The repository doubles as a developer portfolio. Follow the [engineering standards and library decisions](engineering.md). Use the approved motion studies to identify the simplest maintainable approach and explain its professional value before selecting dependencies.
 
 - [ ] Keep Next.js. Complete the [stable framework upgrade and dependency cleanup](engineering.md#upgrade-checklist) separately from scene implementation. Verify the existing Biome setup.
-- [ ] Confirm production layers, footage, usage rights and mobile crops. Prototype the first transition in isolation after the owner authorizes development.
+- [ ] Confirm production layers, footage, usage rights and mobile crops. Check the first transition on physical devices before moving it into Next.js.
 - [ ] Integrate approved scenes incrementally. Review the existing Lenis, Framer Motion and native scrolling behavior before adding dependencies. Keep tokens in `styles/tokens.css`.
 - [ ] Check desktop and touch devices, ES/EN, keyboard focus, anchor navigation, back scroll, zoom, short viewports and reduced motion. Provide a readable static flow without pinning or parallax, prevent horizontal overflow and avoid scroll traps. Check image loading and video playback on mobile.
 - [ ] Run `npm run check` for implementation changes. Review the branch in a pull request against `main` when ready. Merge after owner approval. Domain changes and production release are separate decisions.
