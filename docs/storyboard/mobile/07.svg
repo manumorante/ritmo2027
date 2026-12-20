@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="390" height="844" viewBox="0 0 390 844" fill="#18171a" font-family="Archivo SemiBold, Archivo, sans-serif" font-weight="500">
+  <title>RIT/MO 2027 · El festival</title>
+  <defs>
+    <style>@font-face { font-family: Archivo; src: url('../../../prototypes/forest/assets/archivo.woff2'); font-weight: 100 900; font-stretch: 62% 125%; }</style>
+    <pattern id="dots" width="21" height="21" patternUnits="userSpaceOnUse">
+      <circle cx="10.5" cy="10.5" r="1.25" fill="#fff"/>
+    </pattern>
+    <clipPath id="cell">
+      <rect x="-313.5" y="-313.5" width="627" height="627" fill="#18171a" />
+    </clipPath>
+    <filter id="soft" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="10"/>
+    </filter>
+    <filter id="paper">
+      <feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="3"/>
+    </filter>
+    <linearGradient id="day" x1="0" y1="0" x2="0.08" y2="1">
+      <stop offset="0" stop-color="#e5e4df"/>
+      <stop offset="0.44" stop-color="#e8e2dd"/>
+      <stop offset="0.79" stop-color="#dfd0e4"/>
+      <stop offset="1" stop-color="#ccb8d8"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#150f2d" stop-opacity="0.48"/>
+      <stop offset="0.35" stop-color="#342543" stop-opacity="0.03"/>
+      <stop offset="1" stop-color="#1d1036" stop-opacity="0.28"/>
+    </linearGradient>
+    <linearGradient id="stripe" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d7c0e0"/>
+      <stop offset="1" stop-color="#80b3b0"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="390" height="844" fill="url(#day)" />
+  <g opacity=".37" filter="url(#soft)">
+    <g transform="translate(411 136) rotate(12) scale(0.2998)" clip-path="url(#cell)">
+      <image xlink:href="../layers/petals.png" x="-313.5" y="-313.5" width="1254" height="1254" preserveAspectRatio="xMidYMid slice" />
+    </g>
+  </g>
+  <image xlink:href="../layers/poppy.png" x="-162" y="-49" width="262" height="328" preserveAspectRatio="xMidYMid slice" opacity=".46" filter="url(#soft)"/>
+  <g>
+    <g transform="translate(282 149) rotate(29) scale(0.0781)" clip-path="url(#cell)">
+      <image xlink:href="../layers/petals.png" x="-940.5" y="-313.5" width="1254" height="1254" preserveAspectRatio="xMidYMid slice" />
+    </g>
+  </g>
+  <path transform="translate(32 145) scale(0.63)" d="M0 -13V13M-13 0H13M-9 -9L9 9M-9 9L9 -9" stroke="#18171a" stroke-width="3.5"/>
+  <text x="51" y="149" font-size="12.5" style="font-stretch:expanded;letter-spacing:.65px">28 — 29 MAYO 2027</text>
+  <text x="21" y="231" font-size="61" style="font-stretch:expanded;font-weight:700;letter-spacing:-3.355px" fill="#18171a">El festival</text>
+  <text x="25" y="272" font-size="18.5" letter-spacing="-.3">Dos días de música electrónica</text>
+  <text x="25" y="295" font-size="18.5" letter-spacing="-.3">en plena naturaleza.</text>
+  <path d="M309 317 h49 l-214.528 512h-49Z" fill="url(#stripe)" opacity="0.74"/>
+  <image xlink:href="../layers/canopy.png" x="-46" y="356" width="535" height="356.6666" preserveAspectRatio="xMidYMid slice" />
+  <path d="M59 418h10M64 413v10" stroke="#18171a" stroke-width="1.25"/>
+  <rect x="0" y="456" width="122" height="162" fill="url(#dots)" />
+  <path d="M179 405 h41 l-160.058 382h-41Z" fill="#81afaa" opacity="0.68"/>
+  <clipPath id="slash">
+    <path d="M221 344 h141 l-186.4549 445h-141Z"/>
+  </clipPath>
+  <g clip-path="url(#slash)">
+    <image xlink:href="../../../public/photos/10.jpg" x="-165" y="306" width="760.5" height="507" preserveAspectRatio="xMidYMid slice" />
+    <rect x="0" y="0" width="390" height="844" fill="#351654" opacity="0.03" />
+    <rect x="0" y="0" width="390" height="844" fill="url(#edge)" />
+  </g>
+  <rect x="284" y="402" width="110" height="156" fill="url(#dots)" />
+  <path d="M319 682h10M324 677v10" stroke="#18171a" stroke-width="1.25"/>
+  <path d="M29 749h10M34 744v10" stroke="#18171a" stroke-width="1.25"/>
+  <g>
+    <g transform="translate(53 655) rotate(100) scale(0.1052)" clip-path="url(#cell)">
+      <image xlink:href="../layers/petals.png" x="-313.5" y="-940.5" width="1254" height="1254" preserveAspectRatio="xMidYMid slice" />
+    </g>
+  </g>
+  <g opacity=".53" filter="url(#soft)">
+    <g transform="translate(351 779) rotate(26) scale(0.2488)" clip-path="url(#cell)">
+      <image xlink:href="../layers/petals.png" x="-313.5" y="-313.5" width="1254" height="1254" preserveAspectRatio="xMidYMid slice" />
+    </g>
+  </g>
+  <rect x="0" y="0" width="390" height="844" fill="#fff" opacity="0.105" filter="url(#paper)" style="mix-blend-mode:multiply"/>
+  <g id="header" fill="#18171a">
+    <g transform="translate(23.4 23) scale(.284)">
+      <path fill-rule="evenodd" d="M0 81V23h22c13 0 21 7 21 18 0 8-4 14-12 17l16 23H32L17 60h-4v21Zm13-32h8c6 0 9-3 9-8s-3-7-9-7h-8Z" />
+      <path d="M59 23h13v58H59zM83 23h46v11h-16.5v47h-13V34H83zM117 105 161 0h12l-44 105zM178 81V23h14l16 32 16-32h14v58h-12V43l-15 30h-6l-15-30v38z" />
+      <path fill-rule="evenodd" d="M280.5 22C298 22 310 35 310 52s-12 30-29.5 30S251 69 251 52s12-30 29.5-30Zm0 11.5c-10 0-16 8-16 18.5s6 18.5 16 18.5 16-8 16-18.5-6-18.5-16-18.5Z" />
+    </g>
+    <rect x="201" y="18" width="119" height="39" fill="#18171a" rx="19.5"/>
+    <text x="218" y="42.4" font-size="15" fill="#f6f1e7">Entradas</text>
+    <path d="M289 44l12-12M290 32h11v11" fill="none" stroke="#f6f1e7" stroke-width="1.6"/>
+    <path d="M339 33h27M339 43h27" stroke="#18171a" stroke-width="1.9"/>
+  </g>
+</svg>

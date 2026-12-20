@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="390" height="844" viewBox="0 0 390 844" fill="#18171a" font-family="Archivo SemiBold, Archivo, sans-serif" font-weight="500">
+  <title>RIT/MO 2027 · Bajo los pinos</title>
+  <defs>
+    <style>@font-face { font-family: Archivo; src: url('../../../prototypes/forest/assets/archivo.woff2'); font-weight: 100 900; font-stretch: 62% 125%; }</style>
+    <pattern id="dots" width="21" height="21" patternUnits="userSpaceOnUse">
+      <circle cx="10.5" cy="10.5" r="1.25" fill="#fff"/>
+    </pattern>
+    <clipPath id="cell">
+      <rect x="-313.5" y="-313.5" width="627" height="627" fill="#18171a" />
+    </clipPath>
+    <filter id="paper">
+      <feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="3"/>
+    </filter>
+    <linearGradient id="night" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#130f21" stop-opacity="0.89"/>
+      <stop offset="0.24" stop-color="#191128" stop-opacity="0.06"/>
+      <stop offset="0.55" stop-color="#290b25" stop-opacity="0.04"/>
+      <stop offset="0.74" stop-color="#170d21" stop-opacity="0.89"/>
+      <stop offset="0.86" stop-color="#180e24"/>
+      <stop offset="1" stop-color="#100e1a"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#150f2d" stop-opacity="0.48"/>
+      <stop offset="0.35" stop-color="#342543" stop-opacity="0.03"/>
+      <stop offset="1" stop-color="#1d1036" stop-opacity="0.28"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="390" height="844" fill="#130d1c" />
+  <image xlink:href="../../../public/photos/10.jpg" x="-386" y="-186" width="1380" height="920" preserveAspectRatio="xMidYMid slice" />
+  <rect x="0" y="0" width="390" height="844" fill="url(#night)" />
+  <rect x="0" y="0" width="390" height="844" fill="url(#edge)" />
+  <rect x="273" y="113" width="93" height="100" fill="url(#dots)" opacity="0.72" />
+  <path d="M313 235h10M318 230v10" stroke="#f6f1e7" stroke-width="1.25"/>
+  <path transform="translate(33 556) scale(0.63)" d="M0 -13V13M-13 0H13M-9 -9L9 9M-9 9L9 -9" stroke="#f6f1e7" stroke-width="3.5"/>
+  <text x="52" y="560" font-size="12.5" fill="#f6f1e7" style="font-stretch:expanded;letter-spacing:.65px">SIERRA ELVIRA</text>
+  <text x="21" y="631" font-size="65" style="font-stretch:expanded;font-weight:700;letter-spacing:-3.575px" fill="#f6f1e7">Bajo los</text>
+  <text x="21" y="690" font-size="65" style="font-stretch:expanded;font-weight:700;letter-spacing:-3.575px" fill="#f6f1e7">pinos</text>
+  <g transform="translate(24 746)" fill="#f6f1e7">
+    <circle cx="26" cy="26" r="25" fill="none" stroke="#f6f1e7" stroke-width="1.35"/>
+    <path d="M22 18l12 8-12 8Z"/>
+    <text x="66" y="24" font-size="17" letter-spacing="-.3">Ver aftermovie</text>
+    <text x="66" y="42" font-size="11.5" letter-spacing=".8">RIT/MO 2025</text>
+  </g>
+  <g>
+    <g transform="translate(333 690) rotate(79) scale(0.1052)" clip-path="url(#cell)">
+      <image xlink:href="../layers/petals.png" x="-313.5" y="-313.5" width="1254" height="1254" preserveAspectRatio="xMidYMid slice" />
+    </g>
+  </g>
+  <rect x="0" y="0" width="390" height="844" fill="#fff" opacity="0.105" filter="url(#paper)" style="mix-blend-mode:multiply"/>
+  <g id="header" fill="#f6f1e7">
+    <g transform="translate(23.4 23) scale(.284)">
+      <path fill-rule="evenodd" d="M0 81V23h22c13 0 21 7 21 18 0 8-4 14-12 17l16 23H32L17 60h-4v21Zm13-32h8c6 0 9-3 9-8s-3-7-9-7h-8Z" />
+      <path d="M59 23h13v58H59zM83 23h46v11h-16.5v47h-13V34H83zM117 105 161 0h12l-44 105zM178 81V23h14l16 32 16-32h14v58h-12V43l-15 30h-6l-15-30v38z" />
+      <path fill-rule="evenodd" d="M280.5 22C298 22 310 35 310 52s-12 30-29.5 30S251 69 251 52s12-30 29.5-30Zm0 11.5c-10 0-16 8-16 18.5s6 18.5 16 18.5 16-8 16-18.5-6-18.5-16-18.5Z" />
+    </g>
+    <rect x="201" y="18" width="119" height="39" fill="#f6f1e7" rx="19.5"/>
+    <text x="218" y="42.4" font-size="15" fill="#18171a">Entradas</text>
+    <path d="M289 44l12-12M290 32h11v11" fill="none" stroke="#18171a" stroke-width="1.6"/>
+    <path d="M339 33h27M339 43h27" stroke="#f6f1e7" stroke-width="1.9"/>
+  </g>
+</svg>

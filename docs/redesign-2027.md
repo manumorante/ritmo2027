@@ -2,7 +2,7 @@
 
 **Phase — design exploration.** Manu approved the first transition's movement pattern after trying the [interactive study](https://ritmo-2027-maquetas.founderz-6886.chatgpt.site/escena/) on mobile. Desktop review, final compositions, timing and performance validation remain open. Work on `feat/redesign-2027` in `manumorante/ritmo2027`. Next.js integration awaits approval.
 
-**Next review — proposed slides 06–07.** Explore how the line-up gives way to festival footage on mobile. Carry one botanical detail forward and introduce new imagery. This is one possible place for the darker scene. Its placement and palette remain open. See the [study notes](../prototypes/forest/README.md) and [mobile performance plan](engineering.md#mobile-performance).
+**Current review — [mobile frames 06–09](storyboard/mobile/README.md).** The slash in RIT/MO opens onto a night photograph between the trees. Review how early the audience appears and whether the full-screen night scene leaves enough space for the aftermovie. The position, palette and copy are proposals. Review the mobile stills before adapting them for desktop or extending the interactive study.
 
 ## Decisions from the design review
 
@@ -74,7 +74,7 @@ These patterns were checked against the source markup and documentation. Assess 
 
 ### Required artwork for motion
 
-The [source PNGs](storyboard/README.md#working-artwork) separate the woodland, pine, poppy and petals for this study. The opening woodland still moves as one image. Prepare only the additional layers needed for the next preview.
+The [source PNGs](storyboard/README.md#working-artwork) separate the woodland, pine, poppy and petals. The [new canopy](storyboard/layers/canopy.png) sits behind a separate archive photograph. The opening woodland still moves as one image. Prepare only the additional layers needed for the next preview.
 
 - Use the selected frame to match grain, light, perspective, scale and palette. Generate a continuous background, distant woodland, individual foreground trees (especially the solitary pine), flowers and other vegetation separately. Keep translucent color planes, masks, dot grid and type independent.
 - Give moving cutouts clean transparency. Complete any parts hidden behind neighboring layers. Extend the background and every moving edge beyond the viewport by the full planned travel distance, including mobile crops.
@@ -83,16 +83,16 @@ The [source PNGs](storyboard/README.md#working-artwork) separate the woodland, p
 
 ## Design reviews
 
-Proposed scope — 16 stills and two short motion studies across eight reviews. One slide shows one viewport at a specific scroll position. Several slides may describe one scene. Slides 01–05 and the 03B–05B revision are available. Adjust the sequence after feedback.
+Proposed scope — eight reviews with stills and two motion studies. One slide shows one viewport at a specific scroll position. Several slides may describe one scene. The night transition now uses four frames. Numbers from 10 onward are provisional.
 
 | Review | Slides or clips | What to show | Decision to record |
 | --- | --- | --- | --- |
 | 1 · Hero | 01–02 | Clara and an alternative with the landscape entering from the right edge. Keep the logo inside the margins. | Which composition, crop and text hierarchy should start the scroll? |
 | 2 · Hero to line-up | 03–05 | First movement, overlap and resting line-up. Fade the opening mass as a pine branch passes and an oversized poppy enters. | Does the change in scale feel connected while the names stay readable? |
-| 3 · Festival and video | 06–07 | A still landscape with a window into the crowd, then a wider view of the footage and an aftermovie control. | Where does video enter, how much of the screen does it occupy and what remains still? |
-| 4 · Location and closing | 08–10 | Sierra Elvira with directions, a gallery transition and the closing view with newsletter, partners and footer. | Where does the parallax end and ordinary reading resume? |
-| 5 · Navigation and tickets | 11–12 | Open navigation over a scene and the ticket entry point with real sale information. | Are the routes, language switch and purchase action clear? |
-| 6 · Mobile continuity | 13–16 | Review the mobile compositions from earlier rounds together. Check the hero, full artist list, video poster and location on short screens. | Which layers stay, which simplify and where can content exceed one screen? |
+| 3 · Festival and night | 06–09 | Exit the line-up, reveal the festival through the slash, expand the photo and hold on the night scene. | Does the shift to dark feel continuous? When should the visitor see the video control? |
+| 4 · Location and closing | 10–12 | Return to daylight at Sierra Elvira. Explore directions, practical information, a gallery and the closing view with newsletter, partners and footer. | Where does the parallax end and ordinary reading resume? |
+| 5 · Navigation and tickets | 13–14 | Open navigation over a scene and the ticket entry point with real sale information. | Are the routes, language switch and purchase action clear? |
+| 6 · Mobile continuity | 15–18 | Review the mobile compositions from earlier rounds together. Check the hero, full artist list, video poster and location on short screens. | Which layers stay, which simplify and where can content exceed one screen? |
 | 7 · Motion | A–B | Two short rendered previews using independent layers aligned to the reviewed stills. A explores a change of focus into the line-up. B explores a reveal of festival footage through the artwork. | Review relative speeds, pauses, selective focus, blending and reverse scroll. Compare with the reduced-motion stills. |
 | 8 · Whole journey | Selected frames and clips | Replay the sequence in order on desktop and mobile. Include revisions and remaining gaps. | Ask the owner to approve the complete design and explicitly authorize implementation. |
 
@@ -111,7 +111,8 @@ Proposed scope — 16 stills and two short motion studies across eight reviews. 
 | 1 · Desktop hero | Awaiting feedback | [01 · Clara](storyboard/01-clara.png) and [02 · Full bleed](storyboard/02-full-bleed.png) presented. No composition selected. |
 | 2 · Hero to line-up | Composition open | Distinct connected scenes confirmed. The fixed split is rejected. [03B–05B](storyboard/README.md#current-proposal) propose staggered names, drifting petals, a color field and shifts of focus. |
 | 2 · Interactive study | Movement pattern approved on mobile | Manu endorsed the way elements enter and leave across the transition. He requested more scenes and elements, a darker photographic scene and mobile-first performance. [Study notes](../prototypes/forest/README.md) record the scope of his review. |
-| Reviews 3–8 | Pending | Reuse this study for motion A. Review B, the full sequence and production scope separately. |
+| 3 · Festival and night | Awaiting feedback | [06–09](storyboard/mobile/README.md) explore the transition from the artist list to an archive photo and the 2025 aftermovie control. The live scroll study still ends at the line-up. |
+| Reviews 4–8 | Pending | Reuse the first transition for motion A. Review B, the full sequence and production scope separately. |
 
 ## Development after design approval
 

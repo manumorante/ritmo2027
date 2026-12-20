@@ -2,6 +2,8 @@
 
 **Desktop stills for discussion.** [Clara](01-clara.png) is the working start. [The alternative crop](02-full-bleed.png) informs how artwork can leave the frame. The opening composition is still open. See the [design plan](../redesign-2027.md).
 
+**Continue to [06–09 · From the line-up to night](mobile/README.md).** These mobile stills pick up after 05B. The interactive preview ends at the line-up.
+
 ## Current proposal
 
 The owner selected evolving compositions with shared fragments. The specific artwork and positions below are under review. [Scroll through the working transition](https://ritmo-2027-maquetas.founderz-6886.chatgpt.site/escena/) or read the [layer and motion notes](../../prototypes/forest/README.md). The previous split layout is retained for comparison.
