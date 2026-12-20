@@ -2,11 +2,11 @@
 
 **Desktop stills for discussion.** [Clara](01-clara.png) is the working start. [The alternative crop](02-full-bleed.png) informs how artwork can leave the frame. The opening composition is still open. See the [design plan](../redesign-2027.md).
 
-**Continue to [06–09 · From the line-up to night](mobile/README.md).** These mobile stills pick up after 05B. The interactive preview now continues through the night scene.
+**Continue to [06–09 · From the line-up to night](mobile/README.md).** These mobile stills pick up after 05B. The [working scenes](../../components/sections/journey/index.tsx) continue through the night.
 
 ## Current proposal
 
-The owner selected evolving compositions with shared fragments. The specific artwork and positions below are under review. [Scroll through the working transition](https://manumorante.github.io/ritmo2027/escena/) or read the [layer and motion notes](../../prototypes/forest/README.md). The previous split layout is retained for comparison.
+The owner selected evolving compositions with shared fragments. The specific artwork and positions below are under review. The previous split layout is retained for comparison.
 
 ### 03B · First petals
 
@@ -53,7 +53,7 @@ The flower settles at the right edge. A square of blue woodland survives inside 
 
 ## Working artwork
 
-These transparent PNGs are design studies. The scene uses separate type, grain, dot grids, masks and colored strips. The woodland is still a composite. Rebuild any internal layers that need their own movement before animation.
+These transparent PNGs are design studies. [export-art.mjs](export-art.mjs) turns them into the images in [public/2027](../../public/2027/). The scene uses separate type, grain, dot grids, masks and colored strips. The woodland is still a composite. Rebuild any internal layers that need their own movement before animation.
 
 | Layer | Source and direction | Placement in original study at 1440 × 900 |
 | --- | --- | --- |

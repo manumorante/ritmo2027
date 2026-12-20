@@ -1,10 +1,10 @@
 # RIT/MO 2027 · From the line-up to night
 
-[Public mobile gallery](https://manumorante.github.io/ritmo2027/movil/) · [Side-by-side view](https://manumorante.github.io/ritmo2027/movil/secuencia.webp) · [Previous frames](../README.md#current-proposal)
+[Previous frames](../README.md#current-proposal)
 
 **Review 3 · visual direction approved.** Manu approved the look of these four mobile stills. The slash from the RIT/MO wordmark widens into a view of the crowd. The same photograph stays behind the opening with a gradual change of crop.
 
-Manu approved the movement from the hero to the line-up. The [extended interactive study](../../../prototypes/forest/README.md) continues from the line-up through these four frames. Review this new motion separately.
+Manu approved the movement from the hero to the line-up. The [working scenes](../../../components/sections/journey/index.tsx) continue from the line-up through these four frames. Review this new motion separately.
 
 | [06 · Leaving the line-up](06.png) | [07 · El festival](07.png) | [08 · Dusk](08.png) | [09 · Bajo los pinos](09.png) |
 | --- | --- | --- | --- |

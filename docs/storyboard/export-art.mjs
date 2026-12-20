@@ -1,4 +1,4 @@
-// Optional asset refresh for designers with Sharp installed. Runtime and build use the committed exports.
+// Regenerates the scene images from the layer masters. Run from the repository root after changing them.
 import sharp from 'sharp'
 
 for (const [image, width, quality] of [
@@ -9,9 +9,8 @@ for (const [image, width, quality] of [
   ['canopy', 1280, 81],
   ['crowd', 1500, 88],
 ]) {
-  const source =
-    image === 'crowd' ? '../../public/photos/10.jpg' : `../../docs/storyboard/layers/${image}.png`
-  const file = `assets/${image}.webp`
+  const source = image === 'crowd' ? 'public/photos/10.jpg' : `docs/storyboard/layers/${image}.png`
+  const file = `public/2027/${image}.webp`
   const { size } = await sharp(source)
     .resize({ width, withoutEnlargement: true })
     .webp({ quality, alphaQuality: 78, effort: 5 })

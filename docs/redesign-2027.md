@@ -1,10 +1,10 @@
 # RIT/MO 2027 · Website redesign
 
-**Phase — design exploration.** Manu approved the first transition's movement pattern after trying the [interactive study](https://manumorante.github.io/ritmo2027/escena/) on mobile. Desktop review, final compositions, timing and performance validation remain open. Work on `feat/redesign-2027` in `manumorante/ritmo2027`. The owner authorized moving the study into Next.js: it runs at `/es/2027` and `/en/2027`, hidden from search engines, while the current site keeps its routes.
+**Phase — design exploration.** Manu approved the first transition's movement pattern after trying an interactive study on mobile. Desktop review, final compositions, timing and performance validation remain open. Work on `feat/redesign-2027` in `manumorante/ritmo2027`. The redesign runs in Next.js at `/es/2027` and `/en/2027`, hidden from search engines, while the current site keeps its routes.
 
-**Visual direction approved — [mobile frames 06–09](storyboard/mobile/README.md).** Manu approved the look of the four stills from the line-up to the night scene. No further owner feedback is needed on this batch. The interactive study now extends through the night scene.
+**Visual direction approved — [mobile frames 06–09](storyboard/mobile/README.md).** Manu approved the look of the four stills from the line-up to the night scene. No further owner feedback is needed on this batch.
 
-**Current review — [line-up to night](https://manumorante.github.io/ritmo2027/escena/#lineup).** Review when the audience appears and how long the festival text stays readable. The earlier motion approval stands. The team owns [performance measurements](engineering.md#mobile-performance). Identify what changed and what feedback is needed with each new preview.
+**Current review — line-up to night, at `/es/2027#lineup`.** Review the amount of scroll delay, when the audience appears and how long the festival text stays readable. The earlier motion approval stands. The team owns [performance measurements](engineering.md#mobile-performance). Identify what changed and what feedback is needed with each new preview.
 
 ## Decisions from the design review
 
@@ -13,7 +13,7 @@
 | Visual baseline | [01 · Clara, original desktop PNG](storyboard/01-clara.png). Preserve its calm, spacious composition. |
 | Rejected direction | 02 · Nocturna. Drop the dark base, full-width purple wordmark, acid accents, orbit and ticket sticker. Keep the logo legible and within the layout. |
 | Experimentation | Use animation, video and scrolling for surprise. Keep typography, navigation and reading order clear as the artwork moves. |
-| Review format | Begin with inexpensive stills. Use an independent JavaScript study when movement needs evaluation. Share previews publicly without a password, separate from the festival site. |
+| Review format | Begin with inexpensive stills. Evaluate movement on the redesign route. Share previews publicly without a password, separate from the festival site. Vercel previews ask for a login until Deployment Protection is turned off in the project settings. |
 | 3D direction | Use established Three.js features from the first study. Plan for more 3D artwork later. Prioritize smooth scrolling, reusable modules and a clear handoff to a Next.js team. |
 | Mobile first | Design each scene for touch first. Preserve fluid scrolling even when that means replacing an animation. Adapt framing, scale and movement for desktop. |
 | Scope | Start with the homepage. Preserve existing routes and festival information. Inner page redesigns and a separate design system site are outside the current review. |
@@ -101,7 +101,7 @@ Proposed scope — eight reviews with stills and two motion studies. One slide s
 ### Review rules
 
 - Lead with a concrete visual proposal. Invite feedback in plain language without deadlines, forced choices or asking the owner to specify a timeline. Send one small batch at a time. Reuse existing images. Get feedback before spending time on the next batch. Add intermediate frames or alternatives wherever a decision remains unclear.
-- Start with stills. Review timing with the interactive study or a short clip. Use the existing 2025 footage only as a labelled placeholder.
+- Start with stills. Review timing on the redesign route or with a short clip. Use the existing 2025 footage only as a labelled placeholder.
 - For each handoff, capture the moving layer, direction, relative speed, focus, overlap, resting position and reduced-motion behavior. Follow the layer in both scroll directions.
 - Record each review below with the asset links, owner feedback, requested changes and open questions. An accepted frame resolves only that frame. Keep the next review at the top current.
 
@@ -112,8 +112,8 @@ Proposed scope — eight reviews with stills and two motion studies. One slide s
 | Visual reference | Selected | Clara sets the mood. Nocturna rejected. Composition remains open. |
 | 1 · Desktop hero | Awaiting feedback | [01 · Clara](storyboard/01-clara.png) and [02 · Full bleed](storyboard/02-full-bleed.png) presented. No composition selected. |
 | 2 · Hero to line-up | Composition open | Distinct connected scenes confirmed. The fixed split is rejected. [03B–05B](storyboard/README.md#current-proposal) propose staggered names, drifting petals, a color field and shifts of focus. |
-| 2 · Interactive study | Movement pattern approved on mobile | Manu endorsed the way elements enter and leave across the transition. He requested more scenes and elements, a darker photographic scene and mobile-first performance. [Study notes](../prototypes/forest/README.md) record the scope of his review. |
-| 3 · Festival and night | Visual direction approved | Manu approved the aesthetic of [06–09](storyboard/mobile/README.md), including the photographic reveal and the darker scene. The [extended prototype](../prototypes/forest/README.md) is ready for motion review. |
+| 2 · Interactive study | Movement pattern approved on mobile | Manu endorsed the way elements enter and leave across the transition. He requested more scenes and elements, a darker photographic scene and mobile-first performance. |
+| 3 · Festival and night | Visual direction approved | Manu approved the aesthetic of [06–09](storyboard/mobile/README.md), including the photographic reveal and the darker scene. The [working scenes](../components/sections/journey/index.tsx) are ready for motion review. |
 | 3 · Scroll feel | Awaiting feedback | Manu found the study's scroll too hard. At `/es/2027` the scene now trails the native scroll, and the photograph no longer stalls between poses. Review the amount of delay on a phone. [Rationale](engineering.md#scroll-smoothing--framer-motion-on-native-scroll). |
 | Reviews 4–8 | Pending | Reuse the first transition for motion A. Review B, the full sequence and production scope separately. |
 
@@ -122,7 +122,7 @@ Proposed scope — eight reviews with stills and two motion studies. One slide s
 The repository doubles as a developer portfolio. Follow the [engineering standards and library decisions](engineering.md). Use the approved motion studies to identify the simplest maintainable approach and explain its professional value before selecting dependencies.
 
 - [ ] Keep Next.js. Complete the [stable framework upgrade and dependency cleanup](engineering.md#upgrade-checklist) separately from scene implementation. Verify the existing Biome setup.
-- [ ] Confirm production layers, footage, usage rights and mobile crops. Check the first transition on physical devices before moving it into Next.js.
+- [ ] Confirm production layers, footage, usage rights and mobile crops. Check every scene on physical devices.
 - [ ] Integrate approved scenes incrementally. Review the existing Lenis, Framer Motion and native scrolling behavior before adding dependencies. Keep tokens in `styles/tokens.css`.
 - [ ] Check desktop and touch devices, ES/EN, keyboard focus, anchor navigation, back scroll, zoom, short viewports and reduced motion. Provide a readable static flow without pinning or parallax, prevent horizontal overflow and avoid scroll traps. Check image loading and video playback on mobile.
 - [ ] Run `npm run check` for implementation changes. Review the branch in a pull request against `main` when ready. Merge after owner approval. Domain changes and production release are separate decisions.

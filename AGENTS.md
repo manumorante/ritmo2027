@@ -4,7 +4,7 @@ Website for the RIT/MO festival, 2027 edition. Next.js 15 + next-intl (ES/EN) + 
 
 ## 2027 redesign
 
-GitHub is the source of truth. Save every design decision, source file, reusable asset, test and publication input on `feat/redesign-2027`. Each push to that branch rebuilds and publishes [the public review](prototypes/review/README.md) on GitHub Pages. Keep credentials and temporary build output out of source control. Never leave unique work only in chat or local scratch space.
+GitHub is the source of truth. Save every design decision, source file, reusable asset and test on `feat/redesign-2027`. Each push to that branch builds a Vercel preview. Keep credentials and temporary build output out of source control. Never leave unique work only in chat or local scratch space.
 
 Read [the current design plan](docs/redesign-2027.md) before redesign work. Follow its current phase. Record each new design requirement, preference, reference or open question in the relevant Markdown section on the design branch, even between reviews. Distinguish owner decisions from proposed treatments. It supersedes the older visual direction and backlog in `specs.md`.
 
@@ -14,7 +14,7 @@ Follow the [engineering standards](docs/engineering.md) for code organization, r
 
 Design and test each scene on mobile first. Smooth touch scrolling takes priority over any individual effect. Follow the [mobile performance plan](docs/engineering.md#mobile-performance) and simplify costly effects while preserving the approved transition. Then adapt and verify the desktop composition.
 
-The redesign lives at `/es/2027` and `/en/2027`, next to the current site. Each has its own root layout: `app/[locale]/(redesign)` and `app/[locale]/(site)`. Add new scenes to the [journey](components/sections/journey/index.tsx), never to the [original study](prototypes/forest/README.md), which stays only until the owner confirms that the port matches it. The framework upgrade and replacing the current home await approval. Keep the plan and handoff notes in English.
+The redesign lives at `/es/2027` and `/en/2027`, next to the current site. Each has its own root layout: `app/[locale]/(redesign)` and `app/[locale]/(site)`. Add new scenes to the [journey](components/sections/journey/index.tsx). The framework upgrade and replacing the current home await approval. Keep the plan and handoff notes in English.
 
 ## Run
 

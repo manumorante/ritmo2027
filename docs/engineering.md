@@ -33,7 +33,8 @@ This site is also a developer portfolio. Someone reviewing the repository should
 2. **Build the lightest mobile version first.** Prefer native scrolling and CSS transforms or opacity for flat layers. For a color change, compare fading one prepared image over a tinted background with moving many fragments in JavaScript. Check repaint area and memory before choosing. Reserve Three.js for visible spatial effects such as curved surfaces, lighting and camera depth.
 3. **Keep work proportional to change.** Share scroll progress across layers, measure layout on resize and avoid duplicate calculations per frame. Stop drawing when settled or hidden. Size textures for the visible crop, reuse assets and defer media until needed. Profile large blurs, transparency and overlapping layers.
 4. **Compare on real phones.** Record the device, browser, refresh rate and rendering path. Compare the same cold load, slow drag, fast swipe, reversal and idle period with and without the effect. Record transferred bytes, image decode time, frame times, dropped frames, long tasks and memory where available. Check input response, legibility, reduced motion and the lightweight path.
-5. **Decide from measurements.** If an effect introduces stutter, simplify it or substitute a change of color, crop or focus. Repeat the same test and record the result with the study. Once mobile works well, adapt scale, travel and pointer behavior for desktop and verify again.
+5. **Pending on real phones.** Touch response, sustained frame times, memory, orientation changes, reduced motion and WebGL context loss. Check intermediate contrast, zoom and keyboard focus too.
+6. **Decide from measurements.** If an effect introduces stutter, simplify it or substitute a change of color, crop or focus. Repeat the same test and record the result with the study. Once mobile works well, adapt scale, travel and pointer behavior for desktop and verify again.
 
 ## Hero to night
 
@@ -74,7 +75,7 @@ The study felt hard for two reasons: every scrolled pixel moved the scene at onc
 | --- | --- | --- |
 | Layered 2D parallax | CSS transforms and the installed Framer Motion | The [home image](../components/sections/home-image.tsx) already maps scroll to position and handles reduced motion. |
 | Coordinated sequences across scenes | Evaluate GSAP ScrollTrigger if the approved sequence needs it | Compare the readability of a single timeline with the current approach for pinning and reverse scrolling. Avoid two systems driving the same property. |
-| Spatial camera movement and geometry | Reuse the study's Three.js renderer where the effect justifies its cost | Compare with the lightweight version on mobile. Check frame times, memory, load cost, context loss and cleanup. Keep static compositions available. |
+| Spatial camera movement and geometry | Reuse the [journey's Three.js renderer](../components/sections/journey/scene/three-renderer.ts) where the effect justifies its cost | Compare with the lightweight version on mobile. Check frame times, memory, load cost, context loss and cleanup. Keep static compositions available. |
 
 ## Review before merging
 
