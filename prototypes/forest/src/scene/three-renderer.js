@@ -30,7 +30,7 @@ export function petalGeometry(cell) {
   return geometry
 }
 
-export function createScene(root, gl, images, onLoss) {
+export function createScene(gl, images, onLoss) {
   const { canvas } = gl
   const renderer = new WebGLRenderer({ canvas, context: gl, alpha: true, antialias: false })
   const scene = new Scene()
@@ -62,19 +62,30 @@ export function createScene(root, gl, images, onLoss) {
     scene.add(mesh)
     return { mesh, id, depth, ratio }
   })
-  let distance = 1
-  function resize({ width, height }) {
-    // CSS dimensions and pixel budget are independent from camera framing.
-    renderer.setPixelRatio(
-      Math.min(window.devicePixelRatio || 1, 1.65, Math.sqrt(2300000 / (width * height))),
+  let distance
+  let previousWidth, previousHeight, previousRatio
+
+  // Changing the backing store clears every layer. Only do it inside the draw
+  // that replaces those pixels, never in a resize observer or a loading callback.
+  function fitCamera(width, height) {
+    const ratio = Math.min(
+      window.devicePixelRatio || 1,
+      1.65,
+      Math.sqrt(2300000 / (width * height)),
     )
-    renderer.setSize(width, height, false)
+    if (width === previousWidth && height === previousHeight && ratio === previousRatio) return
+    renderer.setDrawingBufferSize(width, height, ratio)
     distance = height / (2 * Math.tan((camera.fov * Math.PI) / 360))
     camera.aspect = width / height
     camera.far = distance * 3
     camera.updateProjectionMatrix()
+    previousWidth = width
+    previousHeight = height
+    previousRatio = ratio
   }
+
   function draw(poses, { width, height }, progress, focus) {
+    fitCamera(width, height)
     camera.position.set(
       focus.x * width * 0.018,
       focus.y * height * 0.024,
@@ -105,6 +116,5 @@ export function createScene(root, gl, images, onLoss) {
     canvas.remove()
   }
   canvas.addEventListener('webglcontextlost', onLoss)
-  root.append(canvas)
-  return { resize, draw, dispose }
+  return { canvas, draw, dispose }
 }

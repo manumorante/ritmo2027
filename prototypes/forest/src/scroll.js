@@ -41,7 +41,6 @@ export function mountScroll(main) {
     height = stage.clientHeight
     distance = Math.max(1, main.offsetHeight - height)
     viewport = { width, height, portrait: width <= height }
-    artwork.resize(viewport)
     lastReveal = -1
     lastProgress = -1
     schedule()
@@ -83,7 +82,7 @@ export function mountScroll(main) {
     lastTime = now
     focus.x = mix(focus.x, target.x, ease)
     focus.y = mix(focus.y, target.y, ease)
-    artwork.draw(p, focus, exit)
+    artwork.draw(p, focus, exit, viewport)
     if (Math.max(Math.abs(focus.x - target.x), Math.abs(focus.y - target.y)) > 0.004) schedule()
   }
   function schedule() {
