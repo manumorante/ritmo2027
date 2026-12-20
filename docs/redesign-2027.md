@@ -1,8 +1,8 @@
 # RIT/MO 2027 · Website redesign
 
-**Phase — design exploration, review 1 of 8 awaiting feedback.** Only the cream visual reference is selected. The hero, other screens, motion and final design are open. Keep development paused on `feat/redesign-2027` in `manumorante/ritmo2027`.
+**Phase — design exploration.** Reviews 1 and 2 are open. Only the cream visual reference is selected. Work on `feat/redesign-2027` in `manumorante/ritmo2027`. Development remains paused.
 
-**Current review — desktop hero.** Compare [A · Clara](storyboard/01-clara.png) and [B · Full bleed](storyboard/02-full-bleed.png). A leaves space around the landscape. B reimagines the trees and extends the cliff to the artist band. Watch the gap between the pine and the O. Record the owner’s choice before designing the transition.
+**Current proposal — [hero to line-up](storyboard/README.md).** Use Clara as a working start. Let the initial mass dissolve into a new botanical composition. Slides 03–05 illustrate the idea. Await feedback on the composition and transition before progressing to festival footage.
 
 ## Decisions from the design review
 
@@ -20,18 +20,22 @@
 
 - Follow [@ritmo_festival](https://www.instagram.com/ritmo_festival/), especially the [first artist announcement](https://www.instagram.com/ritmo_festival/p/DfUFgsZBkkH/). Use the image to guide the mood and hierarchy. Test the composition. Social posts inform the artwork.
 - Warm cream paper, subtle grain, black type, generous margins. Use lavender for emphasis. Reserve violet, pink, blue and turquoise for the photographic collage. Keep the fine dot grid and registration marks sparse.
-- Small logo and navigation above. Left column with the black wordmark, raised year, dates, venue, line-up and aftermovie controls. Right column with floating rock, trees and translucent vertical strips. Keep ticket access visible and the first artists in a contrasting band below.
+- Small logo and navigation above. Left column with the black wordmark, raised year, dates, venue, line-up and aftermovie controls. Right column with an abstract mass of recolored nature photography and translucent vertical strips. Keep ticket access visible and the first artists in a contrasting band below.
 - Reference values sampled from the mockup layout: paper `#e5e4df`, ink `#18171a`, lavender `#c9b0ee`, Archivo Variable. Validate on mobile before committing design tokens. The mockup is a visual reference, not a source of production copy or executable UI.
 
 ## Scenes and movement
 
 A scene is a full-width composition occupying roughly one visible viewport. Allow extra height when text, zoom or a small screen requires it. One landscape can span multiple scenes. Keep text and controls inside readable margins while artwork can extend beyond either edge.
 
+### Evolving nature collage
+
+The owner wants one strong opening mass that gradually dissolves. Introduce other unexpected natural forms, crops and color combinations throughout the page. A rocky outline is one possible texture. Avoid treating a rock as a permanent object or repeating the same silhouette in every scene. Tie scenes together through color, scale, translucent planes and fragments of the outgoing image. The choice of motifs remains open.
+
 ### Motion direction
 
 **Design goal.** Make the landscape feel expansive and the movement feel effortless. Build visual impact through depth, scale and continuity across scenes. Keep individual gestures subtle, with smooth changes of speed and quiet moments for reading.
 
-- Use scroll-linked parallax. Let the distant woodland travel slowly while a closer branch or rock moves farther over the same scroll distance. Keep the main subject easy to follow as the layers separate.
+- Use scroll-linked parallax. Let the distant woodland travel slowly while a closer branch or petal moves farther over the same scroll distance. Keep the main subject easy to follow as the layers separate.
 - Use selective soft focus to suggest depth. For example, a nearby branch can pass slightly out of focus while the tree behind it stays sharp. Keep type, dates, artist names, navigation and ticket controls sharp throughout.
 - Review each transition at slow and fast scroll speeds and in reverse. Check whether the eye reaches the next focal point naturally. Simplify competing effects and preserve the same hierarchy in the reduced-motion version.
 
@@ -43,7 +47,7 @@ Start with examples of layered forest parallax, a soft foreground passing a shar
 
 **Scene ideas to test**
 
-- Separate distant texture, woodland, foreground rock and transparent color planes. Move layers at different speeds and let them enter, crop, overlap and leave the frame.
+- Separate distant texture, woodland, foreground cutouts and transparent color planes. Move layers at different speeds and let them enter, crop, overlap and leave the frame.
 - Let a recognizable fragment cross a section boundary. Preserve its position and scale at the handoff so the visitor can follow it in either scroll direction.
 - Explore color filters and blending where natural images overlap. Keep effects off text and controls. Use short festival footage within the landscape. A brief hold can let the background change while the foreground stays readable.
 
@@ -51,29 +55,29 @@ Start with examples of layered forest parallax, a soft foreground passing a shar
 
 The current PNGs are composition studies. After choosing the framing, plan the forest as reusable pieces before rendering motion studies. Prepare only the layers needed for the next preview.
 
-- Use the selected frame to match grain, light, perspective, scale and palette. Generate a continuous background, distant woodland, individual foreground trees (especially the solitary pine), rock and vegetation separately. Keep translucent color planes, masks, dot grid and type independent.
+- Use the selected frame to match grain, light, perspective, scale and palette. Generate a continuous background, distant woodland, individual foreground trees (especially the solitary pine), flowers and other vegetation separately. Keep translucent color planes, masks, dot grid and type independent.
 - Give moving cutouts clean transparency. Complete any parts hidden behind neighboring layers. Extend the background and every moving edge beyond the viewport by the full planned travel distance, including mobile crops.
 - Keep a shared alignment reference and document each layer’s source, prompt or reference, resting position, depth, movement range and reuse across scenes. Preserve neutral masters so filters and blending remain adjustable.
 - Reassemble the chosen composition, then test extreme offsets and reverse scroll for gaps, seams and unwanted overlaps. Reuse the same objects between frames to avoid flicker or changes in shape.
 
 ## Design reviews
 
-Proposed scope — 16 stills and two short motion studies across eight reviews. One slide shows one viewport at a specific scroll position. Several slides may describe one scene. Slides 01 and 02 are ready for review. Adjust the sequence after feedback.
+Proposed scope — 16 stills and two short motion studies across eight reviews. One slide shows one viewport at a specific scroll position. Several slides may describe one scene. Slides 01–05 are ready for review. Adjust the sequence after feedback.
 
 | Review | Slides or clips | What to show | Decision to record |
 | --- | --- | --- | --- |
 | 1 · Hero | 01–02 | Clara and an alternative with the landscape entering from the right edge. Keep the logo inside the margins. | Which composition, crop and text hierarchy should start the scroll? |
-| 2 · Hero to line-up | 03–05 | First movement, overlap and resting line-up. Carry the same rock across the boundary while the trees move faster. | Can the eye follow the rock and read every name as the band opens? |
+| 2 · Hero to line-up | 03–05 | First movement, overlap and resting line-up. Fade the opening mass as a pine branch passes and an oversized poppy enters. | Does the change in scale feel connected while the names stay readable? |
 | 3 · Festival and video | 06–07 | A still landscape with a window into the crowd, then a wider view of the footage and an aftermovie control. | Where does video enter, how much of the screen does it occupy and what remains still? |
 | 4 · Location and closing | 08–10 | Sierra Elvira with directions, a gallery transition and the closing view with newsletter, partners and footer. | Where does the parallax end and ordinary reading resume? |
 | 5 · Navigation and tickets | 11–12 | Open navigation over a scene and the ticket entry point with real sale information. | Are the routes, language switch and purchase action clear? |
 | 6 · Mobile | 13–16 | Narrow hero, full artist list, video poster and location. Recompose for touch and short screens. | Which layers stay, which simplify and where can content exceed one screen? |
-| 7 · Motion | A–B | Two short rendered previews using independent layers aligned to the reviewed stills. A follows the rock into the line-up. B reveals footage through the trees. | Review relative speeds, pauses, selective focus, blending and reverse scroll. Compare with the reduced-motion stills. |
+| 7 · Motion | A–B | Two short rendered previews using independent layers aligned to the reviewed stills. A explores a change of focus into the line-up. B explores a reveal of festival footage through the artwork. | Review relative speeds, pauses, selective focus, blending and reverse scroll. Compare with the reduced-motion stills. |
 | 8 · Whole journey | Selected frames and clips | Replay the sequence in order on desktop and mobile. Include revisions and remaining gaps. | Ask the owner to approve the complete design and explicitly authorize implementation. |
 
 ### Review rules
 
-- Send one small batch at a time. Reuse existing images. Get feedback before spending time on the next batch. Add intermediate frames or alternatives wherever a decision remains unclear.
+- Lead with a concrete visual proposal. Invite feedback in plain language without deadlines, forced choices or asking the owner to specify a timeline. Send one small batch at a time. Reuse existing images. Get feedback before spending time on the next batch. Add intermediate frames or alternatives wherever a decision remains unclear.
 - Start with stills. Show motion as clips once the relevant compositions have been reviewed. Stills alone cannot establish timing. Use the existing 2025 footage only as a labelled placeholder.
 - For each handoff, capture the moving layer, direction, relative speed, focus, overlap, resting position and reduced-motion behavior. Follow the layer in both scroll directions.
 - Record each review below with the asset links, owner feedback, requested changes and open questions. An accepted frame resolves only that frame. Keep the next review at the top current.
@@ -84,7 +88,8 @@ Proposed scope — 16 stills and two short motion studies across eight reviews. 
 | --- | --- | --- |
 | Visual reference | Selected | Clara sets the mood. Nocturna rejected. Composition remains open. |
 | 1 · Desktop hero | Awaiting feedback | [01 · Clara](storyboard/01-clara.png) and [02 · Full bleed](storyboard/02-full-bleed.png) presented. No composition selected. |
-| Reviews 2–8 | Pending | No motion study or implementation approved yet. |
+| 2 · Hero to line-up | Proposed | [03–05](storyboard/README.md) explore the requested dissolve and changing natural forms. The pine, poppy and movement are proposals. |
+| Reviews 3–8 | Pending | No motion study or implementation approved yet. |
 
 ## Development after design approval
 
