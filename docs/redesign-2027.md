@@ -27,7 +27,21 @@
 
 A scene is a full-width composition occupying roughly one visible viewport. Allow extra height when text, zoom or a small screen requires it. One landscape can span multiple scenes. Keep text and controls inside readable margins while artwork can extend beyond either edge.
 
-**Motion ideas to test**
+### Motion direction
+
+**Design goal.** Make the landscape feel expansive and the movement feel effortless. Build visual impact through depth, scale and continuity across scenes. Keep individual gestures subtle, with smooth changes of speed and quiet moments for reading.
+
+- Use scroll-linked parallax. Let the distant woodland travel slowly while a closer branch or rock moves farther over the same scroll distance. Keep the main subject easy to follow as the layers separate.
+- Use selective soft focus to suggest depth. For example, a nearby branch can pass slightly out of focus while the tree behind it stays sharp. Keep type, dates, artist names, navigation and ticket controls sharp throughout.
+- Review each transition at slow and fast scroll speeds and in reverse. Check whether the eye reaches the next focal point naturally. Simplify competing effects and preserve the same hierarchy in the reduced-motion version.
+
+### Motion references
+
+Draw on existing work as each scene is explored. Add verified examples here over time, separate from the Instagram references for still artwork. For each, record the source link, exact section or timestamp, observed behavior and the RIT/MO scene where it could help. Mark the adaptation as proposed until reviewed.
+
+Start with examples of layered forest parallax, a soft foreground passing a sharp subject, and an object continuing across two sections. Choose speeds, blur strength and timing during motion studies.
+
+**Scene ideas to test**
 
 - Separate distant texture, woodland, foreground rock and transparent color planes. Move layers at different speeds and let them enter, crop, overlap and leave the frame.
 - Let a recognizable fragment cross a section boundary. Preserve its position and scale at the handoff so the visitor can follow it in either scroll direction.
@@ -54,14 +68,14 @@ Proposed scope — 16 stills and two short motion studies across eight reviews. 
 | 4 · Location and closing | 08–10 | Sierra Elvira with directions, a gallery transition and the closing view with newsletter, partners and footer. | Where does the parallax end and ordinary reading resume? |
 | 5 · Navigation and tickets | 11–12 | Open navigation over a scene and the ticket entry point with real sale information. | Are the routes, language switch and purchase action clear? |
 | 6 · Mobile | 13–16 | Narrow hero, full artist list, video poster and location. Recompose for touch and short screens. | Which layers stay, which simplify and where can content exceed one screen? |
-| 7 · Motion | A–B | Two short rendered previews using independent layers aligned to the reviewed stills. A follows the rock into the line-up. B reveals footage through the trees. | Review pace, pauses, depth, blending and reverse scroll. Compare with the reduced-motion stills. |
+| 7 · Motion | A–B | Two short rendered previews using independent layers aligned to the reviewed stills. A follows the rock into the line-up. B reveals footage through the trees. | Review relative speeds, pauses, selective focus, blending and reverse scroll. Compare with the reduced-motion stills. |
 | 8 · Whole journey | Selected frames and clips | Replay the sequence in order on desktop and mobile. Include revisions and remaining gaps. | Ask the owner to approve the complete design and explicitly authorize implementation. |
 
 ### Review rules
 
 - Send one small batch at a time. Reuse existing images. Get feedback before spending time on the next batch. Add intermediate frames or alternatives wherever a decision remains unclear.
 - Start with stills. Show motion as clips once the relevant compositions have been reviewed. Stills alone cannot establish timing. Use the existing 2025 footage only as a labelled placeholder.
-- For each handoff, capture the moving layer, direction, relative speed, overlap, resting position and reduced-motion behavior. Follow the layer in both scroll directions.
+- For each handoff, capture the moving layer, direction, relative speed, focus, overlap, resting position and reduced-motion behavior. Follow the layer in both scroll directions.
 - Record each review below with the asset links, owner feedback, requested changes and open questions. An accepted frame resolves only that frame. Keep the next review at the top current.
 
 ### Review log

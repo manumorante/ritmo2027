@@ -4,7 +4,7 @@ Website for the RIT/MO festival, 2027 edition. Next.js 15 + next-intl (ES/EN) + 
 
 ## 2027 redesign
 
-Read [the current design plan](docs/redesign-2027.md) before redesign work. Follow its current phase and update the plan after each design decision. It supersedes the older visual direction and backlog in `specs.md`.
+Read [the current design plan](docs/redesign-2027.md) before redesign work. Follow its current phase. Record each new design requirement, preference, reference or open question in the relevant Markdown section on the design branch, even between reviews. Distinguish owner decisions from proposed treatments. It supersedes the older visual direction and backlog in `specs.md`.
 
 ## Run
 
