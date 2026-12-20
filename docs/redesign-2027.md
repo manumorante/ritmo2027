@@ -1,8 +1,8 @@
 # RIT/MO 2027 · Website redesign
 
-**Phase — static storyboard.** The visual direction is approved. Scene layouts, transitions and implementation are pending. Work on `feat/redesign-2027` in `manumorante/ritmo2027`.
+**Phase — design exploration, review 1 of 8 pending.** Only the cream visual reference is selected. The hero, other screens, motion and final design are open. Keep development paused on `feat/redesign-2027` in `manumorante/ritmo2027`.
 
-**Next review — hero to line-up.** Show the approved starting frame, one new frame halfway through the scroll and one new frame at rest on the line-up. Reuse the hero. Deliver images directly in chat, with a short note on what moves. Ask whether the overlap and reading order work before designing more scenes.
+**Next review — two hero compositions.** Reuse Clara and show one new still with a different landscape crop. Keep the typography, palette and content constant. Ask which balance of whitespace and landscape best frames the date and ticket action. Record the choice before designing the transition.
 
 ## Decisions from the design review
 
@@ -16,9 +16,9 @@
 
 ## Visual reference
 
-![Approved cream desktop mockup with the RIT/MO wordmark at left and the floating landscape at right](https://ritmo-2027-maquetas.founderz-6886.chatgpt.site/RITMO-2027.png)
+![Selected cream visual reference with the RIT/MO wordmark at left and the floating landscape at right](https://ritmo-2027-maquetas.founderz-6886.chatgpt.site/RITMO-2027.png)
 
-- Follow [@ritmo_festival](https://www.instagram.com/ritmo_festival/), especially the [first artist announcement](https://www.instagram.com/ritmo_festival/p/DfUFgsZBkkH/). The approved image governs the web composition. Social posts inform the artwork.
+- Follow [@ritmo_festival](https://www.instagram.com/ritmo_festival/), especially the [first artist announcement](https://www.instagram.com/ritmo_festival/p/DfUFgsZBkkH/). Use the image to guide the mood and hierarchy. Test the composition. Social posts inform the artwork.
 - Warm cream paper, subtle grain, black type, generous margins. Use lavender for emphasis. Reserve violet, pink, blue and turquoise for the photographic collage. Keep the fine dot grid and registration marks sparse.
 - Small logo and navigation above. Left column with the black wordmark, raised year, dates, venue, line-up and aftermovie controls. Right column with floating rock, trees and translucent vertical strips. Keep ticket access visible and the first artists in a contrasting band below.
 - Reference values sampled from the mockup layout: paper `#e5e4df`, ink `#18171a`, lavender `#c9b0ee`, Archivo Variable. Validate on mobile before committing design tokens. The mockup is a visual reference, not a source of production copy or executable UI.
@@ -27,29 +27,44 @@
 
 A scene is a full-width composition occupying roughly one visible viewport. Allow extra height when text, zoom or a small screen requires it. One landscape can span multiple scenes. Keep text and controls inside readable margins while artwork can extend beyond either edge.
 
-**Approved motion direction**
+**Motion ideas to test**
 
 - Separate distant texture, woodland, foreground rock and transparent color planes. Move layers at different speeds and let them enter, crop, overlap and leave the frame.
 - Let a recognizable fragment cross a section boundary. Preserve its position and scale at the handoff so the visitor can follow it in either scroll direction.
 - Explore color filters and blending where natural images overlap. Keep effects off text and controls. Use short festival footage within the landscape. A brief hold can let the background change while the foreground stays readable.
 
-**Proposed storyboard — subject to review**
+## Design reviews
 
-| Frame | What stays readable | What changes |
+Proposed scope — 16 stills and two short motion studies across eight reviews. One slide shows one viewport at a specific scroll position. Several slides may describe one scene. Only slide 01 exists. Adjust the sequence after feedback.
+
+| Review | Slides or clips | What to show | Decision to record |
+| --- | --- | --- | --- |
+| 1 · Hero | 01–02 | Clara and an alternative with the landscape entering from the right edge. Keep the logo inside the margins. | Which composition, crop and text hierarchy should start the scroll? |
+| 2 · Hero to line-up | 03–05 | First movement, overlap and resting line-up. Carry the same rock across the boundary while the trees move faster. | Can the eye follow the rock and read every name as the band opens? |
+| 3 · Festival and video | 06–07 | A still landscape with a window into the crowd, then a wider view of the footage and an aftermovie control. | Where does video enter, how much of the screen does it occupy and what remains still? |
+| 4 · Location and closing | 08–10 | Sierra Elvira with directions, a gallery transition and the closing view with newsletter, partners and footer. | Where does the parallax end and ordinary reading resume? |
+| 5 · Navigation and tickets | 11–12 | Open navigation over a scene and the ticket entry point with real sale information. | Are the routes, language switch and purchase action clear? |
+| 6 · Mobile | 13–16 | Narrow hero, full artist list, video poster and location. Recompose for touch and short screens. | Which layers stay, which simplify and where can content exceed one screen? |
+| 7 · Motion | A–B | Two short rendered previews using reviewed stills. A follows the rock into the line-up. B reveals footage through the trees. | Review pace, pauses, depth, blending and reverse scroll. Compare with the reduced-motion stills. |
+| 8 · Whole journey | Selected frames and clips | Replay the sequence in order on desktop and mobile. Include revisions and remaining gaps. | Ask the owner to approve the complete design and explicitly authorize implementation. |
+
+### Review rules
+
+- Send one small batch at a time. Reuse existing images. Get feedback before spending time on the next batch. Add intermediate frames or alternatives wherever a decision remains unclear.
+- Start with stills. Show motion as clips once the relevant compositions have been reviewed. Stills alone cannot establish timing. Use the existing 2025 footage only as a labelled placeholder.
+- For each handoff, capture the moving layer, direction, relative speed, overlap, resting position and reduced-motion behavior. Follow the layer in both scroll directions.
+- Record each review below with the asset links, owner feedback, requested changes and open questions. An accepted frame resolves only that frame. Keep the next review at the top current.
+
+### Review log
+
+| Item | Status | Outcome |
 | --- | --- | --- |
-| 01 · Hero | RIT/MO 2027, 28–29 May, Sierra Elvira, Atarfe, Granada. Ticket access, line-up and aftermovie. | Use Clara as the starting composition. Identify separable layers. |
-| 01 → 02 · Mid-scroll | The artist band rises into view. Navigation and purchase remain usable. | The rock lingers across the boundary while trees drift sideways faster. A transparent strip changes the color of the overlap. |
-| 02 · Line-up | All announced names and the pending announcements message. | A cropped piece of the same rock frames the names from the edge. Keep names clear of filters. |
-| 03 · Festival | A short introduction and access to festival information. | Explore a reveal from the trees into footage, with a still alternative. |
-| 04 · Location and gallery | Venue, directions, photos, newsletter, partners and footer. | Return to the wider landscape. Release any pinned elements before the closing content. |
+| Visual reference | Selected | Clara sets the mood. Nocturna rejected. Composition remains open. |
+| Reviews 1–8 | Pending | No screen, motion study or implementation approved yet. |
 
-Only the visual direction and motion principles are settled. Scene count, video placement, exact crops, motion timing and mobile composition remain open.
+## Development after design approval
 
-## Delivery sequence
-
-- [x] Select Clara and record the rejected alternative.
-- [ ] Review the first transition as stills. Then check the narrow-screen composition and complete the remaining storyboard. For each transition record the outgoing layer, direction, relative speed, overlap and resting position.
-- [ ] After storyboard approval, prepare separate artwork layers and confirm footage, usage rights and mobile crops. Prototype the first transition in isolation before extending it across the page.
+- [ ] Confirm production layers, footage, usage rights and mobile crops. Prototype the first transition in isolation after the owner authorizes development.
 - [ ] Integrate approved scenes incrementally. Review the existing Lenis, Framer Motion and native scrolling behavior before adding dependencies. Keep tokens in `styles/tokens.css`.
 - [ ] Check desktop and touch devices, ES/EN, keyboard focus, anchor navigation, back scroll, zoom, short viewports and reduced motion. Provide a readable static flow without pinning or parallax, prevent horizontal overflow and avoid scroll traps. Check image loading and video playback on mobile.
 - [ ] Run `npm run check` for implementation changes. Review the branch in a pull request against `main` when ready. Merge after owner approval. Domain changes and production release are separate decisions.
@@ -57,5 +72,5 @@ Only the visual direction and motion principles are settled. Scene count, video 
 ## Content and handoff
 
 - Verify dates, ticket availability, artists and practical information against current repository data before each review. Use `data/es.json`, `data/en.json`, `data/lineup.json`, `config/links.ts` and the edition notes in [AGENTS.md](../AGENTS.md). Keep both locales and Tickbox access. Avoid unconfirmed schedules, prices and empty artist pages. The existing summary video is from 2025.
-- Before working, read this file and check the branch and outstanding changes. Keep the current phase and next review at the top. After each decision, update the affected section and checklist in the same branch. Record what was accepted, rejected or left open and link the selected image. Use Git history for prior states.
+- Before working, read this file and check the branch and outstanding changes. Keep the current phase and next review at the top. After each decision, update the affected section and review log in the same branch. Record what was accepted, rejected or left open and link the selected image. Use Git history for prior states.
 - If a new proposal conflicts with an accepted decision, keep it marked as a proposal until the owner confirms the change. Never infer approval from a generated mockup.
