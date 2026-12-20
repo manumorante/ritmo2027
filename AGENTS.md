@@ -6,6 +6,10 @@ Website for the RIT/MO festival, 2027 edition. Next.js 15 + next-intl (ES/EN) + 
 
 Read [the current design plan](docs/redesign-2027.md) before redesign work. Follow its current phase. Record each new design requirement, preference, reference or open question in the relevant Markdown section on the design branch, even between reviews. Distinguish owner decisions from proposed treatments. It supersedes the older visual direction and backlog in `specs.md`.
 
+## Engineering and portfolio
+
+Follow the [engineering standards](docs/engineering.md) for code organization, reuse, testing and technical decisions. Before introducing or replacing a library, explain the recommendation and alternatives to the owner, including professional relevance. Record the rationale and status. Keep development paused until authorized.
+
 ## Run
 
 - `npm install`, then `npm run dev` → http://localhost:3000/es

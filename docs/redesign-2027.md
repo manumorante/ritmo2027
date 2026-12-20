@@ -88,6 +88,8 @@ Proposed scope — 16 stills and two short motion studies across eight reviews. 
 
 ## Development after design approval
 
+The repository doubles as a developer portfolio. Follow the [engineering standards and library decisions](engineering.md). Use the approved motion studies to identify the simplest maintainable approach and explain its professional value before selecting dependencies.
+
 - [ ] Confirm production layers, footage, usage rights and mobile crops. Prototype the first transition in isolation after the owner authorizes development.
 - [ ] Integrate approved scenes incrementally. Review the existing Lenis, Framer Motion and native scrolling behavior before adding dependencies. Keep tokens in `styles/tokens.css`.
 - [ ] Check desktop and touch devices, ES/EN, keyboard focus, anchor navigation, back scroll, zoom, short viewports and reduced motion. Provide a readable static flow without pinning or parallax, prevent horizontal overflow and avoid scroll traps. Check image loading and video playback on mobile.
