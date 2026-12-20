@@ -2,6 +2,10 @@
 
 Website for the RIT/MO festival, 2027 edition. Next.js 15 + next-intl (ES/EN) + Tailwind v4.
 
+## 2027 redesign
+
+Read [the current design plan](docs/redesign-2027.md) before redesign work. Follow its current phase and update the plan after each design decision. It supersedes the older visual direction and backlog in `specs.md`.
+
 ## Run
 
 - `npm install`, then `npm run dev` → http://localhost:3000/es

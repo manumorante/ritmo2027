@@ -1,5 +1,7 @@
 # RIT/MO Redesign Specs
 
+> Historical design notes. The [2027 redesign plan](docs/redesign-2027.md) supersedes this visual direction and task list. The status and routes below describe the earlier design work.
+
 ## Product Direction
 - Redesign the site with a strict visual split:
   - **Home**: bold Brutalist Poster direction.
