@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1440" height="900" viewBox="0 0 1440 900" fill="#18171a" font-family="Archivo SemiBold" font-weight="500">
+<defs>
+<g id="mark">
+      <path fill-rule="evenodd" d="M0 81V23h22c13 0 21 7 21 18 0 8-4 14-12 17l16 23H32L17 60h-4v21Zm13-32h8c6 0 9-3 9-8s-3-7-9-7h-8Z" />
+      <path d="M59 23h13v58H59zM83 23h46v11h-16.5v47h-13V34H83zM117 105 161 0h12l-44 105zM178 81V23h14l16 32 16-32h14v58h-12V43l-15 30h-6l-15-30v38z" />
+      <path fill-rule="evenodd" d="M280.5 22C298 22 310 35 310 52s-12 30-29.5 30S251 69 251 52s12-30 29.5-30Zm0 11.5c-10 0-16 8-16 18.5s6 18.5 16 18.5 16-8 16-18.5-6-18.5-16-18.5Z" />
+</g>
+<image id="forest" width="1254" height="1254" xlink:href="layers/woodland.png"/>
+<image id="pine" width="1672" height="941" xlink:href="layers/pine.png"/>
+<image id="flower" width="1122" height="1402" xlink:href="layers/poppy.png"/>
+<pattern id="dots" width="40" height="40" patternUnits="userSpaceOnUse"><circle cx="20" cy="20" r="1.85" fill="#fff"/></pattern>
+<path id="plus" d="M-8 0h16M0 -8v16" stroke="#18171a" stroke-width="1.8"/>
+<path id="star" d="M0 -13V13M-13 0H13M-9 -9L9 9M-9 9L9 -9" stroke="#cfb7eb" stroke-width="3.5"/>
+<filter id="soft" x="-.1" y="-.1" width="1.2" height="1.2"><feGaussianBlur stdDeviation="2.35"/></filter>
+<filter id="paper"><feTurbulence type="fractalNoise" baseFrequency=".73" numOctaves="3"/></filter>
+<linearGradient id="headerFade" x1="0%" y1="0%" x2="0%" y2="100%"><stop stop-color="#e5e4df" offset=".55"/><stop stop-color="#e5e4df" stop-opacity="0" offset="1"/></linearGradient>
+<linearGradient id="mist" x1="0%" y1="0%" x2="0%" y2="100%"><stop stop-color="#e5e4df"/><stop stop-color="#e0dcea" offset=".74"/><stop stop-color="#dbd3e6" offset="1"/></linearGradient>
+<linearGradient id="inkfade" x1="0%" y1="0%" x2="0%" y2="100%"><stop stop-color="#fff" offset=".37"/><stop stop-color="#fff" stop-opacity=".03" offset="1"/></linearGradient>
+<mask id="fog"><rect width="1440" height="850" fill="url(#inkfade)"/></mask>
+<g id="nav" font-size="17">
+<use xlink:href="#mark" transform="translate(74 37) scale(.358)"/>
+<text y="62"><tspan x="516">Festival</tspan><tspan x="617">Line-up</tspan><tspan x="718">Ubicación</tspan><tspan x="836">Info</tspan></text>
+<path d="M870 55l5 5 5-5" stroke="#18171a" stroke-width="1.7" fill="none"/>
+<text x="1116" y="61" font-size="14">ES<tspan x="1140" fill="#727272">/</tspan><tspan x="1156" fill="#727272">EN</tspan></text>
+<rect x="1206" y="32" width="160" height="48" rx="24"/><text x="1231" y="62" fill="white">Entradas</text>
+<path d="M1325 63l14-14m-13 0h13v13" stroke="white" fill="none" stroke-width="1.85"/>
+</g>
+<g id="hero">
+<use xlink:href="#mark" transform="translate(79 254) scale(1.813)"/>
+<text x="650" y="287" style="font-stretch:expanded;font-weight:400" font-size="37" letter-spacing="-1.6">2027</text>
+<text x="79" y="500" style="font-stretch:expanded;font-weight:400" font-size="43" letter-spacing="-1.8">28.05—29.05</text>
+<path d="M420 467v37" stroke="#18171a"/>
+<text x="447" y="482" style="font-variation-settings:'wdth' 112,'wght' 550" font-size="16">SIERRA ELVIRA<tspan x="447" y="500">ATARFE, GRANADA</tspan></text>
+<rect x="79" y="563" width="200" height="58" rx="29" fill="#c9b0ee"/>
+<text x="108" y="600" font-size="19">Ver line-up</text><path d="M240 583v18m-8-8 8 8 8-8" stroke="#18171a" stroke-width="1.7" fill="none"/>
+<circle cx="332" cy="592" r="21" stroke="#18171a" fill="none"/><path d="M328 585l11 7-11 7Z"/><text x="366" y="598" font-size="17">Aftermovie</text>
+<circle cx="85" cy="774" r="5" fill="#8c55bd"/><text x="102" y="779" font-size="15">Abonos generales ya a la venta</text>
+</g>
+<g id="band">
+<rect width="1440" height="79" fill="#1a191c"/>
+<g transform="translate(0 40)"><use xlink:href="#star" x="38"/><use xlink:href="#star" x="240"/><use xlink:href="#star" x="448"/><use xlink:href="#star" x="682"/><use xlink:href="#star" x="1013"/><use xlink:href="#star" x="1257"/><use xlink:href="#star" x="1402"/></g>
+<text y="49" font-size="25" fill="#f6f5f2" style="font-stretch:expanded;font-weight:700" letter-spacing="-.8"><tspan x="77">Dresden</tspan><tspan x="280">Jane Fitz</tspan><tspan x="487">mad miran</tspan><tspan x="721">Marie Montexier</tspan><tspan x="1052">Senda Fatal</tspan><tspan x="1295">Sybil</tspan></text>
+</g>
+<clipPath id="window"><rect width="96" height="96" /></clipPath>
+<g id="detail" clip-path="url(#window)"><use xlink:href="#forest" transform="translate(-312 -134) scale(.479)"/></g>
+<g id="petal" clip-path="url(#window)"><use xlink:href="#flower" transform="translate(-203 -323) scale(.675)"/></g>
+<g id="lineup">
+<use xlink:href="#star" x="94" y="180" style="filter:none"/>
+<path d="M94 165v30m-15-15h30m-26-11 22 22m-22 0 22-22" stroke="#18171a" stroke-width="4"/>
+<text x="128" y="188" font-size="22" style="font-stretch:expanded;font-weight:400">LINE-UP</text>
+<text x="740" y="187" font-size="16" text-anchor="end" letter-spacing="1.4">PRIMER AVANCE</text>
+<path d="M79 214H740" stroke="#18171a" stroke-width="1.1"/>
+<text x="75" y="309" font-size="73" letter-spacing="-3.45" style="font-stretch:expanded;font-weight:700">Dresden<tspan x="75" y="393">Jane Fitz</tspan><tspan x="75" y="477">mad miran</tspan><tspan x="75" y="561">Marie Montexier</tspan><tspan x="75" y="645">Senda Fatal</tspan><tspan x="75" y="729">Sybil</tspan></text>
+<path d="M79 774H740" stroke="#18171a"/>
+<text x="79" y="820" font-size="20" style="font-variation-settings:'wdth' 108,'wght' 470">Más artistas por anunciar</text>
+<use xlink:href="#plus" x="731" y="814"/>
+</g>
+</defs>
+<rect width="1440" height="900" fill="#e5e4df"/>
+<rect width="1440" height="900" fill="url(#mist)" y="350"/>
+<g opacity=".27"><use xlink:href="#forest" transform="translate(796 -322) scale(.60)"/></g>
+<use xlink:href="#hero" y="-449"/>
+<use xlink:href="#lineup" y="325"/>
+<rect x="990" width="96" y="442" height="650" fill="#45adab" style="mix-blend-mode:multiply" opacity=".64"/>
+<g filter="url(#soft)"><use xlink:href="#pine" transform="translate(837 106) scale(.413)"/></g>
+<use xlink:href="#flower" transform="translate(798 494) scale(.635)"/>
+<rect x="1177" width="110" y="392" height="580" fill="#aa78e7" style="mix-blend-mode:multiply" opacity=".72"/>
+<rect x="800" y="160" width="480" height="260" fill="url(#dots)"/>
+<rect x="739" y="650" width="250" height="248" fill="url(#dots)"/>
+<use xlink:href="#plus" x="758" y="635"/>
+<use xlink:href="#detail" transform="translate(990 810)"/><use xlink:href="#petal" transform="translate(1086 810)" opacity=".8"/>
+<use xlink:href="#band" y="345"/>
+<rect width="1440" height="132" fill="url(#headerFade)"/>
+<use xlink:href="#nav"/>
+<rect width="1440" height="900" filter="url(#paper)" opacity=".10" style="mix-blend-mode:multiply"/>
+</svg>

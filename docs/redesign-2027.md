@@ -10,7 +10,7 @@
 
 | Topic | Decision |
 | --- | --- |
-| Visual baseline | [01 · Clara, original desktop PNG](https://ritmo-2027-maquetas.founderz-6886.chatgpt.site/RITMO-2027.png). Preserve its calm, spacious composition. |
+| Visual baseline | [01 · Clara, original desktop PNG](storyboard/01-clara.png). Preserve its calm, spacious composition. |
 | Rejected direction | 02 · Nocturna. Drop the dark base, full-width purple wordmark, acid accents, orbit and ticket sticker. Keep the logo legible and within the layout. |
 | Experimentation | Use animation, video and scrolling for surprise. Keep typography, navigation and reading order clear as the artwork moves. |
 | Review format | Begin with inexpensive stills. Use an independent JavaScript study when movement needs evaluation. Share previews publicly without a password, separate from the festival site. |
@@ -20,7 +20,7 @@
 
 ## Visual reference
 
-![Selected cream visual reference with the RIT/MO wordmark at left and the floating landscape at right](https://ritmo-2027-maquetas.founderz-6886.chatgpt.site/RITMO-2027.png)
+![Selected cream visual reference with the RIT/MO wordmark at left and the floating landscape at right](storyboard/01-clara.png)
 
 - Follow [@ritmo_festival](https://www.instagram.com/ritmo_festival/), especially the [first artist announcement](https://www.instagram.com/ritmo_festival/p/DfUFgsZBkkH/). Use the image to guide the mood and hierarchy. Test the composition. Social posts inform the artwork.
 - Warm cream paper, subtle grain, black type, generous margins. Use lavender for emphasis. Reserve violet, pink, blue and turquoise for the photographic collage. Keep the fine dot grid and registration marks sparse.

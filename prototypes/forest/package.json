@@ -4,6 +4,7 @@
   "type": "module",
   "scripts": {
     "build": "node build.mjs",
+    "build:review": "npm run build && node ../review/build.mjs",
     "test": "node --test test/*.test.js"
   },
   "dependencies": {
