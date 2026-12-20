@@ -35,9 +35,11 @@ This site is also a developer portfolio. Someone reviewing the repository should
 4. **Compare on real phones.** Record the device, browser, refresh rate and rendering path. Compare the same cold load, slow drag, fast swipe, reversal and idle period with and without the effect. Record transferred bytes, image decode time, frame times, dropped frames, long tasks and memory where available. Check input response, legibility, reduced motion and the lightweight path.
 5. **Decide from measurements.** If an effect introduces stutter, simplify it or substitute a change of color, crop or focus. Repeat the same test and record the result with the study. Once mobile works well, adapt scale, travel and pointer behavior for desktop and verify again.
 
-## Hero to line-up
+## Hero to night
 
 The [motion study](../prototypes/forest/README.md) defines each botanical fragment once. A pure function maps scroll progress to each layer's position, rotation, scale and opacity. One controller owns subscriptions and cleanup. Both renderers use the same positions. Artist names and ticket links stay in HTML.
+
+The [night transition](../prototypes/forest/src/scene/festival.js) uses one archive photo and a CSS `clip-path` polygon following the logo slash. A separate canopy and reused petals move at different speeds. Once the opening layers disappear, the controller skips their draw calls. The [geometry tests](../prototypes/forest/test/journey.test.js) check the crop and reverse motion. Compare the cost of the clip with a simple fade on real phones before production.
 
 ## Library decisions
 
@@ -54,7 +56,7 @@ Before adopting or replacing a library, recommend one approach to Manu in Spanis
 Manu wants to use a JavaScript library during design and expand the amount of 3D later. Start with standard APIs and components. The team should be able to change a scene, asset or rendering technique independently. Keep the rendering cost proportionate to the visible effect.
 
 - Use [Three.js](https://threejs.org/docs/) 0.187.0 for perspective, textured geometry and lighting. Four curved petals give the camera and lights a job that flat image translation alone cannot do. WebGL adds download, texture memory and GPU costs. Load it independently and keep the lightweight path working.
-- Native scroll, CSS sticky positioning and one scheduled frame per update cover this two-scene study. Framer Motion could drive the flat layers. A second scroll controller adds little while the timeline is a single reversible value. Revisit this choice if later sequences need coordinated pinning or playback.
+- Native scroll, CSS sticky positioning and one scheduled draw per update cover the four sections. Framer Motion could drive the flat layers. A second scroll controller adds little while the timeline is a single reversible value. Revisit this choice if later sequences need coordinated pinning or playback.
 - esbuild bundles the standalone study and splits out Three.js. Keep the Next.js build pipeline for the application. Neither study dependency changes the root manifest or lockfile.
 - This demonstrates transferable camera, geometry, texture and resource management skills. Hiring demand remains unverified. Confirm the production choice after design review and device profiling.
 
