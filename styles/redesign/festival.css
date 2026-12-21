@@ -1,0 +1,367 @@
+.festival,
+.night {
+  position: relative;
+  height: var(--screen);
+  isolation: isolate;
+  overflow: clip;
+  outline: 0;
+}
+.festival {
+  background: linear-gradient(170deg, var(--paper), #eadfdf 54%, #cbb6d7);
+}
+.reveal,
+.dusk,
+.opening,
+.opening::after,
+.traces,
+.night::before {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.dusk {
+  opacity: 0;
+  background: linear-gradient(165deg, #eadde1, #c3a2c6 25%, #9571a2 50%, #51365f 73%, #211829);
+}
+.canopy {
+  position: absolute;
+  top: 42%;
+  left: -12%;
+  width: 137%;
+  height: auto;
+  transform-origin: 50% 20%;
+}
+.opening {
+  background: #251326;
+  clip-path: polygon(57% 41%, 93% 41%, 46% 94%, 9% 94%);
+}
+.crowd {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 40% center;
+  transform-origin: 0 0;
+}
+.opening::after {
+  content: "";
+  background: linear-gradient(90deg, #150f2d72, #34254308 35%, #1d103646);
+}
+.shard {
+  position: absolute;
+  top: 0;
+  height: 62%;
+  width: 12%;
+  left: 80%;
+  background: linear-gradient(#d7b6e4, #74aaa9);
+  opacity: 0.7;
+  transform: translateY(57%) skewX(-22.74deg);
+  transform-origin: top left;
+}
+.shard.front {
+  left: 46%;
+  background: #70aaa3;
+  height: 47%;
+  transform: translateY(92%) skewX(-22.74deg);
+}
+.traces::before,
+.traces::after {
+  content: "";
+  position: absolute;
+  width: 27%;
+  height: 17%;
+  background:
+    radial-gradient(white 1px, transparent 1.5px) center / min(5.4vw, 36px) min(5.4vw, 36px);
+  opacity: 0.83;
+}
+.traces::before {
+  top: 54%;
+  left: 0;
+}
+.traces::after {
+  top: 48%;
+  right: 2%;
+}
+.petal {
+  position: absolute;
+  display: block;
+  background: url("/2027/petals.webp") 0 0 / 200% 200%;
+  aspect-ratio: 1;
+  width: min(16vw, 11svh);
+}
+.curl {
+  top: 14.8%;
+  left: 66%;
+  width: min(12vw, 8svh);
+  background-position: right top;
+}
+.wine {
+  left: 5%;
+  top: 73%;
+  transform: rotate(100deg);
+  background-position: left bottom;
+}
+.rose {
+  top: 78%;
+  right: 7%;
+  opacity: 0;
+}
+.festival-copy,
+.night-copy {
+  position: absolute;
+  left: var(--gutter);
+}
+.festival-copy {
+  top: 16%;
+}
+.eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 0.87em;
+  font-size: clamp(0.72rem, 3.2vw, 1.05rem);
+  font-stretch: 115%;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+.eyebrow::before {
+  content: "";
+  width: 1.34em;
+  height: 1.34em;
+  background: url("/2027/star.svg") center / contain no-repeat;
+  filter: brightness(0.12);
+}
+.festival h2,
+.night h2 {
+  margin: 0 0 0 -0.044em;
+  font-weight: 700;
+  letter-spacing: -0.055em;
+  line-height: 0.93;
+  font-stretch: 125%;
+  font-size: min(15.6vw, 8svh);
+}
+:lang(en) .festival h2 {
+  font-size: min(13.45vw, 7.3svh);
+}
+.festival h2 {
+  margin-top: 3svh;
+}
+.statement {
+  font-size: clamp(0.94rem, min(4.75vw, 2.45svh), 1.7rem);
+  line-height: 1.22;
+  margin-top: 2svh;
+  max-width: min(82vw, 15em);
+  letter-spacing: -0.02em;
+}
+.night-link {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  bottom: 4.7%;
+  right: var(--gutter);
+  font-size: 0.94rem;
+}
+.night-link svg {
+  width: 1.14em;
+}
+.night-link:hover {
+  text-decoration: underline;
+}
+.night {
+  color: #f6f1e7;
+  background: #150f21 url("/2027/crowd.webp") 42% top / cover no-repeat;
+}
+.night::before {
+  content: "";
+  background: linear-gradient(
+    #130f21e3,
+    #1911280a 24%,
+    #290b2504 55%,
+    #170d21e3 74%,
+    #180e24 86%,
+    #100e1a
+  );
+}
+.night-copy {
+  bottom: 5.5%;
+}
+.night .eyebrow::before {
+  filter: brightness(1.6);
+}
+.night h2 {
+  margin-top: 2svh;
+  font-size: min(16.65vw, 8svh);
+}
+.night .watch {
+  gap: min(3.6vw, 22px);
+  margin-top: 5.55svh;
+  font-size: clamp(1rem, 4.36vw, 1.5rem);
+  text-align: left;
+}
+.night .watch:hover .play {
+  color: #151316;
+  background: #f6f1e7;
+}
+.night small {
+  display: block;
+  font-size: 0.69em;
+  margin-top: 0.26em;
+  letter-spacing: 0.065em;
+}
+.night .play {
+  width: clamp(42px, 6.2svh, 72px);
+}
+.night .back {
+  bottom: 5.5%;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1px solid #fff9;
+}
+.night .back span {
+  position: absolute;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.night :focus-visible {
+  outline-color: #e3c1ff;
+}
+@media (orientation: landscape) {
+  .canopy {
+    width: min(100%, 140svh);
+    top: 21%;
+    left: 21%;
+  }
+  .festival-copy {
+    top: 30%;
+  }
+  .festival h2 {
+    font-size: min(8.35vw, 14svh);
+  }
+  :lang(en) .festival h2 {
+    font-size: min(7.5vw, 13svh);
+  }
+  .statement {
+    max-width: min(37vw, 16em);
+    font-size: clamp(1rem, 1.75vw, 2.1rem);
+    margin-top: 3.5svh;
+  }
+  .opening {
+    clip-path: polygon(68% 15%, 90% 15%, 71% 92%, 49% 92%);
+  }
+  .shard {
+    left: 80%;
+    height: 84%;
+    transform: translateY(11%) skewX(-22.74deg);
+  }
+  .shard.front {
+    left: 63%;
+    height: 55%;
+    transform: translateY(74%) skewX(-22.74deg);
+  }
+  .traces::before {
+    left: 19%;
+    top: 77%;
+    width: 22%;
+  }
+  .traces::after {
+    top: 20%;
+    width: 15%;
+  }
+  .curl {
+    top: 18%;
+    left: 48%;
+  }
+  .wine {
+    top: 71%;
+    left: 12%;
+  }
+  .rose {
+    top: 67%;
+    right: 12%;
+  }
+  .night {
+    background-size: cover;
+    background-position: center;
+  }
+  .night::before {
+    background:
+      linear-gradient(90deg, #0d081bd6, #29112e00 62%),
+      linear-gradient(#130f219e, transparent 43%, #130d1d24 69%, #100e1a);
+  }
+  .night h2 {
+    font-size: min(9.7vw, 15.2svh);
+  }
+  .night-copy {
+    bottom: 10%;
+  }
+}
+@media (max-aspect-ratio: 1 / 1) and (min-aspect-ratio: 3 / 5) {
+  .festival-copy {
+    top: 13%;
+  }
+  .canopy {
+    top: 39%;
+    width: 115%;
+    left: -4%;
+  }
+}
+@media (max-height: 540px) and (orientation: landscape) {
+  .festival-copy {
+    top: 23%;
+  }
+  .statement {
+    font-size: 0.92rem;
+  }
+  .eyebrow {
+    font-size: 0.73rem;
+  }
+  .night .watch {
+    font-size: 1rem;
+    margin-top: 4svh;
+  }
+  .night-link {
+    bottom: 1%;
+    right: 2%;
+  }
+}
+.animated .festival,
+.animated .night {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: transparent;
+  opacity: 0;
+}
+.animated .festival {
+  z-index: 1;
+}
+.animated .night {
+  z-index: 2;
+}
+.animated :is(.festival, .night) :is(a, button) {
+  pointer-events: auto;
+}
+.animated .crowd {
+  height: auto;
+}
+.animated .shard {
+  left: 0;
+  transform: skewX(-22.74deg);
+}
+.animated .shard.front {
+  height: 47%;
+}
+/* URL targets live in the scroll track. The sections they name are pinned. */
+.stop {
+  position: absolute;
+  top: calc(var(--section) * var(--screen));
+  left: 0;
+  pointer-events: none;
+}
+.animated .stop {
+  top: calc(var(--at) * 1svh);
+}

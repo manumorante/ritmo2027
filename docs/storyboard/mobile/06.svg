@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="390" height="844" viewBox="0 0 390 844" fill="#18171a" font-family="Archivo SemiBold, Archivo, sans-serif" font-weight="500">
+  <title>RIT/MO 2027 · Sale el line-up</title>
+  <defs>
+    <style>@font-face { font-family: Archivo; src: url('../archivo.woff2'); font-weight: 100 900; font-stretch: 62% 125%; }</style>
+    <pattern id="dots" width="21" height="21" patternUnits="userSpaceOnUse">
+      <circle cx="10.5" cy="10.5" r="1.25" fill="#fff"/>
+    </pattern>
+    <clipPath id="cell">
+      <rect x="-313.5" y="-313.5" width="627" height="627" fill="#18171a" />
+    </clipPath>
+    <filter id="soft" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="10"/>
+    </filter>
+    <filter id="paper">
+      <feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="3"/>
+    </filter>
+    <linearGradient id="out" x1="0" y1="0" x2="0.24" y2="1">
+      <stop offset="0" stop-color="#e3dde2"/>
+      <stop offset="0.28" stop-color="#d5c3e3"/>
+      <stop offset="0.55" stop-color="#e1cfdf"/>
+      <stop offset="0.95" stop-color="#e5e4df"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#150f2d" stop-opacity="0.48"/>
+      <stop offset="0.35" stop-color="#342543" stop-opacity="0.03"/>
+      <stop offset="1" stop-color="#1d1036" stop-opacity="0.28"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="390" height="844" fill="url(#out)" />
+  <image xlink:href="../layers/pine.png" x="-130" y="27" width="321" height="181" preserveAspectRatio="xMidYMid slice" opacity=".2" filter="url(#soft)"/>
+  <g>
+    <g transform="translate(352 254) rotate(69) scale(0.102)" clip-path="url(#cell)">
+      <image xlink:href="../layers/petals.png" x="-313.5" y="-940.5" width="1254" height="1254" preserveAspectRatio="xMidYMid slice" />
+    </g>
+  </g>
+  <g>
+    <g transform="translate(62 220) rotate(-32) scale(0.0414)" clip-path="url(#cell)">
+      <image xlink:href="../layers/petals.png" x="-940.5" y="-940.5" width="1254" height="1254" preserveAspectRatio="xMidYMid slice" />
+    </g>
+  </g>
+  <text x="178" y="108" font-size="35" text-anchor="middle" style="font-stretch:expanded;font-weight:700;letter-spacing:-1.925px" fill="#18171a">mad miran</text>
+  <text x="195" y="153" font-size="35" text-anchor="middle" style="font-stretch:expanded;font-weight:700;letter-spacing:-1.925px" fill="#18171a">Marie Montexier</text>
+  <text x="211" y="198" font-size="35" text-anchor="middle" style="font-stretch:expanded;font-weight:700;letter-spacing:-1.925px" fill="#18171a">Senda Fatal</text>
+  <text x="181" y="243" font-size="35" text-anchor="middle" style="font-stretch:expanded;font-weight:700;letter-spacing:-1.925px" fill="#18171a">Sybil</text>
+  <text x="195" y="304" font-size="16" text-anchor="middle" style="font-stretch:expanded;font-weight:400">Más artistas por anunciar</text>
+  <image xlink:href="../layers/poppy.png" x="-225" y="311" width="392" height="490" preserveAspectRatio="xMidYMid slice" transform="rotate(-13 -29 556)"/>
+  <rect x="44" y="366" width="38" height="243" fill="#8145af" opacity="0.63" style="mix-blend-mode:multiply"/>
+  <clipPath id="square">
+    <rect x="44" y="465" width="38" height="38"/>
+  </clipPath>
+  <image xlink:href="../layers/woodland.png" x="-76" y="398" width="200" height="200" preserveAspectRatio="xMidYMid slice" clip-path="url(#square)"/>
+  <rect x="0" y="354" width="119" height="150" fill="url(#dots)" />
+  <path d="M184 463h10M189 458v10" stroke="#18171a" stroke-width="1.25"/>
+  <g>
+    <g transform="translate(234 417) rotate(31) scale(0.0845)" clip-path="url(#cell)">
+      <image xlink:href="../layers/petals.png" x="-940.5" y="-313.5" width="1254" height="1254" preserveAspectRatio="xMidYMid slice" />
+    </g>
+  </g>
+  <g opacity=".43" filter="url(#soft)">
+    <g transform="translate(375 380) rotate(37) scale(0.2073)" clip-path="url(#cell)">
+      <image xlink:href="../layers/petals.png" x="-313.5" y="-313.5" width="1254" height="1254" preserveAspectRatio="xMidYMid slice" />
+    </g>
+  </g>
+  <path d="M316 478 h54 l-209.5 500h-54Z" fill="#98babc" opacity="0.69"/>
+  <image xlink:href="../layers/canopy.png" x="64" y="543" width="480" height="320" preserveAspectRatio="xMidYMid slice" />
+  <clipPath id="slash">
+    <path d="M299 523 h51 l-185.617 443h-51Z"/>
+  </clipPath>
+  <g clip-path="url(#slash)">
+    <image xlink:href="../../../public/photos/10.jpg" x="-111" y="502" width="720" height="480" preserveAspectRatio="xMidYMid slice" />
+    <rect x="0" y="0" width="390" height="844" fill="#351654" opacity="0.06" />
+    <rect x="0" y="0" width="390" height="844" fill="url(#edge)" />
+  </g>
+  <rect x="280" y="566" width="103" height="159" fill="url(#dots)" />
+  <path d="M191 633h10M196 628v10" stroke="#18171a" stroke-width="1.25"/>
+  <rect x="0" y="0" width="390" height="844" fill="#fff" opacity="0.105" filter="url(#paper)" style="mix-blend-mode:multiply"/>
+  <g id="header" fill="#18171a">
+    <g transform="translate(23.4 23) scale(.284)">
+      <path fill-rule="evenodd" d="M0 81V23h22c13 0 21 7 21 18 0 8-4 14-12 17l16 23H32L17 60h-4v21Zm13-32h8c6 0 9-3 9-8s-3-7-9-7h-8Z" />
+      <path d="M59 23h13v58H59zM83 23h46v11h-16.5v47h-13V34H83zM117 105 161 0h12l-44 105zM178 81V23h14l16 32 16-32h14v58h-12V43l-15 30h-6l-15-30v38z" />
+      <path fill-rule="evenodd" d="M280.5 22C298 22 310 35 310 52s-12 30-29.5 30S251 69 251 52s12-30 29.5-30Zm0 11.5c-10 0-16 8-16 18.5s6 18.5 16 18.5 16-8 16-18.5-6-18.5-16-18.5Z" />
+    </g>
+    <rect x="201" y="18" width="119" height="39" fill="#18171a" rx="19.5"/>
+    <text x="218" y="42.4" font-size="15" fill="#f6f1e7">Entradas</text>
+    <path d="M289 44l12-12M290 32h11v11" fill="none" stroke="#f6f1e7" stroke-width="1.6"/>
+    <path d="M339 33h27M339 43h27" stroke="#18171a" stroke-width="1.9"/>
+  </g>
+</svg>

@@ -1,0 +1,228 @@
+main {
+  position: relative;
+}
+.track {
+  position: absolute;
+  top: 0;
+  width: 1px;
+  height: calc(var(--travel) * 1svh);
+  visibility: hidden;
+}
+.stage {
+  position: relative;
+  overflow: clip;
+  isolation: isolate;
+}
+.hero,
+.lineup {
+  height: var(--screen);
+  position: relative;
+  z-index: 2;
+  pointer-events: none;
+}
+.hero :is(a, button),
+.lineup a {
+  pointer-events: auto;
+}
+.intro {
+  position: absolute;
+  left: var(--gutter);
+  bottom: 5.6svh;
+}
+h1 {
+  position: absolute;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.primary,
+.play,
+.watch,
+.back,
+.lineup h2 {
+  display: flex;
+  align-items: center;
+}
+.date {
+  font-stretch: 125%;
+  font-size: clamp(1.5rem, 1.9vw, 2.25rem);
+  font-weight: 420;
+  letter-spacing: -0.04em;
+  line-height: 1.1;
+}
+.place {
+  display: block;
+  margin-top: 0.9em;
+  font-size: clamp(0.875rem, 1vw, 1.25rem);
+  line-height: 1.35;
+}
+.place:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.primary {
+  width: fit-content;
+  height: 44px;
+  margin-top: 3.6svh;
+  padding: 0 1.25rem;
+  gap: 0.9rem;
+  background: var(--lilac);
+  color: #141318;
+  font-size: clamp(1rem, 0.95vw, 1.2rem);
+}
+.primary:hover {
+  background: var(--ink);
+  color: white;
+}
+.play {
+  justify-content: center;
+  border: 1.3px solid;
+  border-radius: 50%;
+  aspect-ratio: 1;
+}
+.play svg {
+  width: 28%;
+  margin-left: 6%;
+  overflow: visible;
+}
+.lineup h2 span::before {
+  content: "";
+  display: inline-block;
+  background: center / contain no-repeat url("/2027/star.svg");
+  width: 1em;
+  height: 1em;
+}
+.lineup {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding-top: calc(var(--header) * 0.64);
+  outline: 0;
+}
+.lineup h2 {
+  font-stretch: 110%;
+  font-size: max(0.95rem, 1.16vw);
+  font-weight: 500;
+  gap: 1em;
+  letter-spacing: 0.025em;
+  text-transform: uppercase;
+}
+.lineup h2 span {
+  display: flex;
+  align-items: center;
+  gap: 1em;
+}
+.lineup h2 span::before {
+  filter: brightness(0.13);
+  width: 1.15em;
+  height: 1.15em;
+}
+.lineup ul {
+  list-style: none;
+  text-align: center;
+  padding: 0;
+  font-size: min(5.58vw, 9svh);
+  font-weight: 700;
+  font-stretch: 125%;
+  letter-spacing: -0.045em;
+  line-height: 1.096;
+  margin: 5.2svh 0;
+}
+.lineup li:nth-child(odd) {
+  transform: translateX(-3.55vw);
+}
+.lineup li:nth-child(even) {
+  transform: translateX(4.7vw);
+}
+.lineup li:nth-child(4) {
+  transform: translateX(1.55vw);
+}
+.lineup li:last-child {
+  transform: translateX(-3.55vw);
+}
+.lineup p {
+  font-size: max(1rem, 1.4vw);
+  font-stretch: 115%;
+  font-weight: 400;
+}
+.back {
+  gap: 8px;
+  position: absolute;
+  right: var(--gutter);
+  bottom: 3.3svh;
+  font-size: 0.925rem;
+}
+.back svg {
+  width: 1.15em;
+}
+.back:hover {
+  text-decoration: underline;
+}
+@media (max-aspect-ratio: 1 / 1), (max-width: 700px) and (orientation: portrait) {
+  .intro {
+    top: calc(var(--header) + 2.8svh);
+    bottom: auto;
+  }
+  .primary {
+    margin-top: 2.6svh;
+  }
+  .lineup ul {
+    font-size: min(9vw, 6.55svh);
+    line-height: 1.28;
+    margin: 5svh 0;
+  }
+  .lineup li:nth-child(4) {
+    transform: none;
+  }
+  .lineup h2 {
+    font-size: 0.875rem;
+  }
+  .back {
+    bottom: 4svh;
+  }
+}
+@media (max-height: 540px) and (orientation: landscape) {
+  .primary {
+    height: 36px;
+    font-size: 0.875rem;
+  }
+  .lineup ul {
+    font-size: min(5.35vw, 8.9svh);
+    margin: 3svh 0;
+    line-height: 1.12;
+  }
+  .lineup p,
+  .lineup h2,
+  .back {
+    font-size: 0.8rem;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .animated main {
+    height: calc(var(--screen) + var(--travel) * 1svh);
+  }
+  .animated .stage {
+    position: sticky;
+    top: 0;
+    height: var(--screen);
+  }
+  .animated .lineup {
+    position: absolute;
+    inset: 0;
+    transform: translateY(100%);
+  }
+  .animated :is(.hero, .lineup) {
+    will-change: transform;
+  }
+}
+@media (max-width: 370px) {
+  .brand {
+    width: 76px;
+  }
+  .actions {
+    gap: 12px;
+  }
+  .ticket {
+    padding: 0 12px;
+  }
+}

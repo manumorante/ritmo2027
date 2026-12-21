@@ -256,5 +256,20 @@
         }
       }
     }
+  },
+  "journey": {
+    "festival": "El festival",
+    "tickets": "Entradas",
+    "viewLineup": "Ver line-up",
+    "firstWave": "Primer avance",
+    "moreArtists": "Más artistas por anunciar",
+    "dates": "28 — 29 Mayo 2027",
+    "statement": "Dos días de música electrónica en plena naturaleza.",
+    "atNight": "De noche",
+    "nightTitle": "Bajo los<br></br>pinos",
+    "watchFilm": "Ver aftermovie",
+    "backToTop": "Volver arriba",
+    "menu": "Menú",
+    "close": "Cerrar"
   }
 }

@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="390" height="844" viewBox="0 0 390 844" fill="#18171a" font-family="Archivo SemiBold, Archivo, sans-serif" font-weight="500">
+  <title>RIT/MO 2027 · Cae la noche</title>
+  <defs>
+    <style>@font-face { font-family: Archivo; src: url('../archivo.woff2'); font-weight: 100 900; font-stretch: 62% 125%; }</style>
+    <pattern id="dots" width="21" height="21" patternUnits="userSpaceOnUse">
+      <circle cx="10.5" cy="10.5" r="1.25" fill="#fff"/>
+    </pattern>
+    <clipPath id="cell">
+      <rect x="-313.5" y="-313.5" width="627" height="627" fill="#18171a" />
+    </clipPath>
+    <filter id="soft" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="10"/>
+    </filter>
+    <filter id="diffuse" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="27"/>
+    </filter>
+    <filter id="paper">
+      <feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="3"/>
+    </filter>
+    <linearGradient id="dusk" x1="0" y1="0" x2="0.14" y2="0.94">
+      <stop offset="0" stop-color="#e6dbe0"/>
+      <stop offset="0.24" stop-color="#c4a4c7"/>
+      <stop offset="0.49" stop-color="#9673a6"/>
+      <stop offset="0.74" stop-color="#4d345e"/>
+      <stop offset="1" stop-color="#211829"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#150f2d" stop-opacity="0.48"/>
+      <stop offset="0.35" stop-color="#342543" stop-opacity="0.03"/>
+      <stop offset="1" stop-color="#1d1036" stop-opacity="0.28"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="390" height="844" fill="url(#dusk)" />
+  <image xlink:href="../layers/canopy.png" x="-243" y="150" width="830" height="553.3333" preserveAspectRatio="xMidYMid slice" opacity=".85"/>
+  <g opacity=".68" filter="url(#diffuse)">
+    <g transform="translate(318 778) rotate(23) scale(0.6937)" clip-path="url(#cell)">
+      <image xlink:href="../layers/petals.png" x="-313.5" y="-313.5" width="1254" height="1254" preserveAspectRatio="xMidYMid slice" />
+    </g>
+  </g>
+  <path d="M193 101 h110 l-302.937 723h-110Z" fill="#a880bb" opacity="0.59"/>
+  <path d="M453 92 h96 l-306.289 731h-96Z" fill="#84b0bb" opacity="0.47"/>
+  <clipPath id="slash">
+    <path d="M183 139 h337 l-260.618 622h-337Z"/>
+  </clipPath>
+  <g clip-path="url(#slash)">
+    <image xlink:href="../../../public/photos/10.jpg" x="-281" y="42" width="1089" height="726" preserveAspectRatio="xMidYMid slice" />
+    <rect x="0" y="0" width="390" height="844" fill="#351654" opacity="0" />
+    <rect x="0" y="0" width="390" height="844" fill="url(#edge)" />
+  </g>
+  <rect x="5" y="245" width="124" height="170" fill="url(#dots)" />
+  <path d="M50 207h10M55 202v10" stroke="#18171a" stroke-width="1.25"/>
+  <rect x="284" y="577" width="109" height="147" fill="url(#dots)" opacity="0.76" />
+  <path d="M332 753h10M337 748v10" stroke="#f6f1e7" stroke-width="1.25"/>
+  <g>
+    <g transform="translate(19 494) rotate(126) scale(0.0877)" clip-path="url(#cell)">
+      <image xlink:href="../layers/petals.png" x="-313.5" y="-940.5" width="1254" height="1254" preserveAspectRatio="xMidYMid slice" />
+    </g>
+  </g>
+  <g opacity=".82" filter="url(#soft)">
+    <g transform="translate(364 717) rotate(58) scale(0.1499)" clip-path="url(#cell)">
+      <image xlink:href="../layers/petals.png" x="-313.5" y="-313.5" width="1254" height="1254" preserveAspectRatio="xMidYMid slice" />
+    </g>
+  </g>
+  <path transform="translate(32 798) scale(0.63)" d="M0 -13V13M-13 0H13M-9 -9L9 9M-9 9L9 -9" stroke="#f6f1e7" stroke-width="3.5"/>
+  <text x="51" y="802" font-size="12.5" fill="#f6f1e7" style="font-stretch:expanded;letter-spacing:.65px">SIERRA ELVIRA</text>
+  <rect x="0" y="0" width="390" height="844" fill="#fff" opacity="0.105" filter="url(#paper)" style="mix-blend-mode:multiply"/>
+  <g id="header" fill="#18171a">
+    <g transform="translate(23.4 23) scale(.284)">
+      <path fill-rule="evenodd" d="M0 81V23h22c13 0 21 7 21 18 0 8-4 14-12 17l16 23H32L17 60h-4v21Zm13-32h8c6 0 9-3 9-8s-3-7-9-7h-8Z" />
+      <path d="M59 23h13v58H59zM83 23h46v11h-16.5v47h-13V34H83zM117 105 161 0h12l-44 105zM178 81V23h14l16 32 16-32h14v58h-12V43l-15 30h-6l-15-30v38z" />
+      <path fill-rule="evenodd" d="M280.5 22C298 22 310 35 310 52s-12 30-29.5 30S251 69 251 52s12-30 29.5-30Zm0 11.5c-10 0-16 8-16 18.5s6 18.5 16 18.5 16-8 16-18.5-6-18.5-16-18.5Z" />
+    </g>
+    <rect x="201" y="18" width="119" height="39" fill="#18171a" rx="19.5"/>
+    <text x="218" y="42.4" font-size="15" fill="#f6f1e7">Entradas</text>
+    <path d="M289 44l12-12M290 32h11v11" fill="none" stroke="#f6f1e7" stroke-width="1.6"/>
+    <path d="M339 33h27M339 43h27" stroke="#18171a" stroke-width="1.9"/>
+  </g>
+</svg>

@@ -1,6 +1,20 @@
 # RIT/MO Festival 2027
 
-Website for the RIT/MO festival, 2027 edition. Next.js 15 + next-intl (ES/EN) + Tailwind v4.
+Website for the RIT/MO festival, 2027 edition. Next.js 15 + next-intl (ES/EN) + Tailwind v4. Next.js is required. Follow the [upgrade checklist](docs/engineering.md#upgrade-checklist) to move to the latest stable release once development is authorized. Biome is already configured.
+
+## 2027 redesign
+
+GitHub is the source of truth. Save every design decision, source file, reusable asset and test on `feat/redesign-2027`. Each push to that branch builds a Vercel preview. Keep credentials and temporary build output out of source control. Never leave unique work only in chat or local scratch space.
+
+Read [the current design plan](docs/redesign-2027.md) before redesign work. Follow its current phase. Record each new design requirement, preference, reference or open question in the relevant Markdown section on the design branch, even between reviews. Distinguish owner decisions from proposed treatments. It supersedes the older visual direction and backlog in `specs.md`.
+
+## Engineering and portfolio
+
+Follow the [engineering standards](docs/engineering.md) for code organization, reuse, testing and technical decisions. Before introducing or replacing a library, explain the recommendation and alternatives to the owner, including professional relevance. Record the rationale and status.
+
+Design and test each scene on mobile first. Smooth touch scrolling takes priority over any individual effect. Follow the [mobile performance plan](docs/engineering.md#mobile-performance) and simplify costly effects while preserving the approved transition. Then adapt and verify the desktop composition.
+
+The redesign lives at `/es/2027` and `/en/2027`, next to the current site. Each has its own root layout: `app/[locale]/(redesign)` and `app/[locale]/(site)`. Add new scenes to the [journey](components/sections/journey/index.tsx). The framework upgrade and replacing the current home await approval. Keep the plan and handoff notes in English.
 
 ## Skills
 
@@ -10,7 +24,8 @@ Website for the RIT/MO festival, 2027 edition. Next.js 15 + next-intl (ES/EN) + 
 ## Run
 
 - `npm install`, then `npm run dev` → http://localhost:3000/es
-- `npm run lint` (Biome) · `npm run check` (Biome + build)
+- Redesign → http://localhost:3000/es/2027
+- `npm test` (motion calculations, Node.js 24) · `npm run lint` (Biome) · `npm run check` (Biome + build)
 
 ## Typography
 

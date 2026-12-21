@@ -260,5 +260,20 @@
         }
       }
     }
+  },
+  "journey": {
+    "festival": "The festival",
+    "tickets": "Tickets",
+    "viewLineup": "View line-up",
+    "firstWave": "First wave",
+    "moreArtists": "More artists to be announced",
+    "dates": "28 — 29 May 2027",
+    "statement": "Two days of electronic music in the heart of nature.",
+    "atNight": "At night",
+    "nightTitle": "Under the<br></br>pines",
+    "watchFilm": "Watch aftermovie",
+    "backToTop": "Back to top",
+    "menu": "Menu",
+    "close": "Close"
   }
 }
