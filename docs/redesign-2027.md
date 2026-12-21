@@ -128,7 +128,8 @@ The repository doubles as a developer portfolio. Follow the [engineering standar
 
 - [ ] Keep Next.js. Complete the [stable framework upgrade and dependency cleanup](engineering.md#upgrade-checklist) separately from scene implementation. Verify the existing Biome setup.
 - [ ] Confirm production layers, footage, usage rights and mobile crops. Check every scene on physical devices.
-- [ ] Integrate approved scenes incrementally. Review the existing Lenis, Framer Motion and native scrolling behavior before adding dependencies. Keep tokens in `styles/tokens.css`.
+- [ ] Integrate approved scenes incrementally. Review the existing Lenis, Framer Motion and native scrolling behavior before adding dependencies. Keep tokens in `styles/tokens.css` and move the redesign's hand-written `font-size` values to its type scale.
+- [ ] Read festival facts from the edition data. The hero hard-codes the date, `journey.dates` repeats it in ES and EN, and `journey.firstWave` still reads "first wave" now that the second is announced.
 - [ ] Check desktop and touch devices, ES/EN, keyboard focus, anchor navigation, back scroll, zoom, short viewports and reduced motion. Provide a readable static flow without pinning or parallax, prevent horizontal overflow and avoid scroll traps. Check image loading and video playback on mobile.
 - [ ] Run `npm run check` for implementation changes. Review the branch in a pull request against `main` when ready. Merge after owner approval. Domain changes and production release are separate decisions.
 
