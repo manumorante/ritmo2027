@@ -1,6 +1,6 @@
 ---
-name: add-artists
-description: Add new artists to the Ritmo Festival lineup. Use when the user wants to add artists, DJs, or performers to the festival, update lineup.json, or add artist translations.
+name: ritmo-add-artists
+description: Add new artists to the Ritmo Festival lineup. Use when the user wants to add artists, DJs, or performers to the festival, update lineup.json, add artist translations, or fill in the timetables (set times per stage).
 ---
 
 # Add Artists to Lineup
@@ -191,6 +191,28 @@ Any reasonable format - parse and extract the data.
 
 **Result in en.json:** Same structure with translated content.
 
+## Timetables
+
+The schedule lives in `timetables` in `data/lineup.json`: one object per day (`friday`, `saturday`), each with two stages, `mordisco` (main) and `latido` (second). The home shows the schedule button once `friday.mordisco` has slots.
+
+```json
+"friday": {
+  "start": 17,
+  "totalHours": 13,
+  "mordisco": [
+    { "start": 18, "end": 21, "name": "FUENTES-GUERRA & JUANITO JONES" },
+    { "start": 21, "end": 24, "name": "KIM ANN FOXMAN" },
+    { "start": 24, "end": 26.5, "name": "JOHN TALABOT" }
+  ],
+  "latido": []
+}
+```
+
+- `start` / `totalHours`: first hour of the grid and how many rows it has. The last slot's `end` must not pass `start + totalHours`.
+- Slot `start` / `end`: hours as numbers. After midnight keep counting (`24` = 00:00, `26.5` = 02:30). Only `.5` is supported for minutes.
+- `name`: display text, not linked to the artist `id`. Uppercase; a B2B is one slot (`"A & B"`).
+- Slots are stacked in order, so they must be contiguous. Only the gap before the first slot is drawn; for a gap in between, add a slot with `"name": ""`.
+
 ## Validation Checklist
 
 After batch update, verify:
@@ -199,6 +221,7 @@ After batch update, verify:
 - [ ] Bio HTML is valid (matching tags)
 - [ ] All entries are alphabetically ordered in each file
 - [ ] JSON syntax is valid (run linter)
+- [ ] Timetable slots per stage are contiguous and end within `start + totalHours`
 
 ## Tips
 

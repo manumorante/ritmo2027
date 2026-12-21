@@ -16,6 +16,11 @@ Design and test each scene on mobile first. Smooth touch scrolling takes priorit
 
 The redesign lives at `/es/2027` and `/en/2027`, next to the current site. Each has its own root layout: `app/[locale]/(redesign)` and `app/[locale]/(site)`. Add new scenes to the [journey](components/sections/journey/index.tsx). The framework upgrade and replacing the current home await approval. Keep the plan and handoff notes in English.
 
+## Skills
+
+- Project skills live in `.claude/skills/`, prefixed `ritmo-`. Check them before doing a task by hand: `ritmo-add-artists` covers the lineup, bios and timetables.
+- When a process repeats (same steps a second time), propose turning it into a `ritmo-` skill.
+
 ## Run
 
 - `npm install`, then `npm run dev` → http://localhost:3000/es
@@ -50,7 +55,7 @@ Mobile sizes start from Apple Dynamic Type xxLarge rounded up to the next Tailwi
 
 ## Pending for 2027
 
-- Lineup: first wave announced, names only (no bio or image, so no artist page link). Add bios and later waves with the `add-artists` skill. The home shows "more to be announced" and hides the schedule button until `timetables` has artists.
+- Lineup: first two waves announced, names only (no bio or image, so no artist page link). Add bios and later waves with the `ritmo-add-artists` skill. The home shows "more to be announced" and hides the schedule button until `timetables` has artists.
 - Prices not known yet: parking and bus show "por confirmar". Taxi and ALSA prices in `config/pricing.ts` are estimates and stay.
 - Bus: confirmed, price and schedule TBC. The bus page was removed; only the FAQ and the accommodation text mention it.
 - Still 2026 values, unconfirmed: door times (`config/schedule.ts`), hero video (2025 summary).
